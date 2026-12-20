@@ -1,0 +1,166 @@
+eject.with_windows|Windows ile çıkar…
+eject.not_found|bu sürücünün cihazı bulunamadı
+eject.not_drive|yalnızca sürücüler çıkarılabilir
+toast.retry|Yeniden dene
+toast.failures_show|%{count} öğenin tümünü göster
+toast.failures_hide|Listeyi gizle
+toast.open_default|Varsayılan uygulamayla aç
+toast.login|Oturum aç…
+toast.unlock|Kilidi aç…
+error.drive_locked|Bu sürücü BitLocker ile kilitli. İçindekileri görmek için kilidini açın.
+error.drive_unformatted|Windows bu sürücüyü okuyamıyor: biçimlendirilmemiş ya da dosya sistemi Windows'un tanımadığı bir sistem. Biçimlendirmek onu kullanılabilir yapar ve üzerindeki her şeyi siler.
+error.drive_unreadable|Windows bu sürücüyü okuyamıyor. Hasarlı olabilir ya da iyi bağlanmamış olabilir. (%{error})
+error.folder_protected|Bu klasör Windows'un kendi klasörlerinden biri ve hesabınızın onu açma izni yok.
+error.get_access_failed|%{name} için erişim alınamadı: %{error}
+error.auto_retry|« · Sunucu geri geldiğinde otomatik olarak açılır»
+recycle.title|Geri Dönüşüm Kutusu
+recycle.search_placeholder|Geri Dönüşüm Kutusunda ara
+recycle.loading|Yükleniyor…
+recycle.empty|Geri Dönüşüm Kutusu boş
+recycle.empty_hint|Silinen dosyalar siz geri yükleyene veya kalıcı olarak silene kadar burada kalır
+recycle.summary_one|%{count} öğe, %{size}
+recycle.summary_other|%{count} öğe, %{size}
+recycle.listing_one|Yükleniyor… şimdiye kadar %{count} öğe
+recycle.listing_other|Yükleniyor… şimdiye kadar %{count} öğe
+recycle.selected|%{count} seçili, %{size}
+recycle.restore|Geri yükle
+recycle.purge|Kalıcı olarak sil
+recycle.restore_all|Tümünü geri yükle
+recycle.empty_bin|Geri Dönüşüm Kutusunu boşalt
+recycle.open_from|Özgün konumu aç
+recycle.col_from|Özgün konum
+recycle.col_deleted|Silinme tarihi
+recycle.restoring|Geri yükleniyor…
+recycle.purging|Kalıcı olarak siliniyor…
+recycle.restored_one|%{count} öğe geri yüklendi
+recycle.restored_other|%{count} öğe geri yüklendi
+recycle.purged_one|%{count} öğe kalıcı olarak silindi
+recycle.purged_other|%{count} öğe kalıcı olarak silindi
+recycle.purged_partial_one|%{count} öğe kalıcı olarak silindi; %{failed} öğe silinemedi
+recycle.purged_partial_other|%{count} öğe kalıcı olarak silindi; %{failed} öğe silinemedi
+recycle.confirm_purge_title|Kalıcı olarak silinsin mi?
+recycle.confirm_purge_one|“%{name}” kalıcı olarak silinecek. Bu işlem geri alınamaz.
+recycle.confirm_purge_many|%{count} öğe kalıcı olarak silinecek. Bu işlem geri alınamaz.
+recycle.confirm_empty_title|Geri Dönüşüm Kutusu boşaltılsın mı?
+recycle.confirm_empty_one|%{count} öğe kalıcı olarak silinecek. Bu işlem geri alınamaz.
+recycle.confirm_empty_other|%{count} öğenin tümü kalıcı olarak silinecek. Bu işlem geri alınamaz.
+recycle.confirm_restore_all_title|Her şey geri yüklensin mi?
+recycle.confirm_restore_all_one|%{count} öğe eski yerine dönecek.
+recycle.confirm_restore_all_other|%{count} öğe eski yerlerine dönecek.
+title.admin|Yönetici olarak çalışıyor: diğer programların açtığı klasörlerin her biri kendi penceresinde açılır. Bunu önlemek için Arke'yi normal şekilde başlatın.
+ops.center_title|Dosya işlemleri
+ops.center_running|Dosya işlemleri (%{count} işlem sürüyor)
+ops.center_clear|Bitenleri temizle
+ops.subject_one|%{op}: “%{name}”
+ops.subject_many|%{op}: “%{name}” ve diğerleri (%{count} öğe)
+ops.recycle_one|“%{name}” öğesini Geri Dönüşüm Kutusuna taşı
+ops.recycle_many|“%{name}” ve diğerlerini Geri Dönüşüm Kutusuna taşı (%{count} öğe)
+ops.state_percent|Yüzde %{percent} tamamlandı
+ops.state_received|%{size} alındı
+ops.state_preparing|Hazırlanıyor…
+ops.state_preparing_items_one|%{count} öğe hazırlanıyor…
+ops.state_preparing_items_other|%{count} öğe hazırlanıyor…
+ops.state_stopping|Durduruluyor…
+ops.state_running_one|%{count} öğe tamamlandı
+ops.state_running_other|%{count} öğe tamamlandı
+ops.rate_bytes|%{size}/sn
+ops.rate_one|%{count} öğe/sn
+ops.rate_other|%{count} öğe/sn
+ops.eta|yaklaşık %{time} kaldı
+ops.separator|« · »
+ops.state_done_one|Bitti · %{count} öğe · %{time}
+ops.state_done_other|Bitti · %{count} öğe · %{time}
+ops.state_cancelled_one|İptal edildi · %{count} öğe tamamlandı
+ops.state_cancelled_other|İptal edildi · %{count} öğe tamamlandı
+ops.state_failed|Başarısız oldu: %{error}
+ops.seconds|%{s} sn
+ops.minutes|%{m} dk
+ops.minutes_seconds|%{m} dk %{s} sn
+ops.hours_minutes|%{h} sa %{m} dk
+toast.redo|Yinele
+redo.nothing|Yinelenecek bir şey yok
+ops.state_queued|Sırada
+ops.state_queued_at|Sırada (%{total} işlemden %{place}.)
+ops.state_queued_paused_at|Sırada (%{total} işlemden %{place}.), sıra duraklatıldı
+ops.state_queued_paused|Sırada, sıra duraklatıldı
+ops.state_checking|Adlar denetleniyor…
+ops.state_asking|Seçiminiz bekleniyor
+ops.state_finishing|Tamamlanıyor…
+ops.state_verifying|Doğrulanıyor…
+ops.state_verifying_percent|Doğrulanıyor, yüzde %{percent} tamamlandı
+ops.queue_pause|Sırayı duraklat
+ops.queue_resume|Sırayı sürdür
+ops.queue_pause_tip|Başlamamış işler bekler. Çalışan bir iş önce tamamlanır.
+ops.pause|Duraklat
+ops.resume|Sürdür
+ops.state_paused|Duraklatıldı
+verify.failed_one|%{count} kopya özgün dosyasıyla eşleşmiyor: %{names}
+verify.failed_other|%{count} kopya özgün dosyasıyla eşleşmiyor: %{names}
+verify.more|« ve %{count} tane daha»
+verify.reason_missing|%{name} (eksik)
+verify.reason_size|%{name} (farklı boyut)
+verify.reason_content|%{name} (farklı içerik)
+verify.reason_unreadable|%{name} (okunamıyor: %{error})
+cloud.online_only|Yalnızca çevrimiçi
+cloud.local|Bu cihazda kullanılabilir
+cloud.pinned|Bu cihazda her zaman kullanılabilir
+cloud.syncing|Eşitleniyor
+cloud.not_synced|Henüz eşitlenmedi ya da eşitleme istemcisi bir sorun bildirdi
+shelf.title|Raf
+shelf.tip|Farklı klasörlerdeki dosyaları burada toplayın, sonra birlikte kopyalayın veya taşıyın. Dosyaları buraya bırakın
+shelf.tip_key|Ya da %{shortcut} tuşlarına basın.
+shelf.empty|Dosyaları buraya bırakın
+shelf.copy_here|Buraya kopyala
+shelf.move_here|Buraya taşı
+shelf.copy_to|Öğeleri %{name} konumuna kopyala
+shelf.move_to|Öğeleri %{name} konumuna taşı; raftan çıkarlar
+shelf.no_folder|Önce bir klasör açın
+shelf.clear|Rafı temizle
+shelf.clear_short|Temizle
+shelf.remove|Raftan kaldır
+shelf.show_in_folder|Klasörde göster
+shelf.missing|Artık %{path} konumunda değil
+shelf.missing_short|Eksik
+shelf.added_one|Rafa %{count} öğe eklendi
+shelf.added_other|Rafa %{count} öğe eklendi
+shelf.already_one|Zaten rafta
+shelf.already_other|%{count} öğenin tümü zaten rafta
+shelf.nothing_to_do|Raftaki öğeler zaten bu klasörde
+conflict.title|Bazı adlar zaten kullanılıyor
+conflict.one|“%{dest}” içinde zaten “%{name}” adlı bir öğe var.
+conflict.many|%{count} öğenin adı “%{dest}” içinde zaten kullanılıyor.
+conflict.merged|Aynı ada sahip klasörler birleştirilir ve içlerindeki aynı adlı öğeler de listelenir.
+conflict.for_all|Tümü için:
+conflict.all_keep_both|İkisini de tut
+conflict.all_replace|Tümünü değiştir
+conflict.all_skip|Tümünü atla
+conflict.keep_both|İkisini de tut
+conflict.replace|Değiştir
+conflict.skip|Atla
+conflict.go|Devam
+conflict.said_all|%{choice} olarak ayarlandı: %{count}. Başlamak için %{go} düğmesine basın
+conflict.list|Adı kullanılan öğeler
+conflict.incoming|Bu öğe: %{details}
+conflict.existing|Zaten orada olan: %{details}
+conflict.folder|Klasör
+conflict.newer|Daha yeni
+elevate.title_copy|“%{place}” konumuna kopyalamak için yönetici izni gerekiyor
+elevate.title_move|“%{place}” konumuna taşımak için yönetici izni gerekiyor
+elevate.title_delete|“%{name}” öğesini silmek için yönetici izni gerekiyor
+elevate.title_delete_many|%{count} öğeyi silmek için yönetici izni gerekiyor
+elevate.title_rename|“%{name}” öğesini yeniden adlandırmak için yönetici izni gerekiyor
+elevate.title_rename_many|%{count} öğeyi yeniden adlandırmak için yönetici izni gerekiyor
+elevate.title_new_folder|“%{place}” içinde klasör oluşturmak için yönetici izni gerekiyor
+elevate.title_new_file|“%{place}” içinde dosya oluşturmak için yönetici izni gerekiyor
+elevate.waiting_one|%{count} öğe bekliyor · %{done} tamamlandı
+elevate.waiting_other|%{count} öğe bekliyor · %{done} tamamlandı
+elevate.items_waiting_one|%{count} öğe bekliyor
+elevate.items_waiting_other|%{count} öğe bekliyor
+elevate.not_approved|Onaylanmadı. Hiçbir şey değiştirilmedi.
+elevate.skip|Atla
+elevate.continue|Devam
+elevate.no_prompt|Bu sistem yönetici izni isteyemiyor (pkexec veya bir polkit kimlik doğrulama aracısı eksik)
+elevate.not_here|Yönetici izni buraya ulaşmıyor: burası bir ağ paylaşımında veya bağlanmış uzak bir konumda ya da içine böyle bir konum bağlanmış
+elevate.abandoned|Yönetici olarak çalışan işlem iptal edildiğinde durmadı; Arke onu beklemeyi bıraktı ve işlem yine de tamamlanabilir
+elevate.polkit_description|Arke'de dosyaları yönetici olarak değiştir
+elevate.polkit_message|Arke'nin yalnızca bir yöneticinin değiştirebileceği dosyaları değiştirmesi için yönetici izni gerekiyor

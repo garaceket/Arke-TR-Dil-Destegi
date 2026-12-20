@@ -1,0 +1,170 @@
+drive.local|Yerel Disk
+drive.root|Dosya Sistemi
+drive.network|Ağ Sürücüsü
+drive.removable|Çıkarılabilir Disk
+drive.floppy|Disket Sürücüsü
+drive.cdrom|CD Sürücüsü
+drive.other|Sürücü
+error.format_failed|Sürücü biçimlendirilemedi.
+error.format_unsupported|Bu sürücü biçimlendirilemez.
+confirm.cancel|İptal
+confirm.recycle_title|Geri Dönüşüm Kutusuna taşınsın mı?
+confirm.recycle_one|“%{name}” Geri Dönüşüm Kutusuna taşınacak.
+confirm.recycle_many|%{count} öğe Geri Dönüşüm Kutusuna taşınacak.
+confirm.recycle_ok|Geri Dönüşüm Kutusuna taşı
+confirm.ext_title|Dosya adı uzantısı değiştirilsin mi?
+confirm.ext_body|“%{name}” olarak yeniden adlandırıldıktan sonra dosya her zamanki uygulamasında açılmayabilir.
+confirm.ext_ok|Yeniden adlandır
+error.terminal_failed|Terminal açılamadı: %{error}
+toast.extracting|“%{name}” ayıklanıyor
+toast.cancel|İptal
+toast.op_detail|%{op}: %{detail}
+toast.op_preparing|%{op}: hazırlanıyor…
+toast.op_progress|%{op}: %{done} tamamlandı
+toast.op_cancelling|%{op}: durduruluyor…
+toast.ops_running|Dosya işlemi sürüyor…
+toast.close|Kapat
+toast.undo|Geri al
+error.link_no_target|Bu bağlantının nereyi gösterdiği okunamadı: %{error}
+error.shortcut_no_target|Bu kısayol bir dosyayı veya klasörü göstermiyor
+error.shortcut_folder_gone|Bu kısayolun gösterdiği klasör artık yok
+error.cloud_pin_failed|Bu dosyaların nasıl tutulacağı değiştirilemedi: %{error}
+archive_password.title|Parolayı girin
+archive_password.intro|“%{name}” parolayla korunuyor.
+archive_password.ok|Ayıkla
+archive_password.wrong|Parola yanlış. Yeniden deneyin.
+archive.opened_copy|Bu bir kopyadır. Üzerinde yapılan değişiklikler arşive kaydedilmez.
+error.not_on_remote|Sunucudaki öğeler için kullanılamaz
+ops.list_separator|«, »
+fail.in_use_by|“%{name}” şu programlar tarafından kullanılıyor: %{apps}
+fail.app_pid|%{app} (PID %{pid})
+fail.more_apps|« ve %{count} tane daha»
+fail.in_use|“%{name}” başka bir programda açık
+fail.access_denied|“%{name}” için izin yok (erişim engellendi)
+fail.still_busy|“%{name}” hâlâ kullanımda; biraz sonra yeniden deneyin
+fail.read_only|“%{name}” salt okunur
+fail.too_long|“%{name}” öğesinin yolu çok uzun
+fail.no_recycle_bin|“%{name}” Geri Dönüşüm Kutusuna taşınamıyor
+fail.too_big_for_bin|“%{name}” Geri Dönüşüm Kutusu için çok büyük
+fail.bad_name|Geri Dönüşüm Kutusu “%{name}” adını kabul edemiyor
+fail.bad_name_inside|“%{name}”, Geri Dönüşüm Kutusunun kabul edemediği adlar içeriyor (nokta veya boşlukla biten ya da “con” gibi adlar)
+fail.disk_full|“%{name}” için yeterli alan yok
+fail.too_big_for_drive|“%{name}” bu sürücü için çok büyük: FAT32, 4 GB'tan büyük dosyaları tutamaz
+fail.offline|“%{name}” öğesinin ağ konumuna ulaşılamıyor
+fail.name_taken|Bu arada orada “%{name}” adlı bir öğe belirdi ve olduğu gibi bırakıldı
+fail.properties_lost|“%{name}” hedefin koruyamayacağı özelliklere sahip
+fail.drive_gone|Sürücüsü artık bağlı değil
+fail.into_itself|Hedef, öğenin kendi içinde
+fail.stopped|Bitmeden durduruldu
+fail.partly_deleted|“%{name}” yalnızca kısmen silindi; kalan kısmı hâlâ Geri Dönüşüm Kutusunda
+fail.many_one|%{count} öğe başarısız oldu: %{list}
+fail.many_other|%{count} öğe başarısız oldu: %{list}
+fail.why_names|%{why} (%{names})
+fail.more_items|« ve %{count} tane daha»
+fail.why_in_use|başka bir program tarafından kullanılıyor
+fail.why_denied|izin yok
+fail.why_still_busy|hâlâ kullanımda, biraz sonra yeniden deneyin
+fail.why_read_only|salt okunur
+fail.why_too_long|yol çok uzun
+fail.why_no_bin|Geri Dönüşüm Kutusuna taşınamıyor
+fail.why_bad_name|Geri Dönüşüm Kutusunun kabul edemediği adlar
+fail.why_disk_full|yeterli alan yok
+fail.why_too_big_for_drive|FAT32, 4 GB'tan büyük dosyaları tutamaz
+fail.why_name_taken|bu arada orada aynı ada sahip bir öğe belirdi
+fail.why_properties_lost|hedefin koruyamayacağı özellikler
+fail.why_offline|ağ konumuna ulaşılamıyor
+fail.why_gone|bulunamadı
+fail.why_other|beklenmeyen bir hata
+fail.sentence_gap|«. »
+fail.hint_close|Orada kapatıp yeniden deneyin.
+fail.hint_permanent|Kalıcı olarak silmek için “%{action}” komutunu kullanın.
+confirm.gap|« »
+confirm.no_bin_one|“%{name}” Geri Dönüşüm Kutusu olmayan bir sürücüde, bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz.
+confirm.no_bin_many|%{count} öğe Geri Dönüşüm Kutusu olmayan bir sürücüde, bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz.
+confirm.too_big_one|“%{name}” Geri Dönüşüm Kutusu için çok büyük, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.
+confirm.too_big_many|%{count} öğe Geri Dönüşüm Kutusu için çok büyük, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.
+confirm.bin_some_title|Bazı öğeler Geri Dönüşüm Kutusuna sığmıyor
+confirm.bin_some_one|%{total} öğeden %{count} tanesi sığmıyor, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.
+confirm.bin_some_other|%{total} öğeden %{count} tanesi sığmıyor, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.
+confirm.bin_none|%{count} öğenin hiçbiri Geri Dönüşüm Kutusuna sığmıyor, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.
+confirm.bin_fitting|Yalnızca sığanları sil
+confirm.bin_all|Tümünü sil
+confirm.lossy_title|Bazı özellikler korunamıyor
+confirm.lossy_one|“%{name}” hedefe kopyalanamayan özelliklere sahip.
+confirm.lossy_many|%{count} öğe hedefe kopyalanamayan özelliklere sahip (%{names}).
+confirm.lossy_copy|Onlar olmadan kopyala
+confirm.lossy_move|Onlar olmadan taşı
+confirm.no_bin_others_one|Diğer öğe Geri Dönüşüm Kutusuna taşınacak.
+confirm.no_bin_others_other|Diğer %{count} öğe Geri Dönüşüm Kutusuna taşınacak.
+ops.lossy_skipped_one|“%{name}” atlandı: hedef özelliklerini koruyamıyor
+ops.lossy_skipped_many|%{count} öğe atlandı: hedef özelliklerini koruyamıyor (%{names})
+ops.virtual_none|Dosyaların geldiği program onları teslim etmedi
+ops.drop_refused|Bu klasör bırakılan öğeleri kabul etmiyor
+ops.virtual_failed|“%{name}” geldiği programdan alınamadı: %{error}
+ops.crashed|Arke'nin içinde bir sorun oluştu; başka bir işlem yapılmadı
+error.command_failed|“%{name}” çalıştırılamadı: %{error}
+notice.address_copied|Adres kopyalandı
+notice.paths_copied_one|%{count} yol kopyalandı
+notice.paths_copied_other|%{count} yol kopyalandı
+notice.recycled_one|Geri Dönüşüm Kutusuna taşındı
+notice.recycled_other|%{count} öğe Geri Dönüşüm Kutusuna taşındı
+error.open_failed|%{name} açılamadı: %{error}
+error.links_not_copied|Klasör bağlantıları kopyalanmaz, bu yüzden özgün öğe korundu
+error.share_list|Bir sunucunun paylaşımları burada değiştirilemez
+error.open_blocked|%{error} (virüsten koruma yazılımı veya şirket ilkesi engelliyor olabilir)
+error.opens_with_arke|Windows bu dosya türünü Arke ile açıyor. Birlikte aç altında başka bir uygulama seçin
+error.no_app|Bu dosya türünü açacak bir uygulama ayarlanmamış
+error.no_terminal|Terminal uygulaması bulunamadı
+error.reveal_failed|Dosya Gezgini açılamadı: %{error}
+error.system_menu_failed|Sistem menüsü gösterilemedi: %{error}
+error.path|%{path}: %{error}
+extract.failed|%{name} ayıklanamadı: %{error}
+extract.windows10_format|Windows 10, %{format} dosyalarını desteklemiyor
+extract.cancelled_one|Ayıklama iptal edildi (%{count} dosya ayıklandı)
+extract.cancelled_other|Ayıklama iptal edildi (%{count} dosya ayıklandı)
+extract.done_one|%{count} dosya ayıklandı
+extract.done_other|%{count} dosya ayıklandı
+extract.skipped_existing_one|«, var olan %{count} dosya atlandı»
+extract.skipped_existing_other|«, var olan %{count} dosya atlandı»
+extract.skipped_unsafe_one|«, güvenli olmayan veya desteklenmeyen %{count} öğe atlandı»
+extract.skipped_unsafe_other|«, güvenli olmayan veya desteklenmeyen %{count} öğe atlandı»
+clip.failed|Dosyalar panoya konulamadı: %{error}
+clip.empty|Panoda dosya yok
+clip.remote_too_large|Pano için 512 MB'tan fazlası indirilemez. Bunun yerine öğeleri Arke'deki bir klasöre sürükleyin
+clip.busy|Pano başka bir program tarafından kullanılıyor
+clip.lock_failed|Pano şu anda kullanılamıyor; yeniden deneyin
+ops.same_folder|İki bölme de aynı klasörü gösteriyor
+ops.new_folder_name|Yeni klasör
+ops.new_text_file_name|Yeni Metin Belgesi
+ops.pasted_name|Yapıştırılan
+ops.new_shortcut_name|Yeni Kısayol
+ops.new_file_of_type|Yeni %{kind}
+ops.failed|Başarısız oldu (%{op}): %{error}
+ops.cancelled|İptal edildi: %{op}
+undo.nothing|Geri alınacak bir şey yok
+undo.missing|Geri alınamıyor: %{name} artık orada değil
+undo.unsupported|Burada geri alma kullanılamıyor
+undo.blocked|Son işlem geri alınamıyor, bu yüzden hiçbir şey geri alınmadı
+undo.extract_changed|%{name} ayıklandıktan sonra değişti, bu yüzden olduğu gibi bırakıldı
+op.undo|Geri alma
+toast.compressing|%{name} sıkıştırılıyor
+compress.done_one|%{count} dosya “%{name}” içine sıkıştırıldı
+compress.done_other|%{count} dosya “%{name}” içine sıkıştırıldı
+compress.cancelled|Sıkıştırma iptal edildi; yarım kalan dosya kaldırıldı
+compress.skipped|« (%{count} öğe atlandı: bağlantılar veya okunamayanlar)»
+compress.failed|%{name} sıkıştırılamadı: %{error}
+op.extract|Ayıklama
+op.compress|Sıkıştırma
+op.copy|Kopyalama
+op.move|Taşıma
+op.recycle|Geri Dönüşüm Kutusuna taşı
+op.delete_permanently|Kalıcı silme
+op.rename|Yeniden adlandırma
+op.new_folder|Yeni klasör
+op.new_file|Yeni dosya
+op.paste|Yapıştırma
+eject.done|%{name} güvenle çıkarılabilir
+eject.disc_done|%{name} çıkarıldı
+eject.failed|%{name} çıkarılamadı: %{error}
+eject.busy|kullanımda; onu kullanan programları kapatıp yeniden deneyin
+eject.busy_by|%{name} onu kullanıyor

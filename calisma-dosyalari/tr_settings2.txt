@@ -1,0 +1,160 @@
+settings.last_tab_home|Giriş'i aç
+settings.portable|Taşınabilir mod: her şey arke.exe'nin yanındaki veri klasöründe kalır; bu yüzden Windows'a yazacak seçenekler (Başlat menüsü, başlangıç, klasör işleme, arama hizmeti) kapalıdır.
+settings.sidebar_peek|İşaretçi pencerenin sol kenarında durduğunda daraltılmış kenar çubuğunu aç
+settings.sidebar_follow|Bu bilgisayar'ı geçerli klasöre kadar aç
+settings.list|Liste
+settings.show_hidden|Gizli öğeleri göster
+settings.show_protected|Korumalı sistem dosyalarını göster
+settings.show_protected_desc|pagefile.sys ve $Recycle.Bin gibi
+settings.hide_dotfiles|Noktayla başlayan adları gizli say
+settings.hide_dotfiles_desc|.git ve .vscode gibi
+settings.single_click|Öğeleri tek tıklamayla aç
+settings.single_click_desc|Seçmek için Ctrl+tıklama veya Shift+tıklama
+settings.point_to_select|İşaretçi üzerinde durduğunda öğeyi seç
+settings.preview|Önizleme bölmesi
+settings.preview_desc|Seçili öğeyi sağda gösterir
+settings.external_preview|Hızlı Bakış için önizleme programı
+settings.external_preview_desc|Ya da bir kanal: pipe:\\.\pipe\ad mesaj {file} || onu başlatan komut
+settings.external_preview_switch|Seçim değiştiğinde gönderilecek mesaj
+settings.external_preview_switch_desc|Önizlemesi açıkken kanala gönderilir; boş: kapalı
+settings.start|Yeni pencereler şurada açılır
+settings.keep_running_alone|Arke yönetici olarak veya başka bir hesapla çalışırken değil: o durumda son penceresiyle birlikte kapanır
+settings.start_words|başlangıç, oturum, geri yükle, yeniden aç, önceki sekmeler, son sekmeler
+settings.start_home|Kullanıcı klasörü
+settings.start_last|Son konum
+settings.search|Arama
+settings.global_search|Bu bilgisayarda ara
+settings.global_search_desc|Yerel sürücülerdeki dosya adlarını dizine ekler
+settings.show_extensions|Dosya adı uzantılarını göster
+settings.show_thumbnails|Küçük resimleri göster
+settings.show_thumbnails_desc|Büyük simgeler görünümündeki resimler için
+settings.clear_thumbnail_cache|Önbelleği temizle (%{size})
+settings.network_thumbnails|Ağ konumlarında küçük resimler
+settings.network_thumbnails_desc|Sunucudan okundukları için daha yavaş
+settings.network_thumbnails_words|ağ, nas, paylaşım, smb, unc, eşlenmiş sürücü, ağ sürücüsü, sunucu, fotoğraflar, resimler, önizlemeler, küçük resim yok
+settings.default_view|Varsayılan görünüm
+settings.view_details|Ayrıntılar
+settings.view_icons|Büyük simgeler
+settings.view_columns|Sütunlar
+settings.view_photos|Fotoğraflar
+settings.sort_by|Sıralama ölçütü
+settings.sort_by_desc|Kendiniz sıralamadığınız sekmeler için
+settings.sort_by_desc_folders|Kendiniz sıralamadığınız klasörler için
+settings.folder_views|Her klasör için görünümü hatırla
+settings.folder_views_desc|Klasörler en son orada seçtiğiniz görünüm, sıralama, gruplandırma ve sütunlarla yeniden açılır; içlerindeki klasörler de gruplandırma dışında aynısını izler
+settings.folder_views_reset|Klasör görünümlerini sıfırla
+settings.folder_views_none|Henüz hatırlanan yok
+settings.search_ranking|Sonuçlar
+settings.search_default|Varsayılan arama kapsamı
+settings.search_default_desc|Nasıl girerseniz girin, boş bir arama kutusunun başladığı yer
+settings.search_history|Açtıklarınızı öne al
+settings.search_history_desc|Sık açtığınız dosyalar önce gelir; geçmiş bu bilgisayarda kalır
+settings.remember_folders|Ziyaret ettiğiniz klasörleri hatırla
+settings.remember_folders_desc|Yol çubuğu, komut paleti ve görev çubuğu atlama listesi tarafından listelenir; kapalıyken yeni bir şey tutulmaz
+settings.remember_commands|Çalıştırdığınız komutları hatırla
+settings.remember_commands_desc|Komut paleti bunları önce listeler; kapalıyken yeni bir şey tutulmaz
+settings.search_history_clear|Geçmişi temizle
+settings.search_history_none|Henüz geçmiş yok
+settings.sort_direction|Sıra
+settings.ascending|Artan
+settings.descending|Azalan
+settings.folders|Klasörler
+settings.folders_first|Dosyalardan önce
+settings.folders_always_first|Her zaman önce
+settings.folders_mixed|Dosyalarla karışık
+settings.language|Dil
+settings.language_system|Sistem
+settings.columns|Görünür sütunlar
+settings.columns_desc|Ad her zaman gösterilir. Yeniden sıralamak için başlıkları sürükleyin
+settings.dates|Tarih biçimi
+settings.dates_short|Kısa (%{example})
+settings.dates_full|Tam (%{example})
+settings.size_units|Dosya boyutu birimleri
+settings.size_units_binary|1 KB = 1024 bayt (Windows gibi)
+settings.size_units_decimal|1 KB = 1000 bayt
+settings.kb_sizes|Boyutları her zaman KB olarak göster
+settings.kb_sizes_desc|Boyut sütununda, Dosya Gezgini gibi
+settings.autostart|Windows'ta oturum açtığımda başlat
+settings.autostart_desc|Pencere olmadan arka planda bekler
+settings.autostart_linux|Oturum açtığımda başlat
+settings.start_menu_linux|Arke'yi uygulama menüsünde göster
+settings.menu_entry_kind|Dosya Yöneticisi
+settings.menu_entry_comment|Dosyalarınıza göz atın ve onları yönetin
+settings.menu_entry_new_window|Yeni Pencere
+settings.tray|Simgeyi bildirim alanında göster
+settings.tray_missing|Bu masaüstü şu anda bildirim alanı simgesi göstermiyor. GNOME için AppIndicator uzantısı gerekir; uzantı olur olmaz simge görünür.
+settings.keep_running|Pencereler kapatıldıktan sonra çalışmaya devam et
+settings.keep_running_takeover|Bunu kapatmak, klasörlerin Arke'de açılmasını da durdurur
+settings.keep_running_desc|Bir dahaki sefere daha hızlı açılır
+settings.takeover|Klasörleri Arke'de aç
+settings.takeover_desc|“Klasörde göster” dahil, diğer uygulamaların açtığı klasörler Arke'de açılır; geri almak için kapatın
+settings.takeover_admin|Görev Yöneticisi gibi yönetici olarak çalışan programlar yine Dosya Gezgini'ni açar
+settings.takeover_admin_fix|Düzelt
+settings.takeover_icon|Bu bilgisayarda görev çubuğundaki Dosya Gezgini simgesi hâlâ Dosya Gezgini'ni açıyor; onu kaldırıp yerine Arke'yi sabitleyin
+settings.single_window|Tek pencere
+settings.single_window_desc|Başka yerlerden açılan klasörler yeni pencere olarak değil, sekme olarak açılır
+settings.win_e|Win+E ve Dosya Gezgini simgesi de Arke'yi açar
+settings.win_e_desc|Kapalı: kendiniz başlattığınız Dosya Gezgini, Dosya Gezgini olarak kalır
+settings.nav_scope|Geri ve ileri
+settings.nav_scope_desc|Bir sekme gidebileceği kadar geri gittiğinde, Geri sizi geldiğiniz sekmeye döndürür
+settings.nav_scope_across|Sekmeler arasında, gittiğiniz sırayla
+settings.nav_scope_within|Geçerli sekmenin içinde
+settings.swipe_nav|Geri ve ileri gitmek için kaydırın
+settings.swipe_nav_desc|Dokunmatik yüzeyde iki parmakla sola veya sağa kaydırın
+settings.fast_recycle|Hızlı Geri Dönüşüm Kutusu
+settings.fast_recycle_desc|Büyük klasörleri silmek beklemez; geri yükleme aynı şekilde çalışır
+settings.fast_copy|Hızlı kopyalama
+settings.fast_copy_desc|Yerel SSD'lerde birden çok dosyayı aynı anda kopyalar; gerisini Windows halleder
+settings.start_session|Son sekmeler
+settings.confirm_recycle|Geri Dönüşüm Kutusuna taşımadan önce sor
+settings.confirm_recycle_desc|Kalıcı silme her zaman onay gerektirir
+settings.drag_default|Hiçbir tuş basılı değilken dosyaları sürükleme
+settings.drag_default_explorer|Aynı sürücüde taşı, başka sürücüye kopyala
+settings.drag_default_copy|Her zaman kopyala
+settings.warn_extension|Dosya uzantısı değiştirilirken uyar
+settings.double_click_up|Yukarı gitmek için boş alana çift tıklayın
+settings.folder_sizes|Klasör boyutlarını hesapla
+settings.folder_sizes_desc|Yalnızca yerel sürücüler
+settings.about|Hakkında ve güncellemeler
+settings.about_tagline|Windows için hızlı bir dosya gezgini
+settings.about_tagline_linux|Linux için hızlı bir dosya gezgini
+settings.version_line|Sürüm %{version}
+settings.about_legal|Arke, AGPL-3.0 lisanslı özgür bir yazılımdır ve hiçbir garanti olmadan sunulur.
+settings.source_code|Kaynak kodu
+settings.licenses|Lisanslar
+settings.star_on_github|GitHub'da Arke'ye yıldız verin
+settings.settings_file|Ayarlar dosyası
+settings.version|Arke %{version}
+settings.open_folder|Ayarlar dosyasını göster
+settings.service|Canlı güncellemeler (arka plan hizmeti)
+settings.service_desc|Arke kapalıyken yapılan değişiklikler de yakalanır; yönetici onayı gerekir
+settings.service_outdated|Arke'nin başka bir sürümüyle yüklendiği için bu sürümün iyileştirmelerinden yararlanamıyor. Eşleşmesi için güncelleyin; yönetici onayı gerekir.
+settings.service_from_config|NixOS'ta bunu sisteminizin yapılandırması açar: Arke'nin flake'inin NixOS modülünü (github:Koimsurai/arke-packages) içe aktarın ve programs.arke.searchService.enable = true olarak ayarlayın.
+settings.service_by_config|Sisteminizin yapılandırmasında ayarlanır
+settings.service_update|Güncelle
+settings.service_install|Yükle
+settings.service_remove|Kaldır
+settings.skip_build_dirs|Derleme klasörlerini atla
+settings.skip_build_dirs_desc|node_modules, .git ve target gibi. Klasörlerin kendisi aramada yine görünür.
+settings.search_network|Ağ konumları
+settings.search_network_desc|Yalnızca bir konumu açtıktan sonra güncellenir; böylece boşta bekleyen NAS sürücüleri uyandırılmaz
+settings.search_index|Dizin
+settings.index_status|Dizin durumu
+settings.index_status_off|Bu bilgisayar araması kapalı, bu yüzden dizin tutulmuyor
+settings.index_status_starting|Başlatılıyor…
+settings.index_status_updating|Güncelleniyor
+settings.index_status_counting|Sayılıyor…
+settings.index_status_changed|Son değişiklik: %{when}
+settings.index_status_items_one|%{count} öğe
+settings.index_status_items_other|%{count} öğe
+settings.index_hot|Son bir saatte en çok güncellenen klasörler
+settings.index_hot_desc|Yalnızca %{count} değişiklikten fazlası olan klasörler listelenir. Birini hariç tutmak içindekileri arama sonuçlarının dışında bırakır; klasörün kendisi yine bulunabilir.
+settings.index_hot_changes_one|%{count} değişiklik
+settings.index_hot_changes_other|%{count} değişiklik
+settings.index_hot_exclude|Aramadan hariç tut
+settings.search_network_auto|Ağ sürücülerini ve son açılan paylaşımları otomatik olarak ekle
+settings.search_network_skip|Hariç tut
+settings.search_scope|Sürücüler
+settings.search_exclude|Bir klasörü hariç tut
+settings.search_exclude_hint|Klasör adı veya yolu
+settings.search_exclude_none|Hariç tutulacak klasör bulunamadı

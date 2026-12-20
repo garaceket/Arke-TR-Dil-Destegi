@@ -1,0 +1,140 @@
+window.minimize|Simge durumuna küçült
+window.maximize|Ekranı kapla
+window.restore|Geri yükle
+window.close|Pencereyi kapat
+ctx.paste|Yapıştır
+ctx.new_folder|Yeni klasör
+ctx.new_folder_tip|Yeni klasör
+ctx.view_details|Ayrıntılar
+ctx.view_icons|Büyük simgeler
+ctx.view_icons_xl|Çok büyük simgeler
+ctx.view_icons_medium|Orta boy simgeler
+ctx.view_icons_small|Küçük simgeler
+ctx.view_icons_custom|Simgeler, %{px} piksel
+ctx.split_on|İki bölmeye ayır
+ctx.split_off|Tek bölmeye dön
+menu.set_background|Arke arka planı olarak ayarla
+menu.import_settings|Arke ayarları olarak içe aktar
+openwith.title|Birlikte aç
+openwith.placeholder|Eklenecek programın yolu (.exe)
+openwith.add|Başka bir program ekle
+openwith.pick_title|Bir program seçin
+openwith.filter|Programlar
+openwith.remove|Kaldır
+menu.open_terminal|Terminalde aç
+menu.fit_column|Sütunu sığacak şekilde boyutlandır
+menu.fit_columns|Tüm sütunları sığacak şekilde boyutlandır
+menu.reset_column_order|Sütun sırasını sıfırla
+menu.group_by|Gruplandırma ölçütü
+menu.group_none|Yok
+menu.group_same_as_sort|Sıralamayla aynı
+menu.folders_own_group|Klasörler ayrı grup olsun
+menu.collapse_all_groups|Tüm grupları daralt
+menu.expand_all_groups|Tüm grupları genişlet
+menu.new|Yeni
+menu.new_folder|Yeni klasör
+menu.new_sub_folder|Klasör
+menu.new_shortcut|Kısayol
+menu.new_file_in|Yeni dosya…
+menu.new_folder_in|Yeni klasör…
+menu.search_in_folder|Bu klasörde ara
+menu.copy_relative_path|Göreli yolu kopyala
+menu.paste|Yapıştır
+menu.view_details|Ayrıntılar
+menu.view_icons|Büyük simgeler
+menu.view_icons_xl|Çok büyük simgeler
+menu.view_icons_medium|Orta boy simgeler
+menu.view_icons_small|Küçük simgeler
+menu.view|Görünüm
+menu.refresh|Yenile
+menu.copy_path|Yolu kopyala
+menu.open_in_explorer|Windows Dosya Gezgini'nde aç
+menu.reveal_in_explorer|Windows Dosya Gezgini'nde göster
+menu.open_in_file_manager|Dosya yöneticisinde aç
+menu.reveal_in_file_manager|Dosya yöneticisinde göster
+menu.scripts|Betikler
+menu.open|Aç
+menu.open_as_folder|Klasör olarak aç
+menu.open_in_new_tab|Yeni sekmede aç
+menu.ctrl_click|Ctrl+tıklama
+menu.extract_to|“%{name}\” klasörüne ayıkla
+menu.extract_each|Her birini kendi klasörüne ayıkla
+menu.extract_here|Buraya ayıkla
+menu.cut|Kes
+menu.copy|Kopyala
+menu.rename|Yeniden adlandır
+menu.delete|Sil
+menu.select_all|Tümünü seç
+menu.move_to_new_folder|Yeni klasöre taşı
+menu.copy_to_other_pane|Diğer bölmeye kopyala
+menu.move_to_other_pane|Diğer bölmeye taşı
+menu.new_text_file|Yeni metin belgesi
+menu.more_options|Diğer seçenekler
+menu.choose_app|Birlikte aç…
+menu.open_with_menu|Birlikte aç
+menu.choose_another_app|Başka bir uygulama seç
+menu.open_file_location|Dosya konumunu aç
+menu.remove_recent|Son dosyalardan kaldır
+menu.open_file_location_new_tab|Dosya konumunu yeni sekmede aç
+menu.go_to_link_target|Bağlantı hedefine git
+menu.keep_on_device|Her zaman bu cihazda tut
+menu.free_up_space|Yer aç
+menu.pin_hint|Bir komutu menüde tutmak için iğnesine tıklayın
+menu.pin_tip|Bir komutu en üste sabitleyin; beklemeden hazır olsun
+menu.pin_tip_ok|Anladım
+menu.reading_others|Diğer programların öğeleri okunuyor…
+menu.pin_command|Ana menüye sabitle
+menu.unpin_command|Ana menüden kaldır
+menu.host_start_failed|Windows menüsü yüklenemedi: %{error}
+jumplist.recent|Son kullanılanlar
+tray.open|Yeni pencere
+tray.takeover|Klasörleri Arke'de aç
+tray.quit|Arke'den çık
+tray.update|Arke %{version} sürümüne güncelle
+menu.host_blocked|Windows menüsü engellendi (genellikle virüsten koruma yazılımı tarafından)
+menu.host_gone|Windows menüsü kapandı; yeniden deneyin
+menu.host_timeout|Windows menüsü çok uzun sürdü
+menu.load_failed|Okunamadı: %{error}
+menu.thread_start_failed|Windows menüsü yüklenemedi
+menu.thread_gone|Windows menüsü kapandı
+menu.thread_no_reply|Windows menüsü yanıt vermiyor
+menu.expired|Bu menünün süresi doldu; yeniden açın
+menu.loading|Yükleniyor…
+menu.no_more_options|Başka seçenek yok
+menu.submenu_empty|(Boş)
+menu.copy_address|Adresi kopyala
+menu.copy_as_path|Yol olarak kopyala
+menu.edit_address|Adresi düzenle
+menu.clear_history|Geçmişi temizle
+menu.undo|Geri al
+menu.undo_op|Geri al: %{op}
+menu.open_new_window|Yeni pencerede aç
+menu.open_in_split|Bölünmüş bölmede aç
+menu.format_drive|Biçimlendir…
+menu.disk_cleanup|Disk Temizleme
+menu.properties|Özellikler
+menu.open_with|%{name} ile aç
+menu.compress|“%{name}” olarak sıkıştır
+dnd.items_one|%{count} öğe
+dnd.items_other|%{count} öğe
+dnd.menu_move|Taşı: %{dest}
+dnd.menu_copy|Kopyala: %{dest}
+dnd.menu_shortcut|Buraya kısayol oluştur
+dnd.menu_cancel|İptal
+dnd.shortcut_name|%{name} - Kısayol
+dnd.link_name|%{name} bağlantısı
+dnd.shortcut_failed|Kısayol oluşturulamadı: %{error}
+dnd.keys|Ctrl kopyala · Shift taşı · Alt seç
+dnd.keys_delete|Shift kalıcı olarak sil · Alt seç
+dnd.will_ask|Bir eylem seçmek için bırakın
+dnd.archive_fixed|Bu arşiv değiştirilemez
+dnd.phone_fixed|Cihaz buraya dosya kabul etmiyor
+dnd.no_target|Bir klasörün üzerine sürükleyin
+dnd.reading_shortcut|Kısayol okunuyor…
+dnd.open_with|%{dest} ile aç
+ctx.preview|Önizleme bölmesi (hızlı bakış için %{shortcut})
+ctx.view_photos|Fotoğraflar
+ctx.view_list|Liste
+ctx.view_columns|Sütunlar
+menu.redo_op|Yinele: %{op}
+menu.add_to_shelf|Rafa ekle

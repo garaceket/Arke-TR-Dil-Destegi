@@ -1,0 +1,191 @@
+list.empty_drop|Dosyaları buraya sürükleyin
+list.failed_title|“%{name}” açılamadı
+list.failed_edit|Yolu düzenle
+list.get_access|Kalıcı olarak erişim al…
+list.access_title|“%{name}” öğesini açmak için izniniz olmalı
+list.access_continue|Devam
+list.access_body|Bu klasöre henüz erişiminiz yok. Kalıcı olarak erişim almak için devam edin; Windows önce yönetici onayı ister.
+list.cannot_show|Bu konum gösterilemiyor
+preview.encoding|Kodlama
+preview.encoding_legacy|Sistem varsayılanı (ANSI)
+preview.archive_summary|%{files}, %{dirs} · açılmış hâli %{size}
+preview.archive_partial|« (yalnızca ilk parça)»
+preview.more_unknown|Gösterilmeyen başka öğeler var
+preview.taken|Çekim
+preview.camera|Kamera
+preview.lens|Lens
+preview.exposure|Pozlama
+preview.range|%{from} – %{to}
+preview.selected_one|%{count} öğe seçili
+preview.selected_other|%{count} öğe seçili
+preview.selected_parts|%{files}, %{dirs}
+preview.files_only_one|%{count} dosya
+preview.files_only_other|%{count} dosya
+preview.dirs_only_one|%{count} klasör
+preview.dirs_only_other|%{count} klasör
+preview.total_size|Toplam boyut
+preview.modified_range|Değiştirilme
+preview.by_type|Türe göre
+preview.other_types|Diğer türler: %{count}
+preview.too_many|Özetlenemeyecek kadar çok
+preview.more_items|%{count} tane daha
+search.index_network_total_one|Ağ: %{count} öğe
+search.index_network_total_other|Ağ: %{count} öğe
+search.index_network_items_one|%{count} öğe dizine eklendi
+search.index_network_items_other|%{count} öğe dizine eklendi
+search.index_network_building|Dizine ekleniyor…
+search.index_network_offline|« (%{count} çevrimdışı, son sonuçlar gösteriliyor)»
+search.index_network_unreachable|« (çevrimdışı, son sonuçlar gösteriliyor)»
+search.index_waiting|« · Kaynaklar yetersiz, daha sonra güncellenecek»
+search.index_partial|« · Hepsini izlemek için çok fazla klasör var; kalanı her gün güncellenir»
+search.index_network_large|Çok büyük: yalnızca kullandığınız klasörleri eklemeyi düşünün
+search.index_network_dormant|son sonuçlar; açtıktan sonra güncellenir
+search.index_network_waiting|Bir kez açtıktan sonra dizine eklenir
+props.items_one|%{count} öğe
+props.items_other|%{count} öğe
+props.n_files_one|%{count} dosya
+props.n_files_other|%{count} dosya
+props.n_folders_one|%{count} klasör
+props.n_folders_other|%{count} klasör
+props.contains|%{files}, %{folders}
+props.contains_label|İçerik
+props.unreadable_one|%{count} öğe okunamadı
+props.unreadable_other|%{count} öğe okunamadı
+props.bytes|%{size} (%{bytes} bayt)
+props.bytes_only|%{bytes} bayt
+props.at_least|en az %{size}
+props.size_on_disk|Diskteki boyutu
+props.accessed|Erişim tarihi
+props.calculating|Hesaplanıyor…
+props.stop|Durdur
+props.read_only|Salt okunur
+props.hidden|Gizli
+props.attr_failed|Öznitelik değiştirilemedi: %{error}
+props.rename_failed|Yeniden adlandırılamadı: %{error}
+props.opens_with|Birlikte açılacak program
+props.no_app|Program yok
+props.change|Değiştir…
+props.shortcut_target|Hedef
+props.used|Kullanılan
+props.free|Boş
+props.capacity|Kapasite
+props.file_system|Dosya sistemi
+props.windows_properties|Windows özellikleri…
+props.used_of|%{total} alanın %{used} kadarı kullanılıyor
+props.taken|Çekim tarihi
+props.act_open|Aç
+props.act_open_with|Birlikte aç…
+props.act_favorite|Sık kullanılanlara ekle
+props.act_unfavorite|Sık kullanılanlardan kaldır
+props.act_show|Klasörde göster
+props.general|Genel
+props.times|Zaman
+props.attributes|Öznitelikler ve güvenlik
+props.apply_inside|İçindeki öğelere uygula
+props.downloaded|İnternetten indirildi
+props.unblock|Engellemeyi kaldır
+props.hash_calculate|Hesapla
+props.hash_copy|Kopyala
+props.cancel|İptal
+props.space|Alanın nereye gittiği
+props.cat_code|Kod ve derleme
+props.cat_video|Video
+props.cat_images|Resimler
+props.cat_documents|Belgeler
+props.cat_audio|Ses
+props.cat_archives|Arşivler
+props.cat_other|Diğer
+props.close|Kapat
+split.drop_here|“%{name}” öğesini yan yana açmak için bırakın
+preview.dimensions|Boyutlar
+preview.duration|Uzunluk
+preview.bitrate|Bit hızı
+preview.frame_rate|Kare hızı
+preview.nothing_selected|Önizlemek için bir öğe seçin
+preview.info|Bilgi
+preview.hide_info|Ayrıntıları gizle
+preview.show_info|Ayrıntıları göster
+preview.md_link_tip|%{url}⏎Açmak için Ctrl+tıklama
+preview.md_image|[resim]
+preview.in_last_column|Son sütunda önizleniyor
+preview.cloud|Yalnızca çevrimiçi dosya; açıldığında indirilir
+preview.locked|Bu dosyayı görmek için parola gerekiyor
+search.index_enable_tip|Yerel sürücülerdeki dosya adlarını dizine ekle
+search.index_building|Dizine ekleniyor… %{count} bulundu
+search.index_updating|Bu bilgisayar: %{count} öğe · güncelleniyor
+search.index_ready|Bu bilgisayar: %{count} öğe
+search.syntax|ext:pdf  size:>10mb  dm:today
+search.index_rebuild|Dizini şimdi yeniden oluştur
+search.index_rebuild_live|Şimdi yeniden tara
+search.index_live|Bu bilgisayar: %{count} öğe · canlı
+search.service_install|Canlı güncellemeler: Arke kapalıyken yapılan değişikliklerin de algılanması için bir arka plan hizmeti yükleyin (yönetici onayı gerekir)
+search.service_live|Canlı güncelleniyor. Arka plan hizmetini kaldırmak için tıklayın.
+search.service_building|Dizin oluşturuluyor; bittiğinde canlı güncellemeler başlar. Arka plan hizmetini kaldırmak için tıklayın.
+search.service_offline|Arka plan hizmeti bağlı değil; şimdilik normal güncellemeler kullanılıyor. Kaldırmak için tıklayın.
+search.service_busy|Yönetici onayı bekleniyor…
+info.cached_refreshing|Son içerik gösteriliyor, yenileniyor…
+info.cached_offline|Son içerik gösteriliyor (sunucuya ulaşılamıyor)
+compare.sync_tip|Eşzamanlı gezinme
+compare.compare_tip|Klasörleri karşılaştır
+compare.working|Karşılaştırılıyor…
+compare.same|Aynı öğeler
+compare.differ_one|%{count} fark var
+compare.differ_other|%{count} fark var
+compare.select|Seç
+compare.select_tip|İki bölmedeki farkları seç
+compare.only_here|Yalnızca burada
+compare.newer|Daha yeni
+compare.older|Daha eski
+compare.differs|Farklı
+preview.pdf_unreadable|Bu PDF önizlenemiyor (korumalı veya hasarlı olabilir)
+preview.pdf_missing|Bu bilgisayardaki Windows'ta PDF önizleme bileşeni yok
+preview.pages|Sayfalar
+preview.gzip_name|İçerik
+preview.gzip_size|Özgün boyut
+preview.page_of|Sayfa %{page} / %{pages}
+preview.prev_page|Önceki sayfa
+preview.next_page|Sonraki sayfa
+preview.office_unreadable|Bu dosya önizlenemiyor
+preview.office_protected|Bu dosya parolayla korunuyor
+preview.office_too_large|Önizlenemeyecek kadar büyük
+preview.office_truncated|Önizleme kısaltıldı
+preview.office_image|Resim
+preview.sheet_partial|İlk %{rows} satır ve %{cols} sütun gösteriliyor
+preview.sheet_more_rows|İlk %{rows} satır gösteriliyor
+preview.sheet_more_cols|İlk %{cols} sütun gösteriliyor
+preview.sheet_empty|Bu sayfa boş
+preview.sheets|Sayfalar
+preview.slides|Slaytlar
+preview.slide_of|Slayt %{page} / %{pages}
+preview.prev_slide|Önceki slayt
+preview.next_slide|Sonraki slayt
+preview.slide_n|Slayt %{n}
+preview.slide_no_text|Bu slaytta metin yok
+preview.ql_key_move|Önceki / sonraki
+preview.ql_key_pages|Sayfalar
+preview.ql_key_play|Oynat / duraklat
+preview.ql_key_seek|5 sn geri / ileri
+preview.ql_key_fullscreen|Tam ekran
+preview.video_fullscreen|Tam ekran
+preview.video_exit_fullscreen|Tam ekrandan çık
+preview.video_play|Oynat
+preview.video_pause|Duraklat
+preview.video_mute|Sesi kapat
+preview.video_unmute|Sesi aç
+preview.video_cant_play|Bu video burada oynatılamıyor.
+preview.no_preview|Önizleme yok
+preview.position|%{index} / %{total}
+preview.prev_item|Önceki öğe
+preview.next_item|Sonraki öğe
+preview.zoom_fit|Sığdır
+preview.zoom_tip|Sığdır ile gerçek boyut arasında geçiş yap (tekerlek de yakınlaştırır)
+preview.doc_zoom_tip|%100'e dön (Ctrl+tekerlek veya Ctrl+= ve Ctrl+- yakınlaştırır)
+preview.pages_n_one|%{count} sayfa
+preview.pages_n_other|%{count} sayfa
+preview.slides_n_one|%{count} slayt
+preview.slides_n_other|%{count} slayt
+preview.sheets_n_one|%{count} sayfa
+preview.sheets_n_other|%{count} sayfa
+tabs.drop_new_window|Yeni pencerede açmak için bırakın
+tabs.drop_into_window|Bu pencereye taşımak için bırakın
+tabs.all|Tüm sekmeler

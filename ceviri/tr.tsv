@@ -1,0 +1,2043 @@
+# Arke Türkçe çevirisi (tr) — 2029 metin
+# Biçim: anahtar<TAB>Türkçe metin<TAB>İngilizce kaynak metin. ⏎ satır sonudur.
+# Arke'nin kendi aracıyla birleştirmek için:  cargo xtask i18n merge tr ceviri/tr.tsv
+# (önce crates/lang/src/lib.rs içinde tr girişi olmalı; bkz. README.md)
+# ─── crates/app/locales/browse.yml
+place.profile	Kullanıcı klasörü	User folder
+place.desktop	Masaüstü	Desktop
+place.downloads	İndirilenler	Downloads
+place.documents	Belgeler	Documents
+place.pictures	Resimler	Pictures
+place.music	Müzik	Music
+place.videos	Videolar	Videos
+nav.back	Geri	Back
+nav.forward	İleri	Forward
+nav.back_to	%{folder} klasörüne geri dön	Back to %{folder}
+nav.forward_to	%{folder} klasörüne ilerle	Forward to %{folder}
+nav.up	Yukarı	Up
+nav.refresh	Yenile	Refresh
+path.placeholder	Bir yol yazın, ör. C:\Windows veya %USERPROFILE%	Type a path, e.g. C:\Windows or %USERPROFILE%
+filter.placeholder	Ara	Search
+filter.placeholder_in	%{folder} içinde ara	Search %{folder}
+filter.chip_tip	Bu filtreyi arama kutusunda göster	Show this filter in the search box
+filter.search_placeholder	Alt klasörlerde ara	Search subfolders
+filter.search_in_placeholder	%{name} alt klasörlerinde ara	Search subfolders of %{name}
+filter.computer_placeholder	Bu bilgisayarda ara	Search this PC
+search.results_in	%{place} içindeki arama sonuçları	Search results in %{place}
+scope.here	Bu klasör	This folder
+scope.subfolders	Alt klasörler	Subfolders
+scope.computer	Bu bilgisayar	This PC
+scope.here_hint	Siz yazdıkça filtreler	Filters as you type
+scope.subfolders_hint	Bu klasör ve altındaki her şey	This folder and everything under it
+scope.search_in_hint	%{name} ve altındaki her şey	%{name} and everything under it
+scope.chip_tip	Arama seçenekleri (Alt+↓)	Search options (Alt+↓)
+scope.open_hint	Seçenekler için Alt+↓	Alt+↓ for options
+scope.keys_hint	Hareket için oklar · Seçmek için Enter · Kapatmak için Esc	Arrows to move · Enter to choose · Esc to close
+scope.section	Arama yeri	Search in
+search.panel	Arama seçenekleri	Search options
+search.in_place	%{place} içinde ara	Search in %{place}
+search.close_to_path	Aramayı temizle ve yolu göster	Clear the search and show the path
+scope.computer_off	Bu bilgisayarda arama kapalı	Searching this PC is off
+scope.enable	Aç	Turn on
+scope.computer_prompt	Bu bilgisayarda aramak için bir ad yazın	Type a name to search this PC
+scope.results_incomplete	dizin oluşturulurken sonuçlar eksik olabilir	results may be incomplete while indexing
+scope.building_hint	Dizin hazır olunca sonuçlar görünür	Results appear once the index is ready
+scope.widen_subfolders	Alt klasörlerde ara	Search subfolders
+scope.top_hits	En iyi %{count} eşleşme	Top %{count} matches
+scope.widen_computer	Bu bilgisayarda ara	Search this PC
+scope.search_here	Bu klasörde ara	Search this folder
+scope.contents_unavailable	Bu bilgisayar dosyaların içinde arama yapamaz	This PC can't search inside files
+scope.contents_unavailable_hint	Dizin yalnızca adları bilir. Dosyaların içine bakmak için bu klasörde veya alt klasörlerinde arayın.	The index only knows names. Search this folder or its subfolders to look inside files.
+filter.type	Tür	Type
+filter.size	Boyut	Size
+filter.date	Değiştirme tarihi	Date modified
+filter.contents	İçerik	Contents
+filter.contents_tip	Dosya içeriklerinde ara	Search in file contents
+filter.contents_unavailable	Bu bilgisayar için kullanılamaz: dizin yalnızca adları bilir	Not available for This PC: the index only knows names
+filter.contents_remote	Sunucularda kullanılamaz: her dosyanın indirilmesi gerekir	Not available on servers: every file would be downloaded
+filter.remove	Filtreyi kaldır	Remove filter
+filter.type_folder	Klasörler	Folders
+filter.type_document	Belgeler	Documents
+filter.type_image	Resimler	Images
+filter.type_audio	Ses	Audio
+filter.type_video	Video	Video
+filter.type_archive	Arşivler	Archives
+filter.type_code	Kod	Code
+filter.type_app	Uygulamalar	Apps
+filter.size_over	%{size} üzeri	Over %{size}
+filter.size_empty	Boş	Empty
+filter.date_today	Bugün	Today
+filter.date_week	Bu hafta	This week
+filter.date_month	Bu ay	This month
+filter.date_year	Bu yıl	This year
+filter.section	Filtreler	Filters
+filter.clear_all	Filtreleri temizle	Clear filters
+filter.any_type	Herhangi bir tür	Any type
+filter.any_size	Herhangi bir boyut	Any size
+filter.any_date	Herhangi bir zaman	Any time
+filter.custom	Özel: %{term}	Custom: %{term}
+filter.contents_desc	content: sonrasına yazılan metni, PDF'ler ve Office belgeleri dahil dosyaların içinde bulur	Finds text inside files, PDFs and Office documents included, typed after content:
+search.content_match	İçerik eşleşmesi: %{line}	Content match: %{line}
+filter.remove_named	%{name} filtresini kaldır	Remove filter %{name}
+filter.conditions_one	%{count} filtre	1 filter
+filter.conditions_other	%{count} filtre	%{count} filters
+view.options	Görünüm seçenekleri	View options
+view.sort	Sırala	Sort
+view.layout	Düzen	Layout
+view.icons	Simgeler	Icons
+view.icon_size	Simge boyutu	Icon size
+view.icon_px	%{px} piksel	%{px} px
+view.photos	Fotoğraflar	Photos
+view.photo_size	Resim boyutu	Picture size
+view.list	Liste	List
+photos.month_year	%{month} %{year}	%{month} %{year}
+photos.day_month_year	%{day} %{month} %{year}	%{month} %{day}, %{year}
+photos.months	Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık	January,February,March,April,May,June,July,August,September,October,November,December
+photos.months_of	Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık	January,February,March,April,May,June,July,August,September,October,November,December
+photos.months_short	Oca,Şub,Mar,Nis,May,Haz,Tem,Ağu,Eyl,Eki,Kas,Ara	Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec
+photos.undated	Tarih yok	No date
+photos.jump	Bir aya git	Go to a month
+photos.timeline	Zaman çizelgesi	Timeline
+photos.sort_by_date	Zaman çizelgesi için tarihe göre sırala	Sort by date for the timeline
+view.density	Yoğunluk	Density
+view.tree_desc	İçeriğini burada görmek için bir klasörün yanındaki oka tıklayın	Click the arrow next to a folder to see its contents here
+sel.count	%{count} seçili	%{count} selected
+sel.left_out_one	 (%{count} klasör sayılmadan)	 (not counting 1 folder)
+sel.left_out_other	 (%{count} klasör sayılmadan)	 (not counting %{count} folders)
+sel.calculate_size	Boyutu hesapla	Calculate size
+sel.calculate	Hesapla	Calculate
+sel.modified	Değiştirilme: %{date}	Modified %{date}
+sel.created	Oluşturulma: %{date}	Created %{date}
+sel.copy_to	%{name} konumuna kopyala	Copy to %{name}
+sel.move_to	%{name} konumuna taşı	Move to %{name}
+sel.open	Aç	Open
+sel.cut	Kes	Cut
+sel.copy	Kopyala	Copy
+sel.rename	Yeniden adlandır	Rename
+sel.more	Diğer eylemler	More actions
+sel.delete	Sil	Delete
+info.matched_one	%{count} eşleşme	1 match
+info.matched_other	%{count} eşleşme	%{count} matches
+info.showing_first	 (ilk %{count} gösteriliyor)	 (showing the first %{count})
+info.scanned	%{count} öğe tarandı	Scanned %{count} items
+info.content_read_one	%{count} dosya okundu	Read 1 file
+info.content_read_other	%{count} dosya okundu	Read %{count} files
+info.content_reading	İçerikler aranıyor… %{total} dosyadan %{read} tanesi	Searching contents… %{read} of %{total} files
+info.searching	Aranıyor… %{scanned}	Searching… %{scanned}
+info.truncated	Çok fazla sonuç var; aramayı daraltın	Too many results; narrow the search
+info.unreadable_one	%{count} klasör okunamadı	1 folder couldn't be read
+info.unreadable_other	%{count} klasör okunamadı	%{count} folders couldn't be read
+info.filtered	%{total} öğeden %{shown} tanesi eşleşiyor	%{shown} of %{total} items match
+info.items_one	%{count} öğe	1 item
+info.items_other	%{count} öğe	%{count} items
+time.today	Bugün %{time}	Today %{time}
+time.yesterday	Dün %{time}	Yesterday %{time}
+time.this_year	%{day}.%{month}	%{month}/%{day}
+time.date	%{day}.%{month}.%{year}	%{year}/%{month}/%{day}
+path.edit_tip	Bir yol yazmak için tıklayın	Click to type a path
+path.no_folders	Klasör yok	No folders
+path.history	Son konumlar	Recent locations
+path.no_history	Son konum yok	No recent locations
+path.suggest_hint	↑↓ seç · Tab tamamla · Enter git	↑↓ choose · Tab complete · Enter go
+group.today	Bugün	Today
+group.yesterday	Dün	Yesterday
+group.this_week	Bu haftanın başlarında	Earlier this week
+group.last_week	Geçen hafta	Last week
+group.this_month	Bu ayın başlarında	Earlier this month
+group.last_month	Geçen ay	Last month
+group.this_year	Bu yılın başlarında	Earlier this year
+group.year	%{year}	%{year}
+group.future	Gelecekte	In the future
+group.unknown	Bilinmiyor	Unknown
+group.other	Diğer	Other
+group.no_extension	Uzantı yok	No extension
+group.no_attributes	Öznitelik yok	No attributes
+group.size_empty	Boş (0 KB)	Empty (0 KB)
+group.size_tiny	Çok küçük (0 – 16 KB)	Tiny (0 – 16 KB)
+group.size_small	Küçük (16 KB – 1 MB)	Small (16 KB – 1 MB)
+group.size_medium	Orta (1 – 128 MB)	Medium (1 – 128 MB)
+group.size_large	Büyük (128 MB – 1 GB)	Large (128 MB – 1 GB)
+group.size_huge	Çok büyük (1 – 4 GB)	Huge (1 – 4 GB)
+group.size_gigantic	Devasa (> 4 GB)	Gigantic (> 4 GB)
+key.with	%{label} (%{shortcut})	%{label} (%{shortcut})
+info.hidden	%{count} gizli (göstermek için %{shortcut})	%{count} hidden (%{shortcut} to show)
+info.hidden_short	%{count} gizli	%{count} hidden
+info.size_files	Dosyalarda %{size}	%{size} in files
+info.size_total	Alt klasörlerle %{size}	%{size} with subfolders
+info.size_show	Klasörün boyutunu göster	Show the folder's size
+info.size_hide	Klasörün boyutunu gizle	Hide the folder's size
+info.loading	Yükleniyor…	Loading…
+info.device_rereading	Windows cihazı yeniden okuyor; bu birkaç dakika sürebilir	Windows is re-reading the device, which can take a few minutes
+col.name	Ad	Name
+col.location	Konum	Location
+col.created	Oluşturma tarihi	Date created
+col.modified	Değiştirme tarihi	Date modified
+col.type	Tür	Type
+col.size	Boyut	Size
+col.extension	Uzantı	Extension
+col.attributes	Öznitelikler	Attributes
+col.permissions	İzinler	Permissions
+col.link_target	Bağlantı hedefi	Link target
+col.dimensions	Boyutlar	Dimensions
+col.packed	Sıkıştırılmış boyut	Compressed size
+col.ratio	Oran	Ratio
+ctx.extract	Ayıkla	Extract
+props.method	Sıkıştırma yöntemi	Compression method
+archive.locked	Parola gerekiyor	Needs the password
+col.sort_hint	Buna göre de sıralamak için Shift+tıklama	Shift+click to also sort by this
+list.here	(bu klasör)	(this folder)
+list.search_prompt	Bu klasörde ve alt klasörlerinde aramak için bir ad yazın	Type a name to search this folder and its subfolders
+list.search_in_prompt	%{name} ve alt klasörlerinde aramak için bir ad yazın	Type a name to search %{name} and its subfolders
+list.no_match	Eşleşen öğe yok	No matching items
+list.similar	Benzer sonuçlar	Similar results
+list.similar_only	Tam eşleşme yok; benzer sonuçlar gösteriliyor	No exact matches; showing similar results
+list.searching	Aranıyor…	Searching…
+list.searching_contents	Dosya içerikleri aranıyor…	Searching file contents…
+list.no_filter_match	Filtreyle eşleşen öğe yok	No items match the filter
+list.no_filter_hint	Filtreyi temizlemek için Esc tuşuna basın	Press Esc to clear the filter
+list.empty	Bu klasör boş	This folder is empty
+list.blank_disc	Bu disk boş	This disc is blank
+list.blank_disc_hint	Arke henüz disk yazamıyor.	Arke can't burn discs yet.
+list.burn_in_explorer	Dosya Gezgini ile yaz	Burn with File Explorer
+list.no_shares	Paylaşılan klasör yok	No shared folders
+list.empty_archive	Bu arşiv boş	This archive is empty
+list.archive_left_out	Yalnızca bağlantılar veya adları ayıklanması güvenli olmayan öğeler içeriyor	It only has links, or items whose names are unsafe to extract
+list.empty_hint	Dosyaları buraya sürükleyin ya da yeni klasör için %{shortcut} tuşlarına basın	Drag files here, or press %{shortcut} for a new folder
+list.empty_drop	Dosyaları buraya sürükleyin	Drag files here
+list.failed_title	“%{name}” açılamadı	Couldn't open “%{name}”
+list.failed_edit	Yolu düzenle	Edit path
+list.get_access	Kalıcı olarak erişim al…	Get access permanently…
+list.access_title	“%{name}” öğesini açmak için izniniz olmalı	You need permission to open “%{name}”
+list.access_continue	Devam	Continue
+list.access_body	Bu klasöre henüz erişiminiz yok. Kalıcı olarak erişim almak için devam edin; Windows önce yönetici onayı ister.	You don't have access to this folder yet. Continue to get access to it permanently; Windows asks for administrator approval first.
+list.cannot_show	Bu konum gösterilemiyor	This location can't be shown
+preview.encoding	Kodlama	Encoding
+preview.encoding_legacy	Sistem varsayılanı (ANSI)	System default (ANSI)
+preview.archive_summary	%{files}, %{dirs} · açılmış hâli %{size}	%{files}, %{dirs} · %{size} unpacked
+preview.archive_partial	 (yalnızca ilk parça)	 (first part only)
+preview.more_unknown	Gösterilmeyen başka öğeler var	More items not shown
+preview.taken	Çekim	Taken
+preview.camera	Kamera	Camera
+preview.lens	Lens	Lens
+preview.exposure	Pozlama	Exposure
+preview.range	%{from} – %{to}	%{from} – %{to}
+preview.selected_one	%{count} öğe seçili	1 item selected
+preview.selected_other	%{count} öğe seçili	%{count} items selected
+preview.selected_parts	%{files}, %{dirs}	%{files}, %{dirs}
+preview.files_only_one	%{count} dosya	1 file
+preview.files_only_other	%{count} dosya	%{count} files
+preview.dirs_only_one	%{count} klasör	1 folder
+preview.dirs_only_other	%{count} klasör	%{count} folders
+preview.total_size	Toplam boyut	Total size
+preview.modified_range	Değiştirilme	Modified
+preview.by_type	Türe göre	By type
+preview.other_types	Diğer türler: %{count}	Other types: %{count}
+preview.too_many	Özetlenemeyecek kadar çok	Too many to summarize
+preview.more_items	%{count} tane daha	%{count} more
+search.index_network_total_one	Ağ: %{count} öğe	Network: 1 item
+search.index_network_total_other	Ağ: %{count} öğe	Network: %{count} items
+search.index_network_items_one	%{count} öğe dizine eklendi	1 item indexed
+search.index_network_items_other	%{count} öğe dizine eklendi	%{count} items indexed
+search.index_network_building	Dizine ekleniyor…	Indexing…
+search.index_network_offline	 (%{count} çevrimdışı, son sonuçlar gösteriliyor)	 (%{count} offline, showing the last results)
+search.index_network_unreachable	 (çevrimdışı, son sonuçlar gösteriliyor)	 (offline, showing the last results)
+search.index_waiting	 · Kaynaklar yetersiz, daha sonra güncellenecek	 · Low on resources, updating later
+search.index_partial	 · Hepsini izlemek için çok fazla klasör var; kalanı her gün güncellenir	 · Too many folders to follow them all; the rest updates daily
+search.index_network_large	Çok büyük: yalnızca kullandığınız klasörleri eklemeyi düşünün	Very large: consider adding only the folders you use
+search.index_network_dormant	son sonuçlar; açtıktan sonra güncellenir	last results; updates after you open it
+search.index_network_waiting	Bir kez açtıktan sonra dizine eklenir	Indexed after you open it once
+props.items_one	%{count} öğe	%{count} item
+props.items_other	%{count} öğe	%{count} items
+props.n_files_one	%{count} dosya	%{count} file
+props.n_files_other	%{count} dosya	%{count} files
+props.n_folders_one	%{count} klasör	%{count} folder
+props.n_folders_other	%{count} klasör	%{count} folders
+props.contains	%{files}, %{folders}	%{files}, %{folders}
+props.contains_label	İçerik	Contains
+props.unreadable_one	%{count} öğe okunamadı	%{count} item could not be read
+props.unreadable_other	%{count} öğe okunamadı	%{count} items could not be read
+props.bytes	%{size} (%{bytes} bayt)	%{size} (%{bytes} bytes)
+props.bytes_only	%{bytes} bayt	%{bytes} bytes
+props.at_least	en az %{size}	%{size}, at least
+props.size_on_disk	Diskteki boyutu	Size on disk
+props.accessed	Erişim tarihi	Date accessed
+props.calculating	Hesaplanıyor…	Calculating…
+props.stop	Durdur	Stop
+props.read_only	Salt okunur	Read-only
+props.hidden	Gizli	Hidden
+props.attr_failed	Öznitelik değiştirilemedi: %{error}	Could not change the attribute: %{error}
+props.rename_failed	Yeniden adlandırılamadı: %{error}	Could not rename: %{error}
+props.opens_with	Birlikte açılacak program	Opens with
+props.no_app	Program yok	No program
+props.change	Değiştir…	Change…
+props.shortcut_target	Hedef	Target
+props.used	Kullanılan	Used
+props.free	Boş	Free
+props.capacity	Kapasite	Capacity
+props.file_system	Dosya sistemi	File system
+props.windows_properties	Windows özellikleri…	Windows properties…
+props.used_of	%{total} alanın %{used} kadarı kullanılıyor	%{used} used of %{total}
+props.taken	Çekim tarihi	Date taken
+props.act_open	Aç	Open
+props.act_open_with	Birlikte aç…	Open with…
+props.act_favorite	Sık kullanılanlara ekle	Add to favorites
+props.act_unfavorite	Sık kullanılanlardan kaldır	Remove from favorites
+props.act_show	Klasörde göster	Show in folder
+props.general	Genel	General
+props.times	Zaman	Time
+props.attributes	Öznitelikler ve güvenlik	Attributes and security
+props.apply_inside	İçindeki öğelere uygula	Apply to items inside
+props.downloaded	İnternetten indirildi	Downloaded from the internet
+props.unblock	Engellemeyi kaldır	Unblock
+props.hash_calculate	Hesapla	Calculate
+props.hash_copy	Kopyala	Copy
+props.cancel	İptal	Cancel
+props.space	Alanın nereye gittiği	Where the space goes
+props.cat_code	Kod ve derleme	Code and build
+props.cat_video	Video	Video
+props.cat_images	Resimler	Images
+props.cat_documents	Belgeler	Documents
+props.cat_audio	Ses	Audio
+props.cat_archives	Arşivler	Archives
+props.cat_other	Diğer	Other
+props.close	Kapat	Close
+split.drop_here	“%{name}” öğesini yan yana açmak için bırakın	Drop to open “%{name}” side by side
+preview.dimensions	Boyutlar	Dimensions
+preview.duration	Uzunluk	Length
+preview.bitrate	Bit hızı	Bit rate
+preview.frame_rate	Kare hızı	Frame rate
+preview.nothing_selected	Önizlemek için bir öğe seçin	Select an item to preview it
+preview.info	Bilgi	Info
+preview.hide_info	Ayrıntıları gizle	Hide details
+preview.show_info	Ayrıntıları göster	Show details
+preview.md_link_tip	%{url}⏎Açmak için Ctrl+tıklama	%{url}⏎Ctrl+click to open
+preview.md_image	[resim]	[image]
+preview.in_last_column	Son sütunda önizleniyor	Previewed in the last column
+preview.cloud	Yalnızca çevrimiçi dosya; açıldığında indirilir	Online-only file; it downloads when opened
+preview.locked	Bu dosyayı görmek için parola gerekiyor	A password is needed to see this file
+search.index_enable_tip	Yerel sürücülerdeki dosya adlarını dizine ekle	Index file names on local drives
+search.index_building	Dizine ekleniyor… %{count} bulundu	Indexing… %{count} found
+search.index_updating	Bu bilgisayar: %{count} öğe · güncelleniyor	This PC: %{count} items · updating
+search.index_ready	Bu bilgisayar: %{count} öğe	This PC: %{count} items
+search.syntax	ext:pdf  size:>10mb  dm:today	ext:pdf  size:>10mb  dm:today
+search.index_rebuild	Dizini şimdi yeniden oluştur	Rebuild the index now
+search.index_rebuild_live	Şimdi yeniden tara	Rescan now
+search.index_live	Bu bilgisayar: %{count} öğe · canlı	This PC: %{count} items · live
+search.service_install	Canlı güncellemeler: Arke kapalıyken yapılan değişikliklerin de algılanması için bir arka plan hizmeti yükleyin (yönetici onayı gerekir)	Live updates: install a background service so changes made while Arke is closed are picked up too (needs administrator approval)
+search.service_live	Canlı güncelleniyor. Arka plan hizmetini kaldırmak için tıklayın.	Updating live. Click to remove the background service.
+search.service_building	Dizin oluşturuluyor; bittiğinde canlı güncellemeler başlar. Arka plan hizmetini kaldırmak için tıklayın.	Building the index; live updates start when it's done. Click to remove the background service.
+search.service_offline	Arka plan hizmeti bağlı değil; şimdilik normal güncellemeler kullanılıyor. Kaldırmak için tıklayın.	The background service isn't connected; using normal updates for now. Click to remove it.
+search.service_busy	Yönetici onayı bekleniyor…	Waiting for administrator approval…
+info.cached_refreshing	Son içerik gösteriliyor, yenileniyor…	Showing last contents, refreshing…
+info.cached_offline	Son içerik gösteriliyor (sunucuya ulaşılamıyor)	Showing last contents (server unreachable)
+compare.sync_tip	Eşzamanlı gezinme	Synchronized browsing
+compare.compare_tip	Klasörleri karşılaştır	Compare folders
+compare.working	Karşılaştırılıyor…	Comparing…
+compare.same	Aynı öğeler	Same items
+compare.differ_one	%{count} fark var	1 differs
+compare.differ_other	%{count} fark var	%{count} differ
+compare.select	Seç	Select
+compare.select_tip	İki bölmedeki farkları seç	Select the differences in both panes
+compare.only_here	Yalnızca burada	Only here
+compare.newer	Daha yeni	Newer
+compare.older	Daha eski	Older
+compare.differs	Farklı	Differs
+preview.pdf_unreadable	Bu PDF önizlenemiyor (korumalı veya hasarlı olabilir)	This PDF can't be previewed (it may be protected or damaged)
+preview.pdf_missing	Bu bilgisayardaki Windows'ta PDF önizleme bileşeni yok	This PC's Windows has no PDF preview component
+preview.pages	Sayfalar	Pages
+preview.gzip_name	İçerik	Contains
+preview.gzip_size	Özgün boyut	Original size
+preview.page_of	Sayfa %{page} / %{pages}	Page %{page} of %{pages}
+preview.prev_page	Önceki sayfa	Previous page
+preview.next_page	Sonraki sayfa	Next page
+preview.office_unreadable	Bu dosya önizlenemiyor	Can't preview this file
+preview.office_protected	Bu dosya parolayla korunuyor	This file is password-protected
+preview.office_too_large	Önizlenemeyecek kadar büyük	Too large to preview
+preview.office_truncated	Önizleme kısaltıldı	Preview truncated
+preview.office_image	Resim	Image
+preview.sheet_partial	İlk %{rows} satır ve %{cols} sütun gösteriliyor	Showing the first %{rows} rows and %{cols} columns
+preview.sheet_more_rows	İlk %{rows} satır gösteriliyor	Showing the first %{rows} rows
+preview.sheet_more_cols	İlk %{cols} sütun gösteriliyor	Showing the first %{cols} columns
+preview.sheet_empty	Bu sayfa boş	This sheet is empty
+preview.sheets	Sayfalar	Sheets
+preview.slides	Slaytlar	Slides
+preview.slide_of	Slayt %{page} / %{pages}	Slide %{page} of %{pages}
+preview.prev_slide	Önceki slayt	Previous slide
+preview.next_slide	Sonraki slayt	Next slide
+preview.slide_n	Slayt %{n}	Slide %{n}
+preview.slide_no_text	Bu slaytta metin yok	No text on this slide
+preview.ql_key_move	Önceki / sonraki	Previous / next
+preview.ql_key_pages	Sayfalar	Pages
+preview.ql_key_play	Oynat / duraklat	Play / pause
+preview.ql_key_seek	5 sn geri / ileri	Back / forward 5 s
+preview.ql_key_fullscreen	Tam ekran	Full screen
+preview.video_fullscreen	Tam ekran	Full screen
+preview.video_exit_fullscreen	Tam ekrandan çık	Exit full screen
+preview.video_play	Oynat	Play
+preview.video_pause	Duraklat	Pause
+preview.video_mute	Sesi kapat	Mute
+preview.video_unmute	Sesi aç	Unmute
+preview.video_cant_play	Bu video burada oynatılamıyor.	This video can't be played here.
+preview.no_preview	Önizleme yok	No preview available
+preview.position	%{index} / %{total}	%{index} of %{total}
+preview.prev_item	Önceki öğe	Previous item
+preview.next_item	Sonraki öğe	Next item
+preview.zoom_fit	Sığdır	Fit
+preview.zoom_tip	Sığdır ile gerçek boyut arasında geçiş yap (tekerlek de yakınlaştırır)	Switch between fit and actual size (the wheel zooms too)
+preview.doc_zoom_tip	%100'e dön (Ctrl+tekerlek veya Ctrl+= ve Ctrl+- yakınlaştırır)	Back to 100% (Ctrl+wheel or Ctrl+= and Ctrl+- zoom)
+preview.pages_n_one	%{count} sayfa	1 page
+preview.pages_n_other	%{count} sayfa	%{count} pages
+preview.slides_n_one	%{count} slayt	1 slide
+preview.slides_n_other	%{count} slayt	%{count} slides
+preview.sheets_n_one	%{count} sayfa	1 sheet
+preview.sheets_n_other	%{count} sayfa	%{count} sheets
+tabs.drop_new_window	Yeni pencerede açmak için bırakın	Release to open in a new window
+tabs.drop_into_window	Bu pencereye taşımak için bırakın	Release to move to this window
+tabs.all	Tüm sekmeler	All tabs
+# ─── crates/app/locales/first_run.yml
+update.title	Güncellemeler	Updates
+update.desc_short	Sürüm kanalı, otomatik denetimler ve yeni sürümleri yükleme	Release channel, automatic checks and installing new versions
+update.desc	Geçerli sürüm: Arke %{version}	Current version: Arke %{version}
+update.channel	Kanal	Channel
+update.channel_desc	Kararlı en güvenli olanıdır; RC bir sonraki sürümdür; Nightly her gün güncellenir	Stable is the safest; RC is the next release; Nightly updates daily
+update.auto	Otomatik olarak güncelle	Update automatically
+update.auto_desc	Yaklaşık saatte bir denetler ve arka planda indirir; Arke bir sonraki yeniden başladığında yükler	Checks about once an hour and downloads in the background; installs the next time Arke restarts
+update.check	Şimdi denetle	Check now
+update.checking	Denetleniyor…	Checking…
+update.never_checked	Henüz denetlenmedi	Not checked yet
+update.up_to_date	Güncelsiniz	You're up to date
+update.available	Arke %{version} kullanılabilir	Arke %{version} is available
+update.notes	Yenilikler	What's new
+update.install	İndir ve güncelle	Download and update
+update.downloading	%{version} indiriliyor: %{got} / %{total} MB	Downloading %{version}: %{got} / %{total} MB
+update.downloading_short	İndiriliyor…	Downloading…
+update.ready	%{version} indirildi; güncellemek için Arke'yi yeniden başlatın	%{version} downloaded; restart Arke to update
+update.ready_short	Güncellemek için yeniden başlatın	Restart to update
+update.restart	Şimdi yeniden başlat	Restart now
+update.restart_after_ops	Dosya görevleri bitince yeniden başlar	Restarts when file tasks finish
+update.found_downloading	%{version} bulundu, arka planda indiriliyor (yüzde %{percent})	Found %{version}, downloading in the background %{percent}%
+update.found_downloading_start	%{version} bulundu, arka planda indiriliyor	Found %{version}, downloading in the background
+update.last_checked	Son denetim: %{when}	Last checked: %{when}
+update.ahead_of_stable	Bu test sürümü kararlı sürümden daha yeni; %{version} yayımlandığında Arke kararlı kanala geçer	This test version is newer than the stable release; Arke switches to the stable channel when %{version} is released
+update.failed	Güncellenemedi: %{error}	Couldn't update: %{error}
+update.rolled_back	yeni sürüm başlatılamadı (virüsten koruma yazılımı engellemiş olabilir), bu yüzden Arke bu sürümde kalıyor. Virüsten koruma yazılımınızda arke.exe'ye izin verip yeniden güncelleyin. (%{error})	the new version couldn't start (antivirus software may have blocked it), so Arke stays on this version. Allow arke.exe in your antivirus and update again. (%{error})
+update.setup_canceled	yükleyici yüklemeden önce durdu (örneğin Windows onay istemi reddedildi), bu yüzden Arke bu sürümde kalıyor. Yeniden denemek için tekrar güncelleyin.	the installer stopped before installing (for example, the Windows approval prompt was declined), so Arke stays on this version. Update again to retry.
+update.canceled_short	Güncellenmedi	Not updated
+update.canceled	%{version} yüklenmedi: yükleyici yüklemeden önce durdu (örneğin Windows onay istemi reddedildi). Arke bu sürümde kalıyor.	%{version} wasn't installed: the installer stopped before installing (for example, the Windows approval prompt was declined). Arke stays on this version.
+update.retry	Yeniden dene	Try again
+update.failed_short	Denetlenemedi	Couldn't check
+update.managed	Güncellemeler %{manager} üzerinden gelir. Güncellemek için `%{command}` komutunu çalıştırın.	Updates come through %{manager}. Run `%{command}` to update.
+update.repository	Arke'nin paket deposu eklendiğinde %{manager} Arke'nin yeni sürümlerini görür.	%{manager} sees new versions of Arke once Arke's package repository is added.
+update.repository_how	Nasıl eklenir	How to add it
+update.no_source	Bu derlemenin bir güncelleme kaynağı yok	This build has no update source
+update.bad_hash	indirilen dosya sağlama toplamıyla eşleşmiyor	the download doesn't match its checksum
+update.bad_signature	indirilen dosya Arke tarafından imzalanmamış, bu yüzden yüklenmedi	the download isn't signed by Arke, so it wasn't installed
+update.route	İndirme yolu	Download route
+update.route_desc	Yalnızca güncellemeler için. Boş bırakılırsa doğrudan GitHub kullanılır	Only for updates. Empty uses GitHub directly
+update.route_placeholder	https://yansı/ veya sunucu:bağlantı-noktası	https://mirror/ or host:port
+update.route_not_https	Bir https:// adresi ya da sunucu:bağlantı-noktası biçiminde bir proxy kullanın	Use an https:// address, or a proxy as host:port
+update.route_socks	SOCKS desteklenmiyor. Proxy'nin HTTP veya karma bağlantı noktasını kullanın	SOCKS isn't supported. Use the proxy's HTTP or mixed port
+update.route_bad	Bir https:// adresi veya sunucu:bağlantı-noktası değil	Not an https:// address or a host:port
+update.route_used	Son güncelleme isteği %{host} üzerinden gitti	Last update request went through %{host}
+update.route_fell_back	%{host} çalışmadı (%{error}), bu yüzden doğrudan GitHub kullanıldı	%{host} didn't work (%{error}), so GitHub was used directly
+update.cannot_replace	arke.exe değiştirilemedi (%{error}); bunun yerine sürüm sayfasından indirin	couldn't replace arke.exe (%{error}); download it from the release page instead
+update.badge	Güncelle	Update
+update.notice_body	Siz güncellemeyi seçene kadar hiçbir şey değişmez; yeni sürüm Arke yeniden başladığında başlar	Nothing changes until you choose to update; the new version starts when Arke restarts
+whats_new.title	Yenilikler	What's new
+whats_new.link	Bu sürümdeki yenilikler	What's new in this version
+whats_new.auto	Güncellemeden sonra yenilikleri göster	Show what's new after updating
+whats_new.auto_desc	Bir güncellemeden sonra, yeni sürümde öne çıkanlar varsa bir kez sekme açar; diğer güncellemeler yalnızca bildirim gösterir	After an update, opens a tab once if the new version has highlights; other updates only show a notice
+whats_new.updated	Arke artık %{version}	Arke is now %{version}
+whats_new.since	%{version} sürümünden bu yana değişenler	What changed since %{version}
+whats_new.not_installed	Henüz yüklenmedi. Notlar sürüm sayfasından, İngilizce olarak gelir	Not installed yet. The notes come from the release page, in English
+whats_new.not_installed_tag	Kullanılabilir	Available
+whats_new.testing	Test aşamasında	In testing
+whats_new.no_notes	Bu sürüm için not yok	No notes for this version
+whats_new.reopen	Bu sayfayı Ayarlar › Hakkında ve güncellemeler bölümünden yeniden açabilirsiniz	You can open this page again from Settings › About and updates
+whats_new.changelog	Tüm değişiklik günlüğü	Full changelog
+whats_new.star	Arke işinize yarıyorsa, GitHub'da bir ⭐ başkalarının da onu bulmasına yardımcı olur.	If Arke is useful to you, a ⭐ on GitHub helps other people find it.
+whats_new.others	Diğer yeni özellikler ve düzeltmeler	Other new features and fixes
+whats_new.group_count	%{heading} %{count}	%{heading} %{count}
+whats_new.notice_title	%{version} sürümüne güncellendi	Updated to %{version}
+whats_new.notice_open	Nelerin değiştiğini görün	See what changed
+welcome.later_hint	Bunları daha sonra Ayarlar › Genel ve Ayarlar › Tümleştirme bölümlerinden değiştirebilirsiniz	You can change these later in Settings › General and Settings › Integration
+onboarding.welcome	Arke'ye hoş geldiniz	Welcome to Arke
+onboarding.source_title	Hangi programdan geliyorsunuz?	Where are you coming from?
+onboarding.source_desc	Arke alıştığınız şekilde çalışabilir. Her şey daha sonra Ayarlar'dan değiştirilebilir.	Arke can work the way you're used to. Everything can be changed later in Settings.
+onboarding.from_explorer	Windows Dosya Gezgini	Windows File Explorer
+onboarding.changes	Başla şunları değiştirir:	Get started changes:
+onboarding.no_changes	Arke zaten bu şekilde çalışıyor.	Arke already works this way.
+onboarding.column	%{name} sütunu	%{name} column
+onboarding.on	Açık	On
+onboarding.off	Kapalı	Off
+onboarding.look_title	Bir görünüm seçin	Pick a look
+onboarding.look_desc	Değişiklikler hemen görünür.	Changes show right away.
+onboarding.connect_title	Klasörler Arke'de açılsın mı?	Open folders in Arke?
+onboarding.connect_desc	Arke'nin Dosya Gezgini'nin işlerinden ne kadarını üstleneceğini seçin.	Choose how much of File Explorer's work Arke takes on.
+onboarding.takeover_off	Dosya Gezgini'ni koru	Keep File Explorer
+onboarding.takeover_off_linux	Geçerli dosya yöneticisini koru	Keep the current file manager
+onboarding.takeover_off_desc	Arke yalnızca siz başlattığınızda açılır	Arke opens only when you start it
+onboarding.takeover_folders_desc	Diğer uygulamalardaki klasörler Arke'de açılır	Folders from other apps open in Arke
+onboarding.takeover_all	Win+E de	Also Win+E
+onboarding.takeover_all_desc	Win+E ve Dosya Gezgini simgesi de Arke'yi açar	Win+E and the File Explorer icon open Arke too
+onboarding.registry_note	Arke kendini yalnızca sizin hesabınız için, HKEY_CURRENT_USER\Software\Classes altında kaydeder. Kapatıldığında orada ne varsa aynen geri konur.	Arke registers itself for your account only, under HKEY_CURRENT_USER\Software\Classes. Turning it off puts back exactly what was there.
+onboarding.registry_none	Windows'ta hiçbir şey değişmez.	Nothing changes in Windows.
+onboarding.background_needed	Klasörleri Arke'de açmak için gerekli	Needed to open folders in Arke
+onboarding.pins_title	Hızlı erişim klasörlerinizi getirin	Bring your Quick access folders
+onboarding.pins_desc	Dosya Gezgini'nde sabitlenmiş klasörler sık kullanılanlarınıza eklenir. Dosya Gezgini olduğu gibi kalır.	Folders pinned in File Explorer, added to your favorites. File Explorer stays as it is.
+onboarding.pins_reading	Hızlı erişim okunuyor…	Reading Quick access…
+onboarding.pins_failed	Dosya Gezgini'nin Hızlı erişim listesi okunamadı.	File Explorer's Quick access couldn't be read.
+onboarding.pins_title_linux	Yer imli klasörlerinizi getirin	Bring your bookmarked folders
+onboarding.pins_desc_linux	Dosya yöneticinizde yer imi eklenmiş klasörler sık kullanılanlarınıza eklenir. Dosya yöneticisi olduğu gibi kalır.	Folders bookmarked in your file manager, added to your favorites. The file manager stays as it is.
+onboarding.pins_reading_linux	Yer imleri okunuyor…	Reading bookmarks…
+onboarding.pins_failed_linux	Dosya yöneticisinin yer imleri okunamadı.	The file manager's bookmarks couldn't be read.
+onboarding.pins_none	Orada sabitlenmiş her şey zaten sık kullanılanlarınızda.	Everything pinned there is already in your favorites.
+onboarding.whats_new_title	Yeni: karşılama sayfası	New: the welcome page
+onboarding.whats_new_body	Arke'ye daha önce hangi dosya yöneticisini kullandığınızı söyleyin, bir görünüm ve sekmelerin yerini seçin, Arke'nin klasörlerinizi açıp açmayacağına karar verin.	Tell Arke which file manager you used before, pick a look and where the tabs go, and choose whether Arke opens your folders.
+onboarding.whats_new_open	Karşılama sayfasını aç	Open the welcome page
+onboarding.settings_title	Karşılama sayfası	Welcome page
+onboarding.settings_desc	Nereden geldiğiniz, görünüm ve Arke'nin klasörleri nasıl açtığı	Where you're coming from, the look, and how Arke opens folders
+onboarding.settings_open	Yeniden aç	Reopen
+welcome.lead	Çoğu kişinin sevdiği şekilde ayarlandı: Başla'ya basın. Hepsini daha sonra Ayarlar'dan değiştirebilirsiniz.	Already set the way most people like it: press Get started. You can change any of it later in Settings.
+welcome.start	Başla	Get started
+welcome.customize	Özelleştir	Customize
+welcome.sum_source	Önceki program	Coming from
+welcome.sum_look	Görünüm	Look
+welcome.sum_connect	Klasörleri açma	Opening folders
+welcome.sum_pins	Hızlı erişim	Quick access
+welcome.source_arke	Arke olduğu gibi	Arke as it is
+welcome.source_keep	Arke'nin ayarları olduğu gibi kalır.	Arke's settings stay as they are.
+welcome.source_sub_one	%{count} ayar orada çalıştığı gibi ayarlandı	1 setting is set the way it works there
+welcome.source_sub_other	%{count} ayar orada çalıştığı gibi ayarlandı	%{count} settings are set the way it works there
+welcome.pins_nothing	Getirilecek klasör yok	No folders to bring in
+welcome.pins_value_one	Sabitlenmiş %{count} klasörü sık kullanılanlarınıza getir	Bring 1 pinned folder to your favorites
+welcome.pins_value_other	Sabitlenmiş %{count} klasörü sık kullanılanlarınıza getir	Bring %{count} pinned folders to your favorites
+welcome.pins_sub	%{names}. Dosya Gezgini olduğu gibi kalır.	%{names}. File Explorer stays as it is.
+welcome.pins_sub_linux	%{names}. Dosya yöneticisi olduğu gibi kalır.	%{names}. The file manager stays as it is.
+welcome.sum_pins_linux	Yer imleri	Bookmarks
+welcome.will_title	Başla şunları yapacak:	Get started will:
+welcome.will_nothing	Başla hiçbir şeyi değiştirmez: her ayar olduğu gibi kalır.	Get started changes nothing: every setting stays as it is.
+welcome.will_preset_one	%{count} ayarı %{program} gibi çalışacak şekilde ayarla	Set 1 setting the way %{program} works
+welcome.will_preset_other	%{count} ayarı %{program} gibi çalışacak şekilde ayarla	Set %{count} settings the way %{program} works
+welcome.will_setting	%{name}: %{value}	%{name}: %{value}
+welcome.will_pins_one	Sık kullanılanlarınıza %{count} klasör ekle	Add 1 folder to your favorites
+welcome.will_pins_other	Sık kullanılanlarınıza %{count} klasör ekle	Add %{count} folders to your favorites
+welcome.tip	Karşılama sayfasını Ayarlar › Hakkında ve güncellemeler bölümünden yeniden açabilirsiniz.	You can open the welcome page again in Settings › About and updates.
+# ─── crates/app/locales/menus.yml
+window.minimize	Simge durumuna küçült	Minimize
+window.maximize	Ekranı kapla	Maximize
+window.restore	Geri yükle	Restore
+window.close	Pencereyi kapat	Close window
+ctx.paste	Yapıştır	Paste
+ctx.new_folder	Yeni klasör	New folder
+ctx.new_folder_tip	Yeni klasör	New folder
+ctx.view_details	Ayrıntılar	Details
+ctx.view_icons	Büyük simgeler	Large icons
+ctx.view_icons_xl	Çok büyük simgeler	Extra large icons
+ctx.view_icons_medium	Orta boy simgeler	Medium icons
+ctx.view_icons_small	Küçük simgeler	Small icons
+ctx.view_icons_custom	Simgeler, %{px} piksel	Icons, %{px} px
+ctx.split_on	İki bölmeye ayır	Split into two panes
+ctx.split_off	Tek bölmeye dön	Back to one pane
+menu.set_background	Arke arka planı olarak ayarla	Set as Arke background
+menu.import_settings	Arke ayarları olarak içe aktar	Import as Arke settings
+openwith.title	Birlikte aç	Open with
+openwith.placeholder	Eklenecek programın yolu (.exe)	Path to a program (.exe) to add
+openwith.add	Başka bir program ekle	Add another program
+openwith.pick_title	Bir program seçin	Choose a program
+openwith.filter	Programlar	Programs
+openwith.remove	Kaldır	Remove
+menu.open_terminal	Terminalde aç	Open in Terminal
+menu.fit_column	Sütunu sığacak şekilde boyutlandır	Size column to fit
+menu.fit_columns	Tüm sütunları sığacak şekilde boyutlandır	Size all columns to fit
+menu.reset_column_order	Sütun sırasını sıfırla	Reset column order
+menu.group_by	Gruplandırma ölçütü	Group by
+menu.group_none	Yok	None
+menu.group_same_as_sort	Sıralamayla aynı	Same as sort
+menu.folders_own_group	Klasörler ayrı grup olsun	Folders as their own group
+menu.collapse_all_groups	Tüm grupları daralt	Collapse all groups
+menu.expand_all_groups	Tüm grupları genişlet	Expand all groups
+menu.new	Yeni	New
+menu.new_folder	Yeni klasör	New folder
+menu.new_sub_folder	Klasör	Folder
+menu.new_shortcut	Kısayol	Shortcut
+menu.new_file_in	Yeni dosya…	New file…
+menu.new_folder_in	Yeni klasör…	New folder…
+menu.search_in_folder	Bu klasörde ara	Search in this folder
+menu.copy_relative_path	Göreli yolu kopyala	Copy relative path
+menu.paste	Yapıştır	Paste
+menu.view_details	Ayrıntılar	Details
+menu.view_icons	Büyük simgeler	Large icons
+menu.view_icons_xl	Çok büyük simgeler	Extra large icons
+menu.view_icons_medium	Orta boy simgeler	Medium icons
+menu.view_icons_small	Küçük simgeler	Small icons
+menu.view	Görünüm	View
+menu.refresh	Yenile	Refresh
+menu.copy_path	Yolu kopyala	Copy path
+menu.open_in_explorer	Windows Dosya Gezgini'nde aç	Open in Windows File Explorer
+menu.reveal_in_explorer	Windows Dosya Gezgini'nde göster	Show in Windows File Explorer
+menu.open_in_file_manager	Dosya yöneticisinde aç	Open in File Manager
+menu.reveal_in_file_manager	Dosya yöneticisinde göster	Show in File Manager
+menu.scripts	Betikler	Scripts
+menu.open	Aç	Open
+menu.open_as_folder	Klasör olarak aç	Open as a folder
+menu.open_in_new_tab	Yeni sekmede aç	Open in new tab
+menu.ctrl_click	Ctrl+tıklama	Ctrl+click
+menu.extract_to	“%{name}\” klasörüne ayıkla	Extract to “%{name}\”
+menu.extract_each	Her birini kendi klasörüne ayıkla	Extract each to its own folder
+menu.extract_here	Buraya ayıkla	Extract here
+menu.cut	Kes	Cut
+menu.copy	Kopyala	Copy
+menu.rename	Yeniden adlandır	Rename
+menu.delete	Sil	Delete
+menu.select_all	Tümünü seç	Select all
+menu.move_to_new_folder	Yeni klasöre taşı	Move to new folder
+menu.copy_to_other_pane	Diğer bölmeye kopyala	Copy to other pane
+menu.move_to_other_pane	Diğer bölmeye taşı	Move to other pane
+menu.new_text_file	Yeni metin belgesi	New text document
+menu.more_options	Diğer seçenekler	More options
+menu.choose_app	Birlikte aç…	Open with…
+menu.open_with_menu	Birlikte aç	Open with
+menu.choose_another_app	Başka bir uygulama seç	Choose another app
+menu.open_file_location	Dosya konumunu aç	Open file location
+menu.remove_recent	Son dosyalardan kaldır	Remove from recent files
+menu.open_file_location_new_tab	Dosya konumunu yeni sekmede aç	Open file location in new tab
+menu.go_to_link_target	Bağlantı hedefine git	Go to link target
+menu.keep_on_device	Her zaman bu cihazda tut	Always keep on this device
+menu.free_up_space	Yer aç	Free up space
+menu.pin_hint	Bir komutu menüde tutmak için iğnesine tıklayın	Click a command's pin to keep it in the menu
+menu.pin_tip	Bir komutu en üste sabitleyin; beklemeden hazır olsun	Pin a command to keep it at the top, ready without waiting
+menu.pin_tip_ok	Anladım	Got it
+menu.reading_others	Diğer programların öğeleri okunuyor…	Reading other programs' items…
+menu.pin_command	Ana menüye sabitle	Pin to the main menu
+menu.unpin_command	Ana menüden kaldır	Unpin from the main menu
+menu.host_start_failed	Windows menüsü yüklenemedi: %{error}	Couldn't load the Windows menu: %{error}
+jumplist.recent	Son kullanılanlar	Recent
+tray.open	Yeni pencere	New window
+tray.takeover	Klasörleri Arke'de aç	Open folders in Arke
+tray.quit	Arke'den çık	Quit Arke
+tray.update	Arke %{version} sürümüne güncelle	Update to Arke %{version}
+menu.host_blocked	Windows menüsü engellendi (genellikle virüsten koruma yazılımı tarafından)	The Windows menu was blocked (usually by antivirus)
+menu.host_gone	Windows menüsü kapandı; yeniden deneyin	The Windows menu closed; try again
+menu.host_timeout	Windows menüsü çok uzun sürdü	The Windows menu took too long
+menu.load_failed	Okunamadı: %{error}	Couldn't read: %{error}
+menu.thread_start_failed	Windows menüsü yüklenemedi	Couldn't load the Windows menu
+menu.thread_gone	Windows menüsü kapandı	The Windows menu closed
+menu.thread_no_reply	Windows menüsü yanıt vermiyor	The Windows menu isn't responding
+menu.expired	Bu menünün süresi doldu; yeniden açın	This menu has expired; open it again
+menu.loading	Yükleniyor…	Loading…
+menu.no_more_options	Başka seçenek yok	No other options
+menu.submenu_empty	(Boş)	(Empty)
+menu.copy_address	Adresi kopyala	Copy address
+menu.copy_as_path	Yol olarak kopyala	Copy as path
+menu.edit_address	Adresi düzenle	Edit address
+menu.clear_history	Geçmişi temizle	Clear history
+menu.undo	Geri al	Undo
+menu.undo_op	Geri al: %{op}	Undo %{op}
+menu.open_new_window	Yeni pencerede aç	Open in new window
+menu.open_in_split	Bölünmüş bölmede aç	Open in split pane
+menu.format_drive	Biçimlendir…	Format…
+menu.disk_cleanup	Disk Temizleme	Disk Cleanup
+menu.properties	Özellikler	Properties
+menu.open_with	%{name} ile aç	Open with %{name}
+menu.compress	“%{name}” olarak sıkıştır	Compress to “%{name}”
+dnd.items_one	%{count} öğe	1 item
+dnd.items_other	%{count} öğe	%{count} items
+dnd.menu_move	Taşı: %{dest}	Move to %{dest}
+dnd.menu_copy	Kopyala: %{dest}	Copy to %{dest}
+dnd.menu_shortcut	Buraya kısayol oluştur	Create shortcuts here
+dnd.menu_cancel	İptal	Cancel
+dnd.shortcut_name	%{name} - Kısayol	%{name} - Shortcut
+dnd.link_name	%{name} bağlantısı	Link to %{name}
+dnd.shortcut_failed	Kısayol oluşturulamadı: %{error}	Couldn't create the shortcut: %{error}
+dnd.keys	Ctrl kopyala · Shift taşı · Alt seç	Ctrl copy · Shift move · Alt choose
+dnd.keys_delete	Shift kalıcı olarak sil · Alt seç	Shift delete permanently · Alt choose
+dnd.will_ask	Bir eylem seçmek için bırakın	Release to choose an action
+dnd.archive_fixed	Bu arşiv değiştirilemez	This archive can't be changed
+dnd.phone_fixed	Cihaz buraya dosya kabul etmiyor	The device doesn't take files here
+dnd.no_target	Bir klasörün üzerine sürükleyin	Drag onto a folder
+dnd.reading_shortcut	Kısayol okunuyor…	Reading the shortcut…
+dnd.open_with	%{dest} ile aç	Open with %{dest}
+ctx.preview	Önizleme bölmesi (hızlı bakış için %{shortcut})	Preview pane (%{shortcut} for quick look)
+ctx.view_photos	Fotoğraflar	Photos
+ctx.view_list	Liste	List
+ctx.view_columns	Sütunlar	Columns
+menu.redo_op	Yinele: %{op}	Redo %{op}
+menu.add_to_shelf	Rafa ekle	Add to shelf
+access.open	A	O
+access.open_tab	N	B
+access.new	Y	W
+access.new_folder	Y	N
+access.new_sub_folder	L	F
+access.new_shortcut	K	S
+access.new_text	Y	T
+access.new_file_in	Y	N
+access.new_folder_in	K	F
+access.search_folder	B	S
+access.fav_add	S	Q
+access.fav_remove	S	Q
+access.fav_file_add	S	Q
+access.fav_file_remove	S	Q
+access.terminal	T	T
+access.extract_to	N	T
+access.extract_each	B	T
+access.extract_here	U	E
+access.set_bg	P	S
+access.import	Y	S
+access.compress	L	P
+access.move_new	Ş	F
+access.new_window	P	E
+access.open_split	B	S
+access.hide_place	K	H
+access.link	F	G
+access.file_location	Y	E
+access.choose_app	B	H
+access.choose_other	B	C
+access.shelf	R	L
+access.copy_path	O	A
+access.copy_rel	G	V
+access.reveal	W	X
+access.reveal_linux	C	X
+access.props	Z	R
+access.more	D	I
+access.keep	H	K
+access.free	E	U
+access.cut	K	T
+access.copy	O	C
+access.copy_item	K	C
+access.select_all	T	A
+access.rename	A	M
+access.delete	S	D
+access.paste	P	P
+access.undo	G	U
+access.undo_op	G	U
+access.redo_op	N	D
+access.refresh	E	E
+access.open_explorer	W	X
+access.open_explorer_linux	C	F
+access.view	R	V
+access.view_details	A	D
+access.view_icons	S	I
+access.view_list	L	L
+access.view_columns	T	C
+access.view_photos	F	P
+access.sort_by	L	O
+access.asc	A	A
+access.desc	Z	D
+access.copy_address	K	A
+access.copy_as_path	Y	C
+access.edit_address	A	E
+access.clear_history	G	H
+access.fit_col	B	S
+access.fit_cols	T	A
+access.reset_cols	S	R
+access.drop_move	T	M
+access.drop_copy	K	C
+access.drop_shortcut	B	S
+access.drop_recycle	G	R
+access.drop_delete	O	D
+access.drop_cancel	P	A
+access.sync	M	N
+access.compare	K	M
+access.move_list	Y	L
+access.move_tiles	U	V
+access.disconnect	A	D
+access.eject	R	E
+access.format	M	O
+access.cleanup	D	C
+access.search_net	E	P
+access.forget	L	H
+access.secure	G	S
+access.pin_tab	K	P
+access.dup_tab	L	D
+access.close_tab	M	C
+access.close_others	D	O
+access.close_all	T	T
+access.close_right	A	L
+access.close_dups	R	U
+access.rename_tab	Y	M
+access.reopen_tab	N	R
+access.unsplit	B	B
+access.close_side	E	S
+access.save_ws	O	W
+access.win_min	S	M
+access.win_max	E	A
+access.win_restore	G	E
+access.win_close	P	C
+access.settings	A	S
+access.restore	G	E
+access.open_from	A	O
+access.purge	O	D
+access.recycle_cut	K	T
+access.restore_all	T	R
+access.empty_bin	G	E
+# ─── crates/app/locales/network.yml
+net.login_title	Paylaşılan klasörde oturum açın	Sign in to the shared folder
+net.login_intro	%{name} için kullanıcı adını ve parolayı girin	Enter the user name and password for %{name}
+net.login_ok	Oturum aç	Sign in
+net.map_title	Ağ sürücüsüne bağlan	Map network drive
+net.map_intro	Kendi sürücü harfiyle ya da harfsiz bir paylaşılan klasör ekleyin	Add a shared folder, with its own drive letter or without one
+net.no_letter	Yok	None
+net.location_name	%{server} üzerindeki %{share}	%{share} on %{server}
+net.map_ok	Bağlan	Connect
+net.folder	Klasör	Folder
+net.protocol	Bağlantı türü	Connection type
+net.letter	Sürücü harfi	Drive letter
+net.user	Kullanıcı adı	User name
+net.user_optional	Kullanıcı adı (Windows hesabınızı kullanmak için boş bırakın)	User name (leave empty to use your Windows account)
+net.user_hint	ad veya ETKİALANI\ad	name, or DOMAIN\name
+net.password	Parola	Password
+net.remember	Kimlik bilgilerimi hatırla (Windows tarafından saklanır)	Remember my credentials (kept by Windows)
+net.need_folder	\\sunucu\paylaşım gibi bir paylaşılan klasör girin	Enter a shared folder, like \\server\share
+net.need_user	Bir kullanıcı adı girin	Enter a user name
+net.failed	Bağlanılamadı	Couldn't connect
+net.connecting	Bağlanıyor…	Connecting…
+net.use_system	Windows iletişim kutusunu kullan…	Use the Windows dialog…
+net.bad_login	Kullanıcı adı veya parola yanlış	The user name or password is wrong
+net.conflict	Bu sunucuya zaten başka bir hesapla bağlanılmış. Önce o bağlantıyı kesin.	This server is already connected with another account. Disconnect that first.
+net.not_found	Bu paylaşılan klasör bulunamıyor	That shared folder can't be found
+net.letter_used	Bu sürücü harfi zaten kullanılıyor	That drive letter is already in use
+net.disconnect_failed	%{name} bağlantısı kesilemedi: %{error}	Couldn't disconnect %{name}: %{error}
+net.add_title	Ağ konumu ekle	Add network location
+net.proto_smb	Paylaşılan klasör	Shared folder
+net.proto_sftp	SFTP	SFTP
+net.proto_dav	WebDAV	WebDAV
+net.proto_ftp	FTP	FTP
+net.ftp_intro	Bir sunucuya FTP üzerinden göz atın	Browse a server over FTP
+net.sftp_intro	Bir sunucuya SSH üzerinden göz atın	Browse a server over SSH
+net.dav_intro	Bir WebDAV sunucusuna https üzerinden göz atın (Nextcloud, NAS, ...)	Browse a WebDAV server over https (Nextcloud, NAS, ...)
+net.remote_login_title	Sunucuda oturum açın	Sign in to the server
+net.host	Sunucu	Server
+net.host_hint	nas.local veya tam bir URL	nas.local, or a full URL
+net.port	Bağlantı noktası	Port
+net.remote_path	Sunucudaki klasör (isteğe bağlı)	Folder on the server (optional)
+net.user_dav	Kullanıcı adı (isteğe bağlı)	User name (optional)
+net.sign_in_with	Oturum açma yöntemi	Sign in with
+net.key_file	Anahtar dosyası	Key file
+net.passphrase	Anahtar parolası (varsa)	Key passphrase (if it has one)
+net.password_or_agent	Parola (SSH aracınızı kullanmak için boş bırakın)	Password (leave empty to use your SSH agent)
+net.need_host	Bir sunucu adı veya adresi girin	Enter a server name or address
+net.bad_address	Sunucu adını ve bağlantı noktasını denetleyin	Check the server name and port
+net.need_key	Özel anahtar dosyanızın yolunu girin	Enter the path of your private key file
+net.not_remembered	Bağlanıldı, ancak Windows kimlik bilgilerini kaydetmedi (hata %{code})	Connected, but Windows did not save the credentials (error %{code})
+net.key_pick_title	Özel anahtar dosyanızı seçin	Choose your private key file
+net.key_pick_filter	Tüm dosyalar	All files
+net.key_new_title	Bu sunucuya ilk bağlantı	First connection to this server
+net.key_new_body	Aşağıdaki parmak izinin sunucununkiyle eşleştiğinden emin olun (emin değilseniz yöneticisine sorun).	Make sure the fingerprint below matches the server's (ask its admin if unsure).
+net.key_trust	Güven ve bağlan	Trust and connect
+net.key_changed_title	Uyarı: sunucunun anahtarı değişti	Warning: the server's key has changed
+net.key_changed_body	%{host} artık Arke'nin daha önce gördüğü anahtara sahip değil. Biri bağlantıyı dinliyor olabilir. Yalnızca sunucunun yeniden kurulduğunu veya anahtarının değiştirildiğini biliyorsanız devam edin.	%{host} no longer has the key Arke saw before. Someone may be intercepting the connection. Only continue if you know the server was reinstalled or its key replaced.
+net.key_replace	Anahtarı değiştir ve bağlan	Replace key and connect
+net.insecure_title	Bu bağlantı şifreli değil	This connection is not encrypted
+net.insecure_body	Parola düz metin olarak gönderilir. Ağdaki herkes okuyabilir. Buna yalnızca güvendiğiniz bir ağdaki sunucu için izin verin.	The password would be sent as plain text. Anyone on the network could read it. Allow this only for a server on a network you trust.
+net.insecure_ftp_body	Parola ve dosyalar düz metin olarak gönderilir. Ağdaki herkes okuyabilir. Buna yalnızca güvendiğiniz bir ağdaki sunucu için izin verin.	The password and the files would be sent as plain text. Anyone on the network could read them. Allow this only for a server on a network you trust.
+redirect.title	Başka bir sunucudan alınsın mı?	Get it from another server?
+redirect.body	Sunucu “%{name}” öğesini %{host} adresine yönlendiriyor. Arke oraya kullanıcı adınız ve parolanız olmadan gider ve bu konum için bir daha sormaz.	The server sends “%{name}” on to %{host}. Arke goes there without your user name and password, and won't ask again for this location.
+redirect.sign_in_body	Bu konum Arke'yi %{host} adresine yönlendiriyor. Arke oraya kullanıcı adınız ve parolanız olmadan gider ve bu konum için bir daha sormaz.	This location sends Arke on to %{host}. Arke goes there without your user name and password, and won't ask again for this location.
+redirect.go	Oraya git	Go there
+net.insecure_allow	Bu konum için izin ver	Allow for this location
+# ─── crates/app/locales/operations.yml
+drive.local	Yerel Disk	Local Disk
+drive.root	Dosya Sistemi	File System
+drive.network	Ağ Sürücüsü	Network Drive
+drive.removable	Çıkarılabilir Disk	Removable Disk
+drive.floppy	Disket Sürücüsü	Floppy Disk Drive
+drive.cdrom	CD Sürücüsü	CD Drive
+drive.other	Sürücü	Drive
+error.format_failed	Sürücü biçimlendirilemedi.	The drive could not be formatted.
+error.format_unsupported	Bu sürücü biçimlendirilemez.	This drive can't be formatted.
+confirm.cancel	İptal	Cancel
+confirm.recycle_title	Geri Dönüşüm Kutusuna taşınsın mı?	Move to the Recycle Bin?
+confirm.recycle_one	“%{name}” Geri Dönüşüm Kutusuna taşınacak.	“%{name}” will be moved to the Recycle Bin.
+confirm.recycle_many	%{count} öğe Geri Dönüşüm Kutusuna taşınacak.	%{count} items will be moved to the Recycle Bin.
+confirm.recycle_ok	Geri Dönüşüm Kutusuna taşı	Move to Recycle Bin
+confirm.ext_title	Dosya adı uzantısı değiştirilsin mi?	Change the file name extension?
+confirm.ext_body	“%{name}” olarak yeniden adlandırıldıktan sonra dosya her zamanki uygulamasında açılmayabilir.	After renaming to “%{name}”, the file might not open in its usual app.
+confirm.ext_ok	Yeniden adlandır	Rename
+error.terminal_failed	Terminal açılamadı: %{error}	Couldn't open a terminal: %{error}
+toast.extracting	“%{name}” ayıklanıyor	Extracting “%{name}”
+toast.cancel	İptal	Cancel
+toast.op_detail	%{op}: %{detail}	%{op}: %{detail}
+toast.op_preparing	%{op}: hazırlanıyor…	%{op}: getting ready…
+toast.op_progress	%{op}: %{done} tamamlandı	%{op}: %{done} done
+toast.op_cancelling	%{op}: durduruluyor…	%{op}: stopping…
+toast.ops_running	Dosya işlemi sürüyor…	File operation in progress…
+toast.close	Kapat	Close
+toast.undo	Geri al	Undo
+error.link_no_target	Bu bağlantının nereyi gösterdiği okunamadı: %{error}	Couldn't read where this link points: %{error}
+error.shortcut_no_target	Bu kısayol bir dosyayı veya klasörü göstermiyor	This shortcut doesn't point to a file or folder
+error.shortcut_folder_gone	Bu kısayolun gösterdiği klasör artık yok	The folder this shortcut leads to is gone
+error.cloud_pin_failed	Bu dosyaların nasıl tutulacağı değiştirilemedi: %{error}	Couldn't change how these files are kept: %{error}
+archive_password.title	Parolayı girin	Enter password
+archive_password.intro	“%{name}” parolayla korunuyor.	“%{name}” is password-protected.
+archive_password.ok	Ayıkla	Extract
+archive_password.wrong	Parola yanlış. Yeniden deneyin.	The password is incorrect. Try again.
+archive.opened_copy	Bu bir kopyadır. Üzerinde yapılan değişiklikler arşive kaydedilmez.	This is a copy. Changes to it aren't saved in the archive.
+error.not_on_remote	Sunucudaki öğeler için kullanılamaz	Not available for items on a server
+ops.list_separator	, 	, 
+fail.in_use_by	“%{name}” şu programlar tarafından kullanılıyor: %{apps}	“%{name}” is in use by %{apps}
+fail.app_pid	%{app} (PID %{pid})	%{app} (PID %{pid})
+fail.more_apps	 ve %{count} tane daha	 and %{count} more
+fail.in_use	“%{name}” başka bir programda açık	“%{name}” is open in another program
+fail.access_denied	“%{name}” için izin yok (erişim engellendi)	No permission for “%{name}” (access denied)
+fail.still_busy	“%{name}” hâlâ kullanımda; biraz sonra yeniden deneyin	“%{name}” is still in use; try again in a moment
+fail.read_only	“%{name}” salt okunur	“%{name}” is read-only
+fail.too_long	“%{name}” öğesinin yolu çok uzun	The path of “%{name}” is too long
+fail.no_recycle_bin	“%{name}” Geri Dönüşüm Kutusuna taşınamıyor	“%{name}” can't go to the Recycle Bin
+fail.too_big_for_bin	“%{name}” Geri Dönüşüm Kutusu için çok büyük	“%{name}” is too big for the Recycle Bin
+fail.bad_name	Geri Dönüşüm Kutusu “%{name}” adını kabul edemiyor	The Recycle Bin can't take the name “%{name}”
+fail.bad_name_inside	“%{name}”, Geri Dönüşüm Kutusunun kabul edemediği adlar içeriyor (nokta veya boşlukla biten ya da “con” gibi adlar)	“%{name}” contains names the Recycle Bin can't take (ending in a period or space, or like “con”)
+fail.disk_full	“%{name}” için yeterli alan yok	Not enough space for “%{name}”
+fail.too_big_for_drive	“%{name}” bu sürücü için çok büyük: FAT32, 4 GB'tan büyük dosyaları tutamaz	“%{name}” is too large for this drive: FAT32 can't hold files over 4 GB
+fail.offline	“%{name}” öğesinin ağ konumuna ulaşılamıyor	Can't reach the network location of “%{name}”
+fail.name_taken	Bu arada orada “%{name}” adlı bir öğe belirdi ve olduğu gibi bırakıldı	An item named “%{name}” appeared there meanwhile and was left as it is
+fail.properties_lost	“%{name}” hedefin koruyamayacağı özelliklere sahip	“%{name}” has properties the destination can't keep
+fail.drive_gone	Sürücüsü artık bağlı değil	Its drive is no longer connected
+fail.into_itself	Hedef, öğenin kendi içinde	The destination is inside it
+fail.stopped	Bitmeden durduruldu	Stopped before the end
+fail.partly_deleted	“%{name}” yalnızca kısmen silindi; kalan kısmı hâlâ Geri Dönüşüm Kutusunda	“%{name}” was only partly deleted; what's left of it is still in the Recycle Bin
+fail.many_one	%{count} öğe başarısız oldu: %{list}	%{count} item failed: %{list}
+fail.many_other	%{count} öğe başarısız oldu: %{list}	%{count} items failed: %{list}
+fail.why_names	%{why} (%{names})	%{why} (%{names})
+fail.more_items	 ve %{count} tane daha	 and %{count} more
+fail.why_in_use	başka bir program tarafından kullanılıyor	in use by another program
+fail.why_denied	izin yok	no permission
+fail.why_still_busy	hâlâ kullanımda, biraz sonra yeniden deneyin	still in use, try again in a moment
+fail.why_read_only	salt okunur	read-only
+fail.why_too_long	yol çok uzun	path too long
+fail.why_no_bin	Geri Dönüşüm Kutusuna taşınamıyor	can't go to the Recycle Bin
+fail.why_bad_name	Geri Dönüşüm Kutusunun kabul edemediği adlar	names the Recycle Bin can't take
+fail.why_disk_full	yeterli alan yok	not enough space
+fail.why_too_big_for_drive	FAT32, 4 GB'tan büyük dosyaları tutamaz	FAT32 can't hold files over 4 GB
+fail.why_name_taken	bu arada orada aynı ada sahip bir öğe belirdi	an item with the same name appeared there meanwhile
+fail.why_properties_lost	hedefin koruyamayacağı özellikler	properties the destination can't keep
+fail.why_offline	ağ konumuna ulaşılamıyor	network location unreachable
+fail.why_gone	bulunamadı	not found
+fail.why_other	beklenmeyen bir hata	an unexpected error
+fail.sentence_gap	. 	. 
+fail.hint_close	Orada kapatıp yeniden deneyin.	Close it there, then try again.
+fail.hint_permanent	Kalıcı olarak silmek için “%{action}” komutunu kullanın.	To delete it permanently, use “%{action}”.
+confirm.gap	 	 
+confirm.no_bin_one	“%{name}” Geri Dönüşüm Kutusu olmayan bir sürücüde, bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz.	“%{name}” is on a drive without a Recycle Bin, so it will be permanently deleted. This can't be undone.
+confirm.no_bin_many	%{count} öğe Geri Dönüşüm Kutusu olmayan bir sürücüde, bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz.	%{count} items are on a drive without a Recycle Bin, so they will be permanently deleted. This can't be undone.
+confirm.too_big_one	“%{name}” Geri Dönüşüm Kutusu için çok büyük, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.	“%{name}” is too big for the Recycle Bin, so it can only be deleted permanently. This can't be undone.
+confirm.too_big_many	%{count} öğe Geri Dönüşüm Kutusu için çok büyük, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.	%{count} items are too big for the Recycle Bin, so they can only be deleted permanently. This can't be undone.
+confirm.bin_some_title	Bazı öğeler Geri Dönüşüm Kutusuna sığmıyor	Some items don't fit in the Recycle Bin
+confirm.bin_some_one	%{total} öğeden %{count} tanesi sığmıyor, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.	1 of the %{total} items doesn't fit, so it can only be deleted permanently. This can't be undone.
+confirm.bin_some_other	%{total} öğeden %{count} tanesi sığmıyor, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.	%{count} of the %{total} items don't fit, so they can only be deleted permanently. This can't be undone.
+confirm.bin_none	%{count} öğenin hiçbiri Geri Dönüşüm Kutusuna sığmıyor, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.	None of the %{count} items fit in the Recycle Bin, so they can only be deleted permanently. This can't be undone.
+confirm.bin_fitting	Yalnızca sığanları sil	Delete only what fits
+confirm.bin_all	Tümünü sil	Delete all
+confirm.lossy_title	Bazı özellikler korunamıyor	Some properties can't be kept
+confirm.lossy_one	“%{name}” hedefe kopyalanamayan özelliklere sahip.	“%{name}” has properties that can't be copied to the destination.
+confirm.lossy_many	%{count} öğe hedefe kopyalanamayan özelliklere sahip (%{names}).	%{count} items have properties that can't be copied to the destination (%{names}).
+confirm.lossy_copy	Onlar olmadan kopyala	Copy without them
+confirm.lossy_move	Onlar olmadan taşı	Move without them
+confirm.no_bin_others_one	Diğer öğe Geri Dönüşüm Kutusuna taşınacak.	The other item goes to the Recycle Bin.
+confirm.no_bin_others_other	Diğer %{count} öğe Geri Dönüşüm Kutusuna taşınacak.	The other %{count} items go to the Recycle Bin.
+ops.lossy_skipped_one	“%{name}” atlandı: hedef özelliklerini koruyamıyor	Skipped “%{name}”: the destination can't keep its properties
+ops.lossy_skipped_many	%{count} öğe atlandı: hedef özelliklerini koruyamıyor (%{names})	Skipped %{count} items: the destination can't keep their properties (%{names})
+ops.virtual_none	Dosyaların geldiği program onları teslim etmedi	The program the files came from didn't hand them over
+ops.drop_refused	Bu klasör bırakılan öğeleri kabul etmiyor	This folder doesn't take what was dropped
+ops.virtual_failed	“%{name}” geldiği programdan alınamadı: %{error}	Couldn't get “%{name}” from the program it came from: %{error}
+ops.crashed	Arke'nin içinde bir sorun oluştu; başka bir işlem yapılmadı	Something went wrong inside Arke; nothing more was done
+error.command_failed	“%{name}” çalıştırılamadı: %{error}	Couldn't run “%{name}”: %{error}
+notice.address_copied	Adres kopyalandı	Copied the address
+notice.paths_copied_one	%{count} yol kopyalandı	Copied 1 path
+notice.paths_copied_other	%{count} yol kopyalandı	Copied %{count} paths
+notice.recycled_one	Geri Dönüşüm Kutusuna taşındı	Moved to Recycle Bin
+notice.recycled_other	%{count} öğe Geri Dönüşüm Kutusuna taşındı	Moved %{count} items to Recycle Bin
+error.open_failed	%{name} açılamadı: %{error}	Couldn't open %{name}: %{error}
+error.links_not_copied	Klasör bağlantıları kopyalanmaz, bu yüzden özgün öğe korundu	Links to folders aren't copied, so the original was kept
+error.share_list	Bir sunucunun paylaşımları burada değiştirilemez	A server's shares can't be changed here
+error.open_blocked	%{error} (virüsten koruma yazılımı veya şirket ilkesi engelliyor olabilir)	%{error} (antivirus or company policy may be blocking it)
+error.opens_with_arke	Windows bu dosya türünü Arke ile açıyor. Birlikte aç altında başka bir uygulama seçin	Windows opens this type of file with Arke. Choose another app under Open with
+error.no_app	Bu dosya türünü açacak bir uygulama ayarlanmamış	No app is set to open this type of file
+error.no_terminal	Terminal uygulaması bulunamadı	No terminal app was found
+error.reveal_failed	Dosya Gezgini açılamadı: %{error}	Couldn't open File Explorer: %{error}
+error.system_menu_failed	Sistem menüsü gösterilemedi: %{error}	Couldn't show the system menu: %{error}
+error.path	%{path}: %{error}	%{path}: %{error}
+extract.failed	%{name} ayıklanamadı: %{error}	Couldn't extract %{name}: %{error}
+extract.windows10_format	Windows 10, %{format} dosyalarını desteklemiyor	Windows 10 doesn't support %{format} files
+extract.cancelled_one	Ayıklama iptal edildi (%{count} dosya ayıklandı)	Extraction cancelled (1 file extracted)
+extract.cancelled_other	Ayıklama iptal edildi (%{count} dosya ayıklandı)	Extraction cancelled (%{count} files extracted)
+extract.done_one	%{count} dosya ayıklandı	Extracted 1 file
+extract.done_other	%{count} dosya ayıklandı	Extracted %{count} files
+extract.skipped_existing_one	, var olan %{count} dosya atlandı	, skipped 1 existing file
+extract.skipped_existing_other	, var olan %{count} dosya atlandı	, skipped %{count} existing files
+extract.skipped_unsafe_one	, güvenli olmayan veya desteklenmeyen %{count} öğe atlandı	, skipped 1 unsafe or unsupported item
+extract.skipped_unsafe_other	, güvenli olmayan veya desteklenmeyen %{count} öğe atlandı	, skipped %{count} unsafe or unsupported items
+clip.failed	Dosyalar panoya konulamadı: %{error}	Couldn't put the files on the clipboard: %{error}
+clip.empty	Panoda dosya yok	There are no files on the clipboard
+clip.remote_too_large	Pano için 512 MB'tan fazlası indirilemez. Bunun yerine öğeleri Arke'deki bir klasöre sürükleyin	More than 512 MB can't be downloaded for the clipboard. Drag the items into a folder in Arke instead
+clip.busy	Pano başka bir program tarafından kullanılıyor	The clipboard is being used by another program
+clip.lock_failed	Pano şu anda kullanılamıyor; yeniden deneyin	The clipboard isn't available right now; try again
+ops.same_folder	İki bölme de aynı klasörü gösteriyor	Both panes show the same folder
+ops.new_folder_name	Yeni klasör	New folder
+ops.new_text_file_name	Yeni Metin Belgesi	New Text Document
+ops.pasted_name	Yapıştırılan	Pasted
+ops.new_shortcut_name	Yeni Kısayol	New Shortcut
+ops.new_file_of_type	Yeni %{kind}	New %{kind}
+ops.failed	Başarısız oldu (%{op}): %{error}	%{op} failed: %{error}
+ops.cancelled	İptal edildi: %{op}	%{op} cancelled
+undo.nothing	Geri alınacak bir şey yok	Nothing to undo
+undo.missing	Geri alınamıyor: %{name} artık orada değil	Can't undo: %{name} is no longer there
+undo.unsupported	Burada geri alma kullanılamıyor	Undo isn't available here
+undo.blocked	Son işlem geri alınamıyor, bu yüzden hiçbir şey geri alınmadı	The last operation can't be undone, so nothing was undone
+undo.extract_changed	%{name} ayıklandıktan sonra değişti, bu yüzden olduğu gibi bırakıldı	%{name} has changed since it was extracted, so it was left alone
+op.undo	Geri alma	Undo
+toast.compressing	%{name} sıkıştırılıyor	Compressing %{name}
+compress.done_one	%{count} dosya “%{name}” içine sıkıştırıldı	Compressed 1 file into “%{name}”
+compress.done_other	%{count} dosya “%{name}” içine sıkıştırıldı	Compressed %{count} files into “%{name}”
+compress.cancelled	Sıkıştırma iptal edildi; yarım kalan dosya kaldırıldı	Compression cancelled; the partial file was removed
+compress.skipped	 (%{count} öğe atlandı: bağlantılar veya okunamayanlar)	 (skipped %{count}: links or unreadable)
+compress.failed	%{name} sıkıştırılamadı: %{error}	Couldn't compress %{name}: %{error}
+op.extract	Ayıklama	Extract
+op.compress	Sıkıştırma	Compress
+op.copy	Kopyalama	Copy
+op.move	Taşıma	Move
+op.recycle	Geri Dönüşüm Kutusuna taşı	Move to Recycle Bin
+op.delete_permanently	Kalıcı silme	Permanent delete
+op.rename	Yeniden adlandırma	Rename
+op.new_folder	Yeni klasör	New folder
+op.new_file	Yeni dosya	New file
+op.paste	Yapıştırma	Paste
+eject.done	%{name} güvenle çıkarılabilir	%{name} can be safely removed
+eject.disc_done	%{name} çıkarıldı	%{name} ejected
+eject.failed	%{name} çıkarılamadı: %{error}	Couldn't eject %{name}: %{error}
+eject.busy	kullanımda; onu kullanan programları kapatıp yeniden deneyin	it's in use; close the programs using it and try again
+eject.busy_by	%{name} onu kullanıyor	%{name} is using it
+eject.with_windows	Windows ile çıkar…	Eject with Windows…
+eject.not_found	bu sürücünün cihazı bulunamadı	couldn't find the device for this drive
+eject.not_drive	yalnızca sürücüler çıkarılabilir	only drives can be ejected
+toast.retry	Yeniden dene	Retry
+toast.failures_show	%{count} öğenin tümünü göster	Show all %{count}
+toast.failures_hide	Listeyi gizle	Hide list
+toast.open_default	Varsayılan uygulamayla aç	Open with default app
+toast.login	Oturum aç…	Sign in…
+toast.unlock	Kilidi aç…	Unlock…
+error.drive_locked	Bu sürücü BitLocker ile kilitli. İçindekileri görmek için kilidini açın.	This drive is locked by BitLocker. Unlock it to see what is on it.
+error.drive_unformatted	Windows bu sürücüyü okuyamıyor: biçimlendirilmemiş ya da dosya sistemi Windows'un tanımadığı bir sistem. Biçimlendirmek onu kullanılabilir yapar ve üzerindeki her şeyi siler.	Windows can't read this drive: it isn't formatted, or its file system is one Windows doesn't know. Formatting it makes it usable, and erases everything on it.
+error.drive_unreadable	Windows bu sürücüyü okuyamıyor. Hasarlı olabilir ya da iyi bağlanmamış olabilir. (%{error})	Windows can't read this drive. It may be damaged, or not connected well. (%{error})
+error.folder_protected	Bu klasör Windows'un kendi klasörlerinden biri ve hesabınızın onu açma izni yok.	This folder is one of Windows' own, and your account has no permission to open it.
+error.get_access_failed	%{name} için erişim alınamadı: %{error}	Couldn't get access to %{name}: %{error}
+error.auto_retry	 · Sunucu geri geldiğinde otomatik olarak açılır	 · Opens automatically when the server is back
+recycle.title	Geri Dönüşüm Kutusu	Recycle Bin
+recycle.search_placeholder	Geri Dönüşüm Kutusunda ara	Search Recycle Bin
+recycle.loading	Yükleniyor…	Loading…
+recycle.empty	Geri Dönüşüm Kutusu boş	The Recycle Bin is empty
+recycle.empty_hint	Silinen dosyalar siz geri yükleyene veya kalıcı olarak silene kadar burada kalır	Deleted files stay here until you restore them or delete them permanently
+recycle.summary_one	%{count} öğe, %{size}	1 item, %{size}
+recycle.summary_other	%{count} öğe, %{size}	%{count} items, %{size}
+recycle.listing_one	Yükleniyor… şimdiye kadar %{count} öğe	Loading… 1 item so far
+recycle.listing_other	Yükleniyor… şimdiye kadar %{count} öğe	Loading… %{count} items so far
+recycle.selected	%{count} seçili, %{size}	%{count} selected, %{size}
+recycle.restore	Geri yükle	Restore
+recycle.purge	Kalıcı olarak sil	Delete permanently
+recycle.restore_all	Tümünü geri yükle	Restore all
+recycle.empty_bin	Geri Dönüşüm Kutusunu boşalt	Empty Recycle Bin
+recycle.open_from	Özgün konumu aç	Open original location
+recycle.col_from	Özgün konum	Original location
+recycle.col_deleted	Silinme tarihi	Date deleted
+recycle.restoring	Geri yükleniyor…	Restoring…
+recycle.purging	Kalıcı olarak siliniyor…	Deleting permanently…
+recycle.restored_one	%{count} öğe geri yüklendi	Restored 1 item
+recycle.restored_other	%{count} öğe geri yüklendi	Restored %{count} items
+recycle.purged_one	%{count} öğe kalıcı olarak silindi	Permanently deleted 1 item
+recycle.purged_other	%{count} öğe kalıcı olarak silindi	Permanently deleted %{count} items
+recycle.purged_partial_one	%{count} öğe kalıcı olarak silindi; %{failed} öğe silinemedi	Permanently deleted 1 item; %{failed} couldn't be deleted
+recycle.purged_partial_other	%{count} öğe kalıcı olarak silindi; %{failed} öğe silinemedi	Permanently deleted %{count} items; %{failed} couldn't be deleted
+recycle.confirm_purge_title	Kalıcı olarak silinsin mi?	Delete permanently?
+recycle.confirm_purge_one	“%{name}” kalıcı olarak silinecek. Bu işlem geri alınamaz.	“%{name}” will be permanently deleted. This can't be undone.
+recycle.confirm_purge_many	%{count} öğe kalıcı olarak silinecek. Bu işlem geri alınamaz.	%{count} items will be permanently deleted. This can't be undone.
+recycle.confirm_empty_title	Geri Dönüşüm Kutusu boşaltılsın mı?	Empty the Recycle Bin?
+recycle.confirm_empty_one	%{count} öğe kalıcı olarak silinecek. Bu işlem geri alınamaz.	1 item will be permanently deleted. This can't be undone.
+recycle.confirm_empty_other	%{count} öğenin tümü kalıcı olarak silinecek. Bu işlem geri alınamaz.	All %{count} items will be permanently deleted. This can't be undone.
+recycle.confirm_restore_all_title	Her şey geri yüklensin mi?	Restore everything?
+recycle.confirm_restore_all_one	%{count} öğe eski yerine dönecek.	1 item will go back to where it was.
+recycle.confirm_restore_all_other	%{count} öğe eski yerlerine dönecek.	%{count} items will go back to where they were.
+title.admin	Yönetici olarak çalışıyor: diğer programların açtığı klasörlerin her biri kendi penceresinde açılır. Bunu önlemek için Arke'yi normal şekilde başlatın.	Running as administrator: folders opened by other programs each get their own window. Start Arke normally to avoid this.
+ops.center_title	Dosya işlemleri	File operations
+ops.center_running	Dosya işlemleri (%{count} işlem sürüyor)	File operations (%{count} running)
+ops.center_clear	Bitenleri temizle	Clear finished
+ops.subject_one	%{op}: “%{name}”	%{op} “%{name}”
+ops.subject_many	%{op}: “%{name}” ve diğerleri (%{count} öğe)	%{op} “%{name}” and others (%{count} items)
+ops.recycle_one	“%{name}” öğesini Geri Dönüşüm Kutusuna taşı	Move “%{name}” to Recycle Bin
+ops.recycle_many	“%{name}” ve diğerlerini Geri Dönüşüm Kutusuna taşı (%{count} öğe)	Move “%{name}” and others to Recycle Bin (%{count} items)
+ops.state_percent	Yüzde %{percent} tamamlandı	%{percent}% done
+ops.state_received	%{size} alındı	%{size} received
+ops.state_preparing	Hazırlanıyor…	Getting ready…
+ops.state_preparing_items_one	%{count} öğe hazırlanıyor…	Getting 1 item ready…
+ops.state_preparing_items_other	%{count} öğe hazırlanıyor…	Getting %{count} items ready…
+ops.state_stopping	Durduruluyor…	Stopping…
+ops.state_running_one	%{count} öğe tamamlandı	1 item done
+ops.state_running_other	%{count} öğe tamamlandı	%{count} items done
+ops.rate_bytes	%{size}/sn	%{size}/s
+ops.rate_one	%{count} öğe/sn	1 item/s
+ops.rate_other	%{count} öğe/sn	%{count} items/s
+ops.eta	yaklaşık %{time} kaldı	about %{time} left
+ops.separator	 · 	 · 
+ops.state_done_one	Bitti · %{count} öğe · %{time}	Done · 1 item · %{time}
+ops.state_done_other	Bitti · %{count} öğe · %{time}	Done · %{count} items · %{time}
+ops.state_cancelled_one	İptal edildi · %{count} öğe tamamlandı	Cancelled · 1 item done
+ops.state_cancelled_other	İptal edildi · %{count} öğe tamamlandı	Cancelled · %{count} items done
+ops.state_failed	Başarısız oldu: %{error}	Failed: %{error}
+ops.seconds	%{s} sn	%{s} s
+ops.minutes	%{m} dk	%{m} min
+ops.minutes_seconds	%{m} dk %{s} sn	%{m} min %{s} s
+ops.hours_minutes	%{h} sa %{m} dk	%{h} h %{m} min
+toast.redo	Yinele	Redo
+redo.nothing	Yinelenecek bir şey yok	Nothing to redo
+ops.state_queued	Sırada	Queued
+ops.state_queued_at	Sırada (%{total} işlemden %{place}.)	Queued (%{place} of %{total})
+ops.state_queued_paused_at	Sırada (%{total} işlemden %{place}.), sıra duraklatıldı	Queued (%{place} of %{total}), queue paused
+ops.state_queued_paused	Sırada, sıra duraklatıldı	Queued, queue paused
+ops.state_checking	Adlar denetleniyor…	Checking names…
+ops.state_asking	Seçiminiz bekleniyor	Waiting for your choice
+ops.state_finishing	Tamamlanıyor…	Finishing…
+ops.state_verifying	Doğrulanıyor…	Verifying…
+ops.state_verifying_percent	Doğrulanıyor, yüzde %{percent} tamamlandı	Verifying, %{percent}% done
+ops.queue_pause	Sırayı duraklat	Pause queue
+ops.queue_resume	Sırayı sürdür	Resume queue
+ops.queue_pause_tip	Başlamamış işler bekler. Çalışan bir iş önce tamamlanır.	Jobs that haven't started wait. A running job finishes first.
+ops.pause	Duraklat	Pause
+ops.resume	Sürdür	Resume
+ops.state_paused	Duraklatıldı	Paused
+verify.failed_one	%{count} kopya özgün dosyasıyla eşleşmiyor: %{names}	1 copy doesn't match its original: %{names}
+verify.failed_other	%{count} kopya özgün dosyasıyla eşleşmiyor: %{names}	%{count} copies don't match their originals: %{names}
+verify.more	 ve %{count} tane daha	 and %{count} more
+verify.reason_missing	%{name} (eksik)	%{name} (missing)
+verify.reason_size	%{name} (farklı boyut)	%{name} (different size)
+verify.reason_content	%{name} (farklı içerik)	%{name} (different content)
+verify.reason_unreadable	%{name} (okunamıyor: %{error})	%{name} (can't read: %{error})
+cloud.online_only	Yalnızca çevrimiçi	Online-only
+cloud.local	Bu cihazda kullanılabilir	Available on this device
+cloud.pinned	Bu cihazda her zaman kullanılabilir	Always available on this device
+cloud.syncing	Eşitleniyor	Syncing
+cloud.not_synced	Henüz eşitlenmedi ya da eşitleme istemcisi bir sorun bildirdi	Not synced yet, or the sync client reported a problem
+shelf.title	Raf	Shelf
+shelf.tip	Farklı klasörlerdeki dosyaları burada toplayın, sonra birlikte kopyalayın veya taşıyın. Dosyaları buraya bırakın	Collect files from different folders here, then copy or move them together. Drop files here
+shelf.tip_key	Ya da %{shortcut} tuşlarına basın.	Or press %{shortcut}.
+shelf.empty	Dosyaları buraya bırakın	Drop files here
+shelf.copy_here	Buraya kopyala	Copy here
+shelf.move_here	Buraya taşı	Move here
+shelf.copy_to	Öğeleri %{name} konumuna kopyala	Copy the items to %{name}
+shelf.move_to	Öğeleri %{name} konumuna taşı; raftan çıkarlar	Move the items to %{name}; they leave the shelf
+shelf.no_folder	Önce bir klasör açın	Open a folder first
+shelf.clear	Rafı temizle	Clear shelf
+shelf.clear_short	Temizle	Clear
+shelf.remove	Raftan kaldır	Remove from shelf
+shelf.show_in_folder	Klasörde göster	Show in folder
+shelf.missing	Artık %{path} konumunda değil	No longer at %{path}
+shelf.missing_short	Eksik	Missing
+shelf.added_one	Rafa %{count} öğe eklendi	Added 1 item to the shelf
+shelf.added_other	Rafa %{count} öğe eklendi	Added %{count} items to the shelf
+shelf.already_one	Zaten rafta	Already on the shelf
+shelf.already_other	%{count} öğenin tümü zaten rafta	All %{count} are already on the shelf
+shelf.nothing_to_do	Raftaki öğeler zaten bu klasörde	The shelf's items are already in this folder
+conflict.title	Bazı adlar zaten kullanılıyor	Some names are already taken
+conflict.one	“%{dest}” içinde zaten “%{name}” adlı bir öğe var.	“%{dest}” already has an item named “%{name}”.
+conflict.many	%{count} öğenin adı “%{dest}” içinde zaten kullanılıyor.	%{count} items have names already taken in “%{dest}”.
+conflict.merged	Aynı ada sahip klasörler birleştirilir ve içlerindeki aynı adlı öğeler de listelenir.	Folders with the same name are merged, and same-named items inside them are listed too.
+conflict.for_all	Tümü için:	For all:
+conflict.all_keep_both	İkisini de tut	Keep both
+conflict.all_replace	Tümünü değiştir	Replace all
+conflict.all_skip	Tümünü atla	Skip all
+conflict.keep_both	İkisini de tut	Keep both
+conflict.replace	Değiştir	Replace
+conflict.skip	Atla	Skip
+conflict.go	Devam	Continue
+conflict.said_all	%{choice} olarak ayarlandı: %{count}. Başlamak için %{go} düğmesine basın	Set to %{choice}: %{count}. Press %{go} to start
+conflict.list	Adı kullanılan öğeler	Items whose names are taken
+conflict.incoming	Bu öğe: %{details}	This item: %{details}
+conflict.existing	Zaten orada olan: %{details}	Already there: %{details}
+conflict.folder	Klasör	Folder
+conflict.newer	Daha yeni	Newer
+elevate.title_copy	“%{place}” konumuna kopyalamak için yönetici izni gerekiyor	Copying to “%{place}” needs administrator permission
+elevate.title_move	“%{place}” konumuna taşımak için yönetici izni gerekiyor	Moving to “%{place}” needs administrator permission
+elevate.title_delete	“%{name}” öğesini silmek için yönetici izni gerekiyor	Deleting “%{name}” needs administrator permission
+elevate.title_delete_many	%{count} öğeyi silmek için yönetici izni gerekiyor	Deleting %{count} items needs administrator permission
+elevate.title_rename	“%{name}” öğesini yeniden adlandırmak için yönetici izni gerekiyor	Renaming “%{name}” needs administrator permission
+elevate.title_rename_many	%{count} öğeyi yeniden adlandırmak için yönetici izni gerekiyor	Renaming %{count} items needs administrator permission
+elevate.title_new_folder	“%{place}” içinde klasör oluşturmak için yönetici izni gerekiyor	Creating a folder in “%{place}” needs administrator permission
+elevate.title_new_file	“%{place}” içinde dosya oluşturmak için yönetici izni gerekiyor	Creating a file in “%{place}” needs administrator permission
+elevate.waiting_one	%{count} öğe bekliyor · %{done} tamamlandı	1 item waiting · %{done} done
+elevate.waiting_other	%{count} öğe bekliyor · %{done} tamamlandı	%{count} items waiting · %{done} done
+elevate.items_waiting_one	%{count} öğe bekliyor	1 item waiting
+elevate.items_waiting_other	%{count} öğe bekliyor	%{count} items waiting
+elevate.not_approved	Onaylanmadı. Hiçbir şey değiştirilmedi.	Not approved. Nothing was changed.
+elevate.skip	Atla	Skip
+elevate.continue	Devam	Continue
+elevate.no_prompt	Bu sistem yönetici izni isteyemiyor (pkexec veya bir polkit kimlik doğrulama aracısı eksik)	This system can't ask for administrator permission (pkexec or a polkit authentication agent is missing)
+elevate.not_here	Yönetici izni buraya ulaşmıyor: burası bir ağ paylaşımında veya bağlanmış uzak bir konumda ya da içine böyle bir konum bağlanmış	Administrator permission doesn't reach here: it is on a network share or a mounted remote place, or one is mounted inside it
+elevate.abandoned	Yönetici olarak çalışan işlem iptal edildiğinde durmadı; Arke onu beklemeyi bıraktı ve işlem yine de tamamlanabilir	The operation running as administrator didn't stop when cancelled; Arke stopped waiting for it, and it may still finish
+elevate.polkit_description	Arke'de dosyaları yönetici olarak değiştir	Change files as administrator in Arke
+elevate.polkit_message	Arke'nin yalnızca bir yöneticinin değiştirebileceği dosyaları değiştirmesi için yönetici izni gerekiyor	Arke needs administrator permission to change files that only an administrator may change
+# ─── crates/app/locales/settings.yml
+settings.title	Ayarlar	Settings
+settings.find_setting	Bir ayar bulun	Find a setting
+settings.menu	Ayarlar	Settings
+settings.appearance	Görünüm	Appearance
+settings.theme	Tema	Theme
+settings.theme_desc	Açık, koyu veya Windows'u izle	Light, dark, or follow Windows
+settings.theme_system	Sistem	System
+settings.theme_light	Açık	Light
+settings.theme_dark	Koyu	Dark
+settings.group_colors	Tema ve renk	Theme and color
+settings.group_details	Ayrıntılar görünümü	Details view
+settings.accent	Vurgu rengi	Accent color
+settings.accent_desc	Seçim, odak ve düğmeler	Selection, focus and buttons
+settings.accent_windows	Windows	Windows
+settings.custom	Özel	Custom
+settings.tint	Arka plan tonu	Background tint
+settings.tint_desc	Kenar çubuğunun ve üst çubuğun rengi	Color of the sidebar and top bar
+tint.none	Varsayılan	Default
+tint.accent	Vurguyla eşleştir	Match accent
+tint.paper	Dosya alanı gibi kenar çubuğu	Sidebar like the files area
+tint.white	Beyaz dosya alanı	White files area
+settings.theme_gray	Koyu gri	Dark gray
+settings.dark_style	Koyu stil	Dark style
+settings.dark_style_note	Koyu ve Sistem ile kullanılır	Used with Dark and System
+settings.backdrop	Pencere arka planı	Window background
+settings.backdrop_desc	Kenar çubuğu ve üst çubuk	Sidebar and top bar
+settings.material	Arka plan malzemesi	Background material
+settings.material_desc	Kenar çubuğunun ve üst çubuğun saydamlığı	Transparency of the sidebar and top bar
+material.mica	Mica	Mica
+material.mica_alt	Mica Alt	Mica Alt
+material.acrylic	Akrilik	Acrylic
+material.solid	Düz	Solid
+accent.arke	Arke turuncusu	Arke orange
+accent.blue	Mavi	Blue
+accent.indigo	Çivit	Indigo
+accent.purple	Mor	Purple
+accent.pink	Pembe	Pink
+accent.red	Kırmızı	Red
+accent.amber	Kehribar	Amber
+accent.green	Yeşil	Green
+accent.teal	Deniz mavisi	Teal
+accent.graphite	Grafit	Graphite
+settings.font	Yazı tipi	Font
+settings.font_sample	Arke Dosya Gezgini Aa 123 ğüşıöç	Arke File Explorer Aa 123
+settings.font_default	Varsayılan	Default
+settings.background	Arka plan resmi	Background image
+settings.background_desc	Dosya listesinin arkasında gösterilir	Shown behind the file list
+settings.background_none	Yok	None
+settings.background_path	Bir resim yolu yapıştırıp Enter tuşuna basın	Paste an image path and press Enter
+settings.background_clear	Temizle	Clear
+settings.background_opacity	Opaklık	Opacity
+settings.browse	Gözat…	Browse…
+settings.background_pick_title	Bir arka plan resmi seçin	Choose a background image
+settings.filter_images	Resimler	Images
+settings.background_unreadable	Bu resim okunamıyor	Can't read this image
+settings.background_preview	Soldaki önizleme: bu opaklıkta resmin üzerindeki dosya listesi	Preview on the left: the file list over the image at this opacity
+settings.background_hint	Bir resme sağ tıklayıp › Arke arka planı olarak ayarla da diyebilirsiniz	You can also right-click an image › Set as Arke background
+settings.checkboxes	Öğe onay kutuları	Item check boxes
+settings.checkboxes_desc	Ctrl tuşunu basılı tutmadan birden çok öğe seçin	Select several items without holding Ctrl
+settings.status_chip	Listenin altında durum çubuğu	Status bar under the list
+checks.select_all	Tümünü seç	Select all
+settings.group_rows	Öğeleri gruplandır	Group items
+settings.details_tree	Listede klasörleri genişlet	Expand folders in the list
+settings.details_tree_desc	Ayrıntılar görünümünde, bir klasörün yanındaki ok içeriğini hemen altında listeler. → ve ← genişletir ve daraltır	In Details view, the arrow next to a folder lists its contents right below it. → and ← expand and collapse
+settings.context_menu	Bağlam menüsü	Context menu
+menupref.pinned_title	Sabitlenmiş Windows komutları	Pinned Windows commands
+menupref.pinned_desc	Diğer seçenekler'de, ana menüde göstermek için bir komutun veya alt menünün yanındaki iğneye tıklayın	In More options, click the pin next to a command or submenu to show it in the main menu
+menupref.pinned_empty	Henüz sabitlenmiş bir şey yok	Nothing pinned yet
+menupref.intro	Yeniden sıralamak için sürükleyin ve kullanmadıklarınızı kapatın. Aç, kes, kopyala, yapıştır, yeniden adlandır, sil ve yeni her zaman gösterilir.	Drag to reorder, and turn off what you don't use. Open, cut, copy, paste, rename, delete and new are always shown.
+menupref.preview	Bir klasöre sağ tıklandığında	Right-clicking a folder
+menupref.reset	Sıfırla	Reset
+menuorder.title	Menü sırasını özelleştir	Customize menu order
+menuorder.edit	Düzenle…	Edit…
+menuorder.kind	Menü	Menu
+menuorder.keys	Alt+Yukarı veya Alt+Aşağı öğeyi taşır; Boşluk öğeyi gizler veya yeniden gösterir	Alt+Up or Alt+Down moves the item; Space hides it or shows it again
+menuorder.hidden	Gizli öğeler	Hidden items
+menuorder.always_shown	Bu her zaman gösterilir	This one is always shown
+menuorder.shown	Menüde yeniden gösteriliyor	Shown in the menu again
+menuorder.add_line	Ayırıcı ekle	Add separator
+menuorder.line	Ayırıcı	Separator
+menuorder.kind_file	Bir dosyaya sağ tıklandığında	When right-clicking a file
+menuorder.kind_folder	Bir klasöre sağ tıklandığında	When right-clicking a folder
+menuorder.kind_background	Boş alana sağ tıklandığında	When right-clicking empty space
+menuorder.kind_several	Birden çok öğe seçildiğinde	When several items are selected
+menuorder.kind_archive	Bir arşivin içinde sağ tıklandığında	When right-clicking inside an archive
+menuorder.kind_remote	Bir sunucuda veya telefonda sağ tıklandığında	When right-clicking on a server or phone
+menuorder.kind_search	Bir arama sonucuna sağ tıklandığında	When right-clicking a search result
+menuorder.kind_side	Kenar çubuğunda veya Giriş'te sağ tıklandığında	When right-clicking in the sidebar or on Home
+menupref.folders	Klasörlerde	On folders
+menupref.tree	Ayrıntılar görünümü, “Listede klasörleri genişlet” açıkken	Details view, with “Expand folders in the list” on
+menupref.images	Resimlerde	On pictures
+menupref.json	.json dosyalarında	On .json files
+menupref.blank	Klasördeki boş alanda	On empty space in a folder
+menupref.more_note	Özgün Windows menüsü	The original Windows menu
+report.title	Sorun bildirin veya fikir önerin	Report a problem or suggest an idea
+report.desc	Sorun raporu sürümü ve son günlüğü içerir	A problem report includes the version and recent log
+report.what	Tam olarak bu kopyalanır veya kaydedilir. Hesap adınız, profil klasörünüz ve sunucu adları değiştirilir; göndermeden önce düzenlemek için dosya olarak kaydedin.	Exactly this is copied or saved. Your account name, profile folder and server names are replaced; save it as a file to edit it before sending.
+report.what_cut	Tam olarak bu kaydedilir. Bir GitHub sorun kaydının alabileceğinden daha uzun olduğu için kopyalama en eski günlük satırlarını dışarıda bırakır. Hesap adınız, profil klasörünüz ve sunucu adları değiştirilir; göndermeden önce düzenlemek için dosya olarak kaydedin.	Exactly this is saved. It is longer than a GitHub issue can be, so copying leaves out the oldest log lines. Your account name, profile folder and server names are replaced; save it as a file to edit it before sending.
+report.paste_hint	GitHub formuna yalnızca en yararlı günlük satırları gider. Tam rapor panoda: bunların yerine koymak için formun Log kutusunda Ctrl+V tuşlarına basın. Çok uzunsa kaydedilen dosyayı içine sürükleyin.	The GitHub form gets only the most useful log lines. The complete report is on the clipboard: press Ctrl+V in the form's Log box to replace them. If it is too long, drag the saved file in.
+report.github	GitHub'da sorun bildir	Report a problem on GitHub
+report.github_idea	GitHub'da fikir öner	Suggest an idea on GitHub
+report.copy	Raporu kopyala	Copy report
+report.save	Metin dosyası olarak kaydet	Save as text file
+report.open_log	Günlük dosyasını göster	Show log file
+report.copied	Kopyalandı. GitHub sorun kaydına yapıştırın.	Copied. Paste it into the GitHub issue.
+report.saved	Kaydedildi: %{path}	Saved: %{path}
+report.file_stem	Arke sorun raporu	Arke problem report
+report.environment	Ortam	Environment
+report.settings	Ayarlar	Settings
+report.shell	Klasörleri Arke'de aç ve Win+E	Open folders in Arke and Win+E
+report.security	Güvenlik yazılımı	Security software
+report.disks	Diskler	Disks
+report.log	Son günlük	Recent log
+report.no_log	(günlük dosyası yok; geliştirici derlemeleri konsola yazar)	(no log file; dev builds log to the console)
+channel.stable	Kararlı	Stable
+channel.rc	RC	RC
+channel.nightly	Nightly	Nightly
+channel.dev	Geliştirici derlemesi	Dev build
+backup.title	Ayarları yedekle	Back up settings
+backup.desc	Ayarlarınızı başka bir bilgisayara taşıyın veya geri yükleyin	Move your settings to another computer or restore them
+backup.summary	Dışa aktar · İçe aktar	Export · Import
+backup.export_title	Dışa aktar	Export
+backup.export_desc	Tüm ayarlar ve sık kullanılanlar; açık sekmeler hariç	All settings and favorites, not open tabs
+backup.export	İndirilenler'e dışa aktar	Export to Downloads
+backup.import_title	İçe aktar	Import
+backup.import_desc	Bir .json dosyasına gözatın veya yolunu yapıştırıp Enter tuşuna basın. Dosyaya sağ tıklayıp › Arke ayarları olarak içe aktar da diyebilirsiniz	Browse for a .json file or paste its path and press Enter. You can also right-click the file › Import as Arke settings
+backup.pick_title	Bir Arke ayarları dosyası seçin	Choose an Arke settings file
+backup.filter	Arke ayarları (JSON)	Arke settings (JSON)
+backup.import_placeholder	.json dosyasının yolu	Path to the .json file
+backup.file_stem	Arke ayarları	Arke settings
+backup.file_stem_dated	Arke ayarları %{date}	Arke settings %{date}
+backup.exported	Dışa aktarıldı: %{path}	Exported: %{path}
+backup.reveal	Arke'de göster	Show in Arke
+backup.imported	Ayarlar “%{name}” dosyasından içe aktarıldı	Imported settings from “%{name}”
+backup.undo	Geri al	Undo
+backup.undone	İçe aktarmadan önceki ayarlar geri yüklendi	Restored the settings from before the import
+backup.no_folder	İndirilenler klasörü bulunamadı	Couldn't find the Downloads folder
+backup.export_failed	Dışa aktarılamadı: %{error}	Couldn't export: %{error}
+backup.import_failed	“%{name}” içe aktarılamadı: %{error}	Couldn't import “%{name}”: %{error}
+backup.missing	dosya yok	the file doesn't exist
+backup.not_json	bu bir JSON dosyası değil	this isn't a JSON file
+backup.not_arke	bu bir Arke ayarları yedeği değil	this isn't an Arke settings backup
+backup.broken	yedek hasarlı (%{error})	the backup is damaged (%{error})
+settings.ui_scale	Arayüz ölçeği	Interface scale
+settings.list_density	Liste yoğunluğu	List density
+settings.layout	Düzen	Layout
+settings.layout_reset	Düzeni sıfırla	Reset layout
+settings.layout_reset_done	Düzen sıfırlandı	Layout reset
+settings.layout_show	Göster	Show
+settings.tabs	Sekme konumu	Tab position
+settings.tabs_side	Kenar çubuğu	Sidebar
+settings.tabs_top	Üst	Top
+settings.one_tab_per_folder	Klasör başına bir sekme	One tab per folder
+settings.double_click_closes_tab	Kapatmak için sekmeye çift tıklayın	Double-click a tab to close it
+settings.new_tab	Yeni sekme açtığınızda	When you open a new tab
+settings.new_tab_box	Klasöre git	Go to folder
+settings.new_tab_home	Giriş ile yeni sekme	New tab with Home
+settings.new_tab_here	Burada yeni sekme	New tab here
+settings.last_tab	Son sekme kapatıldığında	When the last tab is closed
+settings.last_tab_close	Pencereyi kapat	Close the window
+settings.last_tab_home	Giriş'i aç	Open Home
+settings.portable	Taşınabilir mod: her şey arke.exe'nin yanındaki veri klasöründe kalır; bu yüzden Windows'a yazacak seçenekler (Başlat menüsü, başlangıç, klasör işleme, arama hizmeti) kapalıdır.	Portable mode: everything stays in the data folder next to arke.exe, so the options that would write to Windows (Start menu, startup, folder handling, the search service) are off.
+settings.sidebar_peek	İşaretçi pencerenin sol kenarında durduğunda daraltılmış kenar çubuğunu aç	Open the collapsed sidebar when the pointer rests at the window's left edge
+settings.sidebar_follow	Bu bilgisayar'ı geçerli klasöre kadar aç	Open This PC to the current folder
+settings.list	Liste	List
+settings.show_hidden	Gizli öğeleri göster	Show hidden items
+settings.show_protected	Korumalı sistem dosyalarını göster	Show protected system files
+settings.show_protected_desc	pagefile.sys ve $Recycle.Bin gibi	Such as pagefile.sys and $Recycle.Bin
+settings.hide_dotfiles	Noktayla başlayan adları gizli say	Treat names starting with a dot as hidden
+settings.hide_dotfiles_desc	.git ve .vscode gibi	Such as .git and .vscode
+settings.single_click	Öğeleri tek tıklamayla aç	Open items with a single click
+settings.single_click_desc	Seçmek için Ctrl+tıklama veya Shift+tıklama	Ctrl+click or Shift+click to select
+settings.point_to_select	İşaretçi üzerinde durduğunda öğeyi seç	Select an item when the pointer rests on it
+settings.preview	Önizleme bölmesi	Preview pane
+settings.preview_desc	Seçili öğeyi sağda gösterir	Shows the selected item on the right
+settings.external_preview	Hızlı Bakış için önizleme programı	Preview program for Quick Look
+settings.external_preview_desc	Ya da bir kanal: pipe:\\.\pipe\ad mesaj {file} || onu başlatan komut	Or a pipe: pipe:\\.\pipe\name message {file} || command to start it
+settings.external_preview_switch	Seçim değiştiğinde gönderilecek mesaj	Message on selection change
+settings.external_preview_switch_desc	Önizlemesi açıkken kanala gönderilir; boş: kapalı	Sent to the pipe while its preview is open; empty: off
+settings.start	Yeni pencereler şurada açılır	New windows open to
+settings.keep_running_alone	Arke yönetici olarak veya başka bir hesapla çalışırken değil: o durumda son penceresiyle birlikte kapanır	Not while Arke runs as administrator or as another account: it then quits with its last window
+settings.start_words	başlangıç, oturum, geri yükle, yeniden aç, önceki sekmeler, son sekmeler	startup, session, restore, reopen, previous tabs, last tabs
+settings.start_home	Kullanıcı klasörü	User folder
+settings.start_last	Son konum	Last location
+settings.search	Arama	Search
+settings.global_search	Bu bilgisayarda ara	Search this PC
+settings.global_search_desc	Yerel sürücülerdeki dosya adlarını dizine ekler	Indexes file names on local drives
+settings.show_extensions	Dosya adı uzantılarını göster	Show file name extensions
+settings.show_thumbnails	Küçük resimleri göster	Show thumbnails
+settings.show_thumbnails_desc	Büyük simgeler görünümündeki resimler için	For pictures in Large icons view
+settings.clear_thumbnail_cache	Önbelleği temizle (%{size})	Clear cache (%{size})
+settings.network_thumbnails	Ağ konumlarında küçük resimler	Thumbnails on network locations
+settings.network_thumbnails_desc	Sunucudan okundukları için daha yavaş	Slower, since they're read from the server
+settings.network_thumbnails_words	ağ, nas, paylaşım, smb, unc, eşlenmiş sürücü, ağ sürücüsü, sunucu, fotoğraflar, resimler, önizlemeler, küçük resim yok	network, nas, share, smb, unc, mapped drive, network drive, server, photos, pictures, previews, no thumbnails
+settings.default_view	Varsayılan görünüm	Default view
+settings.view_details	Ayrıntılar	Details
+settings.view_icons	Büyük simgeler	Large icons
+settings.view_columns	Sütunlar	Columns
+settings.view_photos	Fotoğraflar	Photos
+settings.sort_by	Sıralama ölçütü	Sort by
+settings.sort_by_desc	Kendiniz sıralamadığınız sekmeler için	For tabs you haven't sorted yourself
+settings.sort_by_desc_folders	Kendiniz sıralamadığınız klasörler için	For folders you haven't sorted yourself
+settings.folder_views	Her klasör için görünümü hatırla	Remember view for each folder
+settings.folder_views_desc	Klasörler en son orada seçtiğiniz görünüm, sıralama, gruplandırma ve sütunlarla yeniden açılır; içlerindeki klasörler de gruplandırma dışında aynısını izler	Folders reopen with the view, sort, grouping and columns you last picked there, and folders inside them follow, except for the grouping
+settings.folder_views_reset	Klasör görünümlerini sıfırla	Reset folder views
+settings.folder_views_none	Henüz hatırlanan yok	None remembered yet
+settings.search_ranking	Sonuçlar	Results
+settings.search_default	Varsayılan arama kapsamı	Default search scope
+settings.search_default_desc	Nasıl girerseniz girin, boş bir arama kutusunun başladığı yer	Where an empty search box starts, however you get into it
+settings.search_history	Açtıklarınızı öne al	Put what you open first
+settings.search_history_desc	Sık açtığınız dosyalar önce gelir; geçmiş bu bilgisayarda kalır	Files you open often come first; the history stays on this PC
+settings.remember_folders	Ziyaret ettiğiniz klasörleri hatırla	Remember folders you visit
+settings.remember_folders_desc	Yol çubuğu, komut paleti ve görev çubuğu atlama listesi tarafından listelenir; kapalıyken yeni bir şey tutulmaz	Listed by the path bar, the command palette and the taskbar jump list; nothing new is kept while off
+settings.remember_commands	Çalıştırdığınız komutları hatırla	Remember commands you run
+settings.remember_commands_desc	Komut paleti bunları önce listeler; kapalıyken yeni bir şey tutulmaz	The command palette lists them first; nothing new is kept while off
+settings.search_history_clear	Geçmişi temizle	Clear history
+settings.search_history_none	Henüz geçmiş yok	No history yet
+settings.sort_direction	Sıra	Order
+settings.ascending	Artan	Ascending
+settings.descending	Azalan	Descending
+settings.folders	Klasörler	Folders
+settings.folders_first	Dosyalardan önce	Before files
+settings.folders_always_first	Her zaman önce	Always first
+settings.folders_mixed	Dosyalarla karışık	Mixed with files
+settings.language	Dil	Language
+settings.language_system	Sistem	System
+settings.columns	Görünür sütunlar	Visible columns
+settings.columns_desc	Ad her zaman gösterilir. Yeniden sıralamak için başlıkları sürükleyin	Name is always shown. Drag headers to reorder
+settings.dates	Tarih biçimi	Date format
+settings.dates_short	Kısa (%{example})	Short (%{example})
+settings.dates_full	Tam (%{example})	Full (%{example})
+settings.size_units	Dosya boyutu birimleri	File size units
+settings.size_units_binary	1 KB = 1024 bayt (Windows gibi)	1 KB = 1024 bytes (like Windows)
+settings.size_units_decimal	1 KB = 1000 bayt	1 KB = 1000 bytes
+settings.kb_sizes	Boyutları her zaman KB olarak göster	Always show sizes in KB
+settings.kb_sizes_desc	Boyut sütununda, Dosya Gezgini gibi	In the Size column, like File Explorer
+settings.autostart	Windows'ta oturum açtığımda başlat	Start when I sign in to Windows
+settings.autostart_desc	Pencere olmadan arka planda bekler	Waits in the background without a window
+settings.autostart_linux	Oturum açtığımda başlat	Start when I log in
+settings.start_menu_linux	Arke'yi uygulama menüsünde göster	Show Arke in the application menu
+settings.menu_entry_kind	Dosya Yöneticisi	File Manager
+settings.menu_entry_comment	Dosyalarınıza göz atın ve onları yönetin	Browse and manage your files
+settings.menu_entry_new_window	Yeni Pencere	New Window
+settings.tray	Simgeyi bildirim alanında göster	Show icon in the notification area
+settings.tray_missing	Bu masaüstü şu anda bildirim alanı simgesi göstermiyor. GNOME için AppIndicator uzantısı gerekir; uzantı olur olmaz simge görünür.	This desktop shows no notification area icons right now. GNOME needs its AppIndicator extension; the icon appears as soon as there is one.
+settings.keep_running	Pencereler kapatıldıktan sonra çalışmaya devam et	Keep running after closing windows
+settings.keep_running_takeover	Bunu kapatmak, klasörlerin Arke'de açılmasını da durdurur	Turning this off also stops opening folders in Arke
+settings.keep_running_desc	Bir dahaki sefere daha hızlı açılır	Opens faster next time
+settings.takeover	Klasörleri Arke'de aç	Open folders in Arke
+settings.takeover_desc	“Klasörde göster” dahil, diğer uygulamaların açtığı klasörler Arke'de açılır; geri almak için kapatın	Folders other apps open, "Show in folder" included, open in Arke; turn it off to undo it
+settings.takeover_admin	Görev Yöneticisi gibi yönetici olarak çalışan programlar yine Dosya Gezgini'ni açar	Programs run as administrator, like Task Manager, still open File Explorer
+settings.takeover_admin_fix	Düzelt	Fix
+settings.takeover_icon	Bu bilgisayarda görev çubuğundaki Dosya Gezgini simgesi hâlâ Dosya Gezgini'ni açıyor; onu kaldırıp yerine Arke'yi sabitleyin	On this PC the taskbar's File Explorer icon still opens File Explorer; unpin it and pin Arke instead
+settings.single_window	Tek pencere	Single window
+settings.single_window_desc	Başka yerlerden açılan klasörler yeni pencere olarak değil, sekme olarak açılır	Folders opened from elsewhere open as tabs, not new windows
+settings.win_e	Win+E ve Dosya Gezgini simgesi de Arke'yi açar	Win+E and the File Explorer icon open Arke too
+settings.win_e_desc	Kapalı: kendiniz başlattığınız Dosya Gezgini, Dosya Gezgini olarak kalır	Off: File Explorer you start yourself stays File Explorer
+settings.nav_scope	Geri ve ileri	Back and forward
+settings.nav_scope_desc	Bir sekme gidebileceği kadar geri gittiğinde, Geri sizi geldiğiniz sekmeye döndürür	Once a tab has gone back as far as it can, Back returns to the tab you came from
+settings.nav_scope_across	Sekmeler arasında, gittiğiniz sırayla	Across tabs, in the order you went
+settings.nav_scope_within	Geçerli sekmenin içinde	Within the current tab
+settings.swipe_nav	Geri ve ileri gitmek için kaydırın	Swipe to go back and forward
+settings.swipe_nav_desc	Dokunmatik yüzeyde iki parmakla sola veya sağa kaydırın	Swipe left or right with two fingers on the touchpad
+settings.fast_recycle	Hızlı Geri Dönüşüm Kutusu	Fast Recycle Bin
+settings.fast_recycle_desc	Büyük klasörleri silmek beklemez; geri yükleme aynı şekilde çalışır	Deleting big folders doesn't wait; restoring works the same
+settings.fast_copy	Hızlı kopyalama	Fast copy
+settings.fast_copy_desc	Yerel SSD'lerde birden çok dosyayı aynı anda kopyalar; gerisini Windows halleder	Copies several files at once on local SSDs; Windows handles the rest
+settings.start_session	Son sekmeler	Last tabs
+settings.confirm_recycle	Geri Dönüşüm Kutusuna taşımadan önce sor	Ask before moving to the Recycle Bin
+settings.confirm_recycle_desc	Kalıcı silme her zaman onay gerektirir	Permanent deletion always needs confirmation
+settings.drag_default	Hiçbir tuş basılı değilken dosyaları sürükleme	Dragging files with no key held
+settings.drag_default_explorer	Aynı sürücüde taşı, başka sürücüye kopyala	Move on the same drive, copy to another
+settings.drag_default_copy	Her zaman kopyala	Always copy
+settings.warn_extension	Dosya uzantısı değiştirilirken uyar	Warn when changing a file extension
+settings.double_click_up	Yukarı gitmek için boş alana çift tıklayın	Double-click empty space to go up
+settings.folder_sizes	Klasör boyutlarını hesapla	Calculate folder sizes
+settings.folder_sizes_desc	Yalnızca yerel sürücüler	Local drives only
+settings.about	Hakkında ve güncellemeler	About and updates
+settings.about_tagline	Windows için hızlı bir dosya gezgini	A fast file explorer for Windows
+settings.about_tagline_linux	Linux için hızlı bir dosya gezgini	A fast file explorer for Linux
+settings.version_line	Sürüm %{version}	Version %{version}
+settings.about_legal	Arke, AGPL-3.0 lisanslı özgür bir yazılımdır ve hiçbir garanti olmadan sunulur.	Arke is free software under the AGPL-3.0 and comes with no warranty.
+settings.source_code	Kaynak kodu	Source code
+settings.licenses	Lisanslar	Licenses
+settings.star_on_github	GitHub'da Arke'ye yıldız verin	Star Arke on GitHub
+settings.settings_file	Ayarlar dosyası	Settings file
+settings.version	Arke %{version}	Arke %{version}
+settings.open_folder	Ayarlar dosyasını göster	Show settings file
+settings.service	Canlı güncellemeler (arka plan hizmeti)	Live updates (background service)
+settings.service_desc	Arke kapalıyken yapılan değişiklikler de yakalanır; yönetici onayı gerekir	Changes made while Arke is closed are caught up too; needs administrator approval
+settings.service_outdated	Arke'nin başka bir sürümüyle yüklendiği için bu sürümün iyileştirmelerinden yararlanamıyor. Eşleşmesi için güncelleyin; yönetici onayı gerekir.	Installed with another version of Arke, so it misses this version's improvements. Update it to match; needs administrator approval.
+settings.service_from_config	NixOS'ta bunu sisteminizin yapılandırması açar: Arke'nin flake'inin NixOS modülünü (github:Koimsurai/arke-packages) içe aktarın ve programs.arke.searchService.enable = true olarak ayarlayın.	On NixOS, your system's configuration turns this on: import the NixOS module of Arke's flake (github:Koimsurai/arke-packages) and set programs.arke.searchService.enable = true.
+settings.service_by_config	Sisteminizin yapılandırmasında ayarlanır	Set in your system's configuration
+settings.service_update	Güncelle	Update
+settings.service_install	Yükle	Install
+settings.service_remove	Kaldır	Remove
+settings.skip_build_dirs	Derleme klasörlerini atla	Skip build folders
+settings.skip_build_dirs_desc	node_modules, .git ve target gibi. Klasörlerin kendisi aramada yine görünür.	Such as node_modules, .git and target. The folders themselves still show up in search.
+settings.search_network	Ağ konumları	Network locations
+settings.search_network_desc	Yalnızca bir konumu açtıktan sonra güncellenir; böylece boşta bekleyen NAS sürücüleri uyandırılmaz	Only updated after you open a location, so idle NAS drives aren't woken up
+settings.search_index	Dizin	Index
+settings.index_status	Dizin durumu	Index status
+settings.index_status_off	Bu bilgisayar araması kapalı, bu yüzden dizin tutulmuyor	This PC search is off, so no index is kept
+settings.index_status_starting	Başlatılıyor…	Starting…
+settings.index_status_updating	Güncelleniyor	Updating
+settings.index_status_counting	Sayılıyor…	Counting…
+settings.index_status_changed	Son değişiklik: %{when}	Last change: %{when}
+settings.index_status_items_one	%{count} öğe	1 item
+settings.index_status_items_other	%{count} öğe	%{count} items
+settings.index_hot	Son bir saatte en çok güncellenen klasörler	Folders updated most in the last hour
+settings.index_hot_desc	Yalnızca %{count} değişiklikten fazlası olan klasörler listelenir. Birini hariç tutmak içindekileri arama sonuçlarının dışında bırakır; klasörün kendisi yine bulunabilir.	Only folders with more than %{count} changes are listed. Excluding one leaves what is inside it out of the search results; the folder itself can still be found.
+settings.index_hot_changes_one	%{count} değişiklik	1 change
+settings.index_hot_changes_other	%{count} değişiklik	%{count} changes
+settings.index_hot_exclude	Aramadan hariç tut	Exclude from search
+settings.search_network_auto	Ağ sürücülerini ve son açılan paylaşımları otomatik olarak ekle	Add network drives and recently opened shares automatically
+settings.search_network_skip	Hariç tut	Exclude
+settings.search_scope	Sürücüler	Drives
+settings.search_exclude	Bir klasörü hariç tut	Exclude a folder
+settings.search_exclude_hint	Klasör adı veya yolu	Folder name or path
+settings.search_exclude_none	Hariç tutulacak klasör bulunamadı	No folder found to exclude
+settings.search_network_readd	Geri ekle	Add back
+settings.search_network_excluded	Hariç tutuldu	Excluded
+settings.search_network_empty	Henüz ağ konumu yok	No network locations yet
+menupref.cloud_note	Yalnızca OneDrive ve diğer bulut klasörlerinde	Only in OneDrive and other cloud folders
+density.compact	Sıkışık	Compact
+density.standard	Standart	Standard
+density.comfortable	Rahat	Comfortable
+settings.group_file_ops	Kopyalama ve taşıma	Copy and move
+settings.queue_same_drive	Sürücü başına bir seferde bir iş	One job at a time per drive
+settings.queue_same_drive_desc	Aynı sürücüdeki büyük kopyalama ve taşıma işleri aynı anda çalışmak yerine sıralarını bekler	Large copies and moves on the same drive wait their turn instead of running at once
+settings.verify_copies	Kopyaladıktan sonra doğrula	Verify after copy
+settings.verify_copies_desc	Her kopyayı yeniden okur ve özgün dosyayla karşılaştırır. Daha uzun sürer.	Reads each copy back and compares it with the original. Takes longer.
+settings.external_copy	Harici kopyalama programı	External copy program
+settings.expand_more_options	Diğer seçenekler'i menünün kendisinde göster	Show More options in the menu itself
+settings.expand_more_options_desc	Windows'tan ve diğer programlardan gelen öğeler ana menüde bir çizginin altına, okundukça eklenir	Items from Windows and other programs go under a line in the main menu, filled in as they are read
+settings.copy_path_style	Yolu şu şekilde kopyala	Copy path as
+settings.copy_path_style_desc	Yolu kopyala komutunun bir yolu panoya nasıl yazdığı	How Copy path writes a path to the clipboard
+settings.copy_path_quoted	Tırnak içinde (C:\a\b)	In quotes (C:\a\b)
+settings.copy_path_plain	Düz (C:\a\b)	Plain (C:\a\b)
+settings.copy_path_slash	/ ile (C:/a/b)	With / (C:/a/b)
+settings.start_menu	Arke'yi Başlat menüsünde göster	Show Arke in the Start menu
+uninstall.title	Arke'yi bu bilgisayardan kaldır	Remove Arke from this PC
+uninstall.desc	Programı, kısayollarını ve kaydettiği her şeyi kaldırır	Removes the program, its shortcuts and everything it saved
+uninstall.button	Kaldır…	Remove…
+uninstall.confirm_title	Arke bu bilgisayardan kaldırılsın mı?	Remove Arke from this PC?
+uninstall.intro	Şunlar kaldırılır:	This removes:
+uninstall.keep	Ayarlarımı koru	Keep my settings
+uninstall.keep_desc	Ayarlar, sık kullanılanlar, çalışma alanları ve güvenilen sunucular daha sonra yeniden yükleme için kalır	Settings, favorites, workspaces and trusted hosts stay for a later reinstall
+uninstall.uac_note	Windows, arama hizmetini kaldırmak için yönetici onayı isteyecek.	Windows will ask for administrator approval to remove the search service.
+uninstall.closes_note	Arke şimdi kapanır, arka planda işi bitirir ve ardından nelerin kaldırıldığını gösterir.	Arke closes now, finishes in the background and then shows what was removed.
+uninstall.ok	Arke'yi kaldır	Remove Arke
+uninstall.start_failed	Kaldırma başlatılamadı: %{error}	Couldn't start the removal: %{error}
+uninstall.step_quit	Arke'yi kapat	Close Arke
+uninstall.step_service	Arama hizmeti	The search service
+uninstall.step_takeover	“Klasörleri Arke'de aç” (klasörler yeniden Dosya Gezgini'nde açılır)	"Open folders in Arke" (folders open in File Explorer again)
+uninstall.step_start_menu	Başlat menüsü kısayolu	The Start menu shortcut
+uninstall.step_startup	Oturum açtığınızda Arke'yi başlatan kısayol	The shortcut that starts Arke when you sign in
+uninstall.step_passwords	Kaydedilmiş SFTP, WebDAV ve FTP parolaları	Saved SFTP, WebDAV and FTP passwords
+uninstall.step_jump_list	Görev çubuğu atlama listesi	The taskbar jump list
+uninstall.step_data	Arama dizini, günlük ve indirilen güncellemeler (%{path})	Search index, log and downloaded updates (%{path})
+uninstall.step_settings	Ayarlar, sık kullanılanlar, çalışma alanları ve güvenilen sunucular (%{path})	Settings, favorites, workspaces and trusted hosts (%{path})
+uninstall.step_keep_settings	Ayarlarınız %{path} konumunda kalır	Your settings stay in %{path}
+uninstall.step_keep_for_retry	%{path} korunur: klasörlerin geri verileceği bilgiyi tutar	Keep %{path}: it holds what folders are handed back with
+uninstall.kept_for_retry	klasörler henüz geri verilmedi; bitirmek için kaldırmayı yeniden çalıştırın	folders weren't handed back yet; run the removal again to finish
+uninstall.step_exe	Program (%{path})	The program (%{path})
+uninstall.step_keep_exe	Programı %{manager} yüklediği için program kalır: %{command} ile kaldırın	The program stays, since %{manager} installed it: remove it with %{command}
+uninstall.step_leave_to_setup	Program dosyaları, Başlat menüsü kısayolu ve Ayarlar › Uygulamalar'daki kayıt, Arke'nin kaldırma programıyla gider	The program files, Start menu shortcut and entry in Settings › Apps go with Arke's uninstaller
+uninstall.step_keep_shared	%{path} konumunda başka bir Arke kalıyor; bu yüzden arama hizmeti, ayarlar, kaydedilmiş parolalar ve dizin onun için korunur	Another Arke stays at %{path}, so the search service, settings, saved passwords and index are kept for it
+uninstall.other_running	şu anda çalışan Arke başka bir kopya (%{path}), açık bırakıldı	the Arke running now is another copy (%{path}), left open
+uninstall.none	kaldırılacak bir şey yok	nothing to remove
+uninstall.passwords_removed_one	%{count} tane kaldırıldı	%{count} removed
+uninstall.passwords_removed_other	%{count} tane kaldırıldı	%{count} removed
+uninstall.exe_later	Arke kapanır kapanmaz silinir	deleted as soon as Arke has closed
+uninstall.still_running	Arke hâlâ çalışıyor; kapatıp yeniden deneyin	Arke is still running; close it and try again
+uninstall.exit_code	kaldırılmadı (çıkış kodu %{code})	not removed (exit code %{code})
+uninstall.settings_unreadable	ayarlar dosyası okunamadı, bu yüzden ayar olduğu gibi bırakıldı	the settings file could not be read, so the setting is left as it was
+uninstall.refused	silinmedi, %{path} Arke'nin kendi klasörü değil	not deleted, %{path} is not Arke's own folder
+uninstall.summary_ok	Arke bu bilgisayardan kaldırıldı.	Arke was removed from this PC.
+uninstall.summary_failed	Arke kaldırıldı, ancak bazı adımlar tamamlanamadı:	Arke was removed, but some steps didn't go through:
+report.mask_names	Dosya ve klasör adlarını gizle	Hide file and folder names
+report.include_log	Son günlüğü ekle	Include the recent log
+report.preview_loading	Rapor hazırlanıyor…	Preparing the report…
+report.refresh	Yenile	Refresh
+report.email	Sorunlar %{address} adresine de gönderilebilir	Problems can also be sent to %{address}
+report.email_copied	Adres kopyalandı	Address copied
+settings.shortcuts	Klavye kısayolları	Keyboard shortcuts
+shortcuts.search	Komut veya tuş arayın	Search commands or keys
+shortcuts.press	Bir tuşa basın (iptal için Esc)	Press a key (Esc to cancel)
+shortcuts.clear	%{name} kısayolunu kaldır	Remove the shortcut of %{name}
+shortcuts.none	Ayarlanmadı	Not set
+shortcuts.no_match	Eşleşen komut veya tuş yok	No command or key matches
+shortcuts.taken	%{key} zaten %{command} tarafından kullanılıyor	%{key} is already used by %{command}
+shortcuts.global	Her programda çalışır	Works in any program
+shortcuts.global_taken	%{key} zaten başka bir program tarafından kullanılıyor	%{key} is already used by another program
+shortcuts.global_failed	%{key} her programda kullanılamaz	%{key} can't be used in every program
+shortcuts.swap	Takas et	Swap
+shortcuts.cancel	İptal	Cancel
+shortcuts.reset_all	Tümünü sıfırla	Reset all
+settings.page_general	Genel	General
+settings.page_browsing	Gezinme	Browsing
+settings.page_tabs_windows	Sekmeler ve pencereler	Tabs and windows
+settings.page_sidebar_home	Kenar çubuğu ve Giriş	Sidebar and Home
+settings.page_file_ops	Dosya işlemleri	File operations
+settings.page_integration	Tümleştirme	Integration
+settings.group_startup	Başlangıç ve arka plan	Startup and background
+settings.group_advanced	Ağ ve dosya konumları	Network and file locations
+settings.group_data	Ayar verileri	Settings data
+settings.group_type	Yazı tipi ve boyut	Font and size
+settings.group_shown	Gösterilen öğeler	Shown items
+settings.group_clicking	Tıklama ve gezinme	Clicking and navigating
+settings.group_view_sort	Görünüm ve sıralama	View and sort
+settings.group_view_sort_note	Hatırlanan görünümü olmayan klasörler için	For folders without a remembered view
+settings.group_tabs	Sekmeler	Tabs
+settings.group_windows	Pencereler	Windows
+settings.group_sidebar	Kenar çubuğu	Sidebar
+settings.group_delete	Silme ve yeniden adlandırma	Delete and rename
+settings.group_windows_shell	Windows	Windows
+settings.group_desktop_linux	Masaüstü	Desktop
+settings.group_programs	Diğer programlar	Other programs
+settings.recycle_pinned	Kenar çubuğunda Geri Dönüşüm Kutusu	Recycle Bin in the sidebar
+settings.value_none	Yok	None
+settings.reset_row	%{name} ayarını varsayılana sıfırla	Reset %{name} to default
+settings.reset_to	Varsayılana sıfırla: %{value}	Reset to default: %{value}
+settings.reset_all	Tümünü varsayılanlara sıfırla	Reset all to defaults
+settings.reset_all_none	Her ayar varsayılan değerinde	Every setting is at its default
+settings.reset_all_changed_one	%{count} ayar varsayılandan farklı	1 setting differs from the default
+settings.reset_all_changed_other	%{count} ayar varsayılandan farklı	%{count} settings differ from the default
+settings.reset_all_button	Sıfırla…	Reset…
+settings.reset_all_title_one	%{count} ayar varsayılanına sıfırlansın mı?	Reset 1 setting to its default?
+settings.reset_all_title_other	%{count} ayar varsayılanlarına sıfırlansın mı?	Reset %{count} settings to their defaults?
+settings.reset_all_message	Görünüm, gezinme, sekmeler ve diğer ayarlar varsayılanlarına döner. Sık kullanılanlarınız, bağlam menüsü, klavye kısayolları, aramanın dışında bırakılan klasörler ve Arke'nin Windows ile nasıl çalıştığı (klasörleri açma, Win+E, Başlat menüsü, oturum açılırken başlama, arka planda çalışma) olduğu gibi kalır.	Appearance, browsing, tabs and the other settings go back to their defaults. Your favorites, context menu, keyboard shortcuts, the folders left out of search and how Arke works with Windows (opening folders, Win+E, the Start menu, starting at sign-in, running in the background) stay as they are.
+settings.reset_page_one	Bu sayfayı sıfırla (%{count} değişiklik)	Reset this page (1 changed)
+settings.reset_page_other	Bu sayfayı sıfırla (%{count} değişiklik)	Reset this page (%{count} changed)
+settings.reset_page_title_one	%{page} sayfasındaki %{count} ayar sıfırlansın mı?	Reset 1 setting on %{page}?
+settings.reset_page_title_other	%{page} sayfasındaki %{count} ayar sıfırlansın mı?	Reset %{count} settings on %{page}?
+settings.reset_page_message	Şunlar varsayılanlarına döner: %{names}.	These go back to their defaults: %{names}.
+settings.reset_names_separator	, 	, 
+settings.reset_more_one	 ve %{count} tane daha	 and 1 more
+settings.reset_more_other	 ve %{count} tane daha	 and %{count} more
+settings.reset_confirm	Sıfırla	Reset
+settings.reset_export_first	Önce bir yedeği dışa aktar	Export a backup first
+settings.reset_done_one	%{count} ayar sıfırlandı	Reset 1 setting
+settings.reset_done_other	%{count} ayar sıfırlandı	Reset %{count} settings
+settings.reset_undo	Geri al	Undo
+settings.search_defaults	Sistem varsayılanı hariç tutmalar (%{count})	System default exclusions (%{count})
+settings.search_defaults_desc	Geçici dosyalar, önbellekler ve Windows'un kendi klasörleri sürekli değişir ve dışarıda bırakılır; klasörlerin kendisi yine bulunabilir.	Temporary files, caches and Windows' own folders change all the time and are left out; the folders themselves can still be found.
+settings.search_defaults_show	Göster	Show
+settings.search_defaults_hide	Gizle	Hide
+settings.search_default_temp	Geçici dosyalar	Temporary files
+settings.search_default_cache	Uygulama önbellekleri	App caches
+settings.search_default_browser	Tarayıcı profilleri	Browser profiles
+settings.search_default_prefetch	Windows Prefetch	Windows Prefetch
+settings.search_default_updates	Windows Update indirmeleri	Windows Update downloads
+settings.search_default_appcompat	Uyumluluk verileri	Compatibility data
+settings.search_default_winsxs	Windows bileşen deposu	Windows component store
+settings.search_default_containers	Windows kapsayıcıları	Windows containers
+settings.index_hot_newer	Bu liste gösterildiğinden beri sayılar değişti	The counts changed since this list was shown
+settings.index_hot_refresh	En son durumu göster	Show the latest
+settings.index_hot_exclude_checked	Seçilenleri hariç tut (%{count})	Exclude selected (%{count})
+settings.search_default_arke	Arke'nin kendi dosyaları	Arke's own files
+# ─── crates/app/locales/trash.yml
+confirm.recycle_title_trash	Çöp Kutusuna taşınsın mı?	Move to Trash?
+confirm.recycle_one_trash	“%{name}” Çöp Kutusuna taşınacak.	“%{name}” will be moved to the Trash.
+confirm.recycle_many_trash	%{count} öğe Çöp Kutusuna taşınacak.	%{count} items will be moved to the Trash.
+confirm.recycle_ok_trash	Çöp Kutusuna taşı	Move to Trash
+fail.no_recycle_bin_trash	“%{name}” Çöp Kutusuna taşınamıyor	“%{name}” can't go to the Trash
+fail.too_big_for_bin_trash	“%{name}” Çöp Kutusu için çok büyük	“%{name}” is too big for the Trash
+fail.partly_deleted_trash	“%{name}” yalnızca kısmen silindi; kalan kısmı hâlâ Çöp Kutusunda	“%{name}” was only partly deleted; what's left of it is still in the Trash
+fail.why_no_bin_trash	Çöp Kutusuna taşınamıyor	can't go to the Trash
+confirm.no_bin_one_trash	“%{name}” Çöp Kutusu olmayan bir sürücüde, bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz.	“%{name}” is on a drive without Trash, so it will be permanently deleted. This can't be undone.
+confirm.no_bin_many_trash	%{count} öğe Çöp Kutusu olmayan bir sürücüde, bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz.	%{count} items are on a drive without Trash, so they will be permanently deleted. This can't be undone.
+confirm.too_big_one_trash	“%{name}” Çöp Kutusu için çok büyük, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.	“%{name}” is too big for the Trash, so it can only be deleted permanently. This can't be undone.
+confirm.too_big_many_trash	%{count} öğe Çöp Kutusu için çok büyük, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.	%{count} items are too big for the Trash, so they can only be deleted permanently. This can't be undone.
+confirm.no_bin_others_one_trash	Diğer öğe Çöp Kutusuna taşınacak.	The other item goes to the Trash.
+confirm.no_bin_others_other_trash	Diğer %{count} öğe Çöp Kutusuna taşınacak.	The other %{count} items go to the Trash.
+confirm.bin_some_title_trash	Bazı öğeler Çöp Kutusuna sığmıyor	Some items don't fit in the Trash
+confirm.bin_none_trash	%{count} öğenin hiçbiri Çöp Kutusuna sığmıyor, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.	None of the %{count} items fit in the Trash, so they can only be deleted permanently. This can't be undone.
+notice.recycled_one_trash	Çöp Kutusuna taşındı	Moved to Trash
+notice.recycled_other_trash	%{count} öğe Çöp Kutusuna taşındı	Moved %{count} items to Trash
+op.recycle_trash	Çöp Kutusuna taşı	Move to Trash
+recycle.title_trash	Çöp Kutusu	Trash
+recycle.search_placeholder_trash	Çöp Kutusunda ara	Search Trash
+recycle.empty_trash	Çöp Kutusu boş	The Trash is empty
+recycle.empty_bin_trash	Çöp Kutusunu boşalt	Empty Trash
+recycle.confirm_empty_title_trash	Çöp Kutusu boşaltılsın mı?	Empty the Trash?
+ops.recycle_one_trash	“%{name}” öğesini Çöp Kutusuna taşı	Move “%{name}” to Trash
+ops.recycle_many_trash	“%{name}” ve diğerlerini Çöp Kutusuna taşı (%{count} öğe)	Move “%{name}” and others to Trash (%{count} items)
+settings.fast_recycle_trash	Hızlı Çöp Kutusu	Fast Trash
+settings.confirm_recycle_trash	Çöp Kutusuna taşımadan önce sor	Ask before moving to the Trash
+settings.recycle_pinned_trash	Sık kullanılanlarda Çöp Kutusu	Trash in favorites
+sidebar.recycle_on_home_trash	Çöp Kutusu artık Giriş sayfasında, sürücülerin yanında.	The Trash is on the Home page now, next to the drives.
+# ─── crates/app/locales/workspace.yml
+sidebar.this_pc	Bu bilgisayar	This PC
+sidebar.collapse	Kenar çubuğunu daralt	Collapse sidebar
+sidebar.peek_on	İşaretçi pencerenin sol kenarında durduğunda kenar çubuğunu aç	Open the sidebar when the pointer rests at the window's left edge
+sidebar.peek_off	İşaretçi pencerenin sol kenarında durduğunda kenar çubuğunu açma	Don't open the sidebar when the pointer rests at the window's left edge
+sidebar.expand	Kenar çubuğunu genişlet	Expand sidebar
+sidebar.tabs	Sekmeler	Tabs
+sidebar.new_tab	Yeni sekme	New tab
+sidebar.tile_tooltip	%{path} (orta tıklama yeni sekme açar)	%{path} (middle-click opens a new tab)
+sidebar.search_network	Bilgisayar aramasına dahil et	Include in PC search
+sidebar.unsearch_network	Bilgisayar aramasından çıkar	Exclude from PC search
+sidebar.add_location	Ağ konumu ekle…	Add network location…
+palette.placeholder	Bir klasör veya yol yazın; komutlar için > yazın	Type a folder or path, or > for commands
+palette.current	Burada yeni sekme	New tab here
+palette.typed	Bu yola git	Go to this path
+palette.tab	Sekmeye geç	Switch to tab
+palette.recent	Son kullanılanlar	Recent
+palette.place	Konum	Place
+palette.no_match	Eşleşen konum yok; oraya gitmek için tam bir yol yazın	No matching places; type a full path to go there
+palette.hint_open	Yeni sekmede aç	Open in new tab
+palette.hint_split	Yan yana aç	Open side by side
+palette.find_files_hint	Dosya bulun: sağ üstteki arama kutusu	Find files: search box at the top right
+palette.hint_close	Kapat	Close
+sidebar.favorites	Sık kullanılanlar	Favorites
+sidebar.hide_section	Gizle	Hide
+sidebar.hide_place	Kenar çubuğundan gizle	Hide from sidebar
+sidebar.pinned_hint	Bir klasöre sağ tıklayın › Sık kullanılanlara ekle	Right-click a folder › Add to favorites
+sidebar.open_in_new_tab	Yeni sekmede aç	Open in new tab
+sidebar.move_to_list	Aşağıdaki listeye taşı	Move to the list below
+sidebar.move_to_tiles	Kutucuklara taşı	Move to the tiles
+sidebar.show_all_as_list	Tümünü liste olarak göster	Show all as list
+sidebar.pinned_to_list	Kutucuklar dolu; aşağıdaki listeye eklendi	Tiles are full; added to the list below
+sidebar.favorite_removed	Sık kullanılanlardan kaldırıldı	Removed from favorites
+sidebar.recycle_on_home	Geri Dönüşüm Kutusu artık Giriş sayfasında, sürücülerin yanında.	The Recycle Bin is on the Home page now, next to the drives.
+sidebar.duplicate_tab	Sekmeyi çoğalt	Duplicate tab
+sidebar.close_other_tabs	Diğer sekmeleri kapat	Close other tabs
+sidebar.close_tabs_right	Sağdaki sekmeleri kapat	Close tabs to the right
+sidebar.close_tabs_below	Alttaki sekmeleri kapat	Close tabs below
+sidebar.close_duplicate_tabs	Yinelenen sekmeleri kapat	Close duplicate tabs
+sidebar.reopen_closed_tab	Kapatılan sekmeyi yeniden aç	Reopen closed tab
+sidebar.drop_to_list	Listeye eklemek için buraya bırakın	Drop here to add to the list
+sidebar.eject	Çıkar	Eject
+home.title	Giriş	Home
+home.move_to_sidebar_list	Kenar çubuğundaki listeye taşı	Move to the list in the sidebar
+home.recent	Son dosyalar	Recent files
+home.drives	Sürücüler	Drives
+home.network	Ağ konumları	Network locations
+home.just_now	Az önce	Just now
+home.minutes_ago_one	%{count} dakika önce	%{count} minute ago
+home.minutes_ago_other	%{count} dakika önce	%{count} minutes ago
+home.hours_ago_one	%{count} saat önce	%{count} hour ago
+home.hours_ago_other	%{count} saat önce	%{count} hours ago
+home.yesterday	Dün	Yesterday
+home.days_ago_one	%{count} gün önce	%{count} day ago
+home.days_ago_other	%{count} gün önce	%{count} days ago
+home.loading	Yükleniyor…	Loading…
+home.no_recent	Henüz son kullanılan dosya yok	No recent files yet
+home.nothing_shown	Giriş'te hiçbir şey gösterilmiyor	Nothing is shown on Home
+home.reveal	Klasörde göster	Show in folder
+home.space	%{free} boş, toplam %{total}	%{free} free of %{total}
+sidebar.close_tab	Sekmeyi kapat	Close tab
+sidebar.scroll_tabs_left	Sekmeleri sola kaydır	Scroll tabs left
+sidebar.scroll_tabs_right	Sekmeleri sağa kaydır	Scroll tabs right
+sidebar.close_side	Etkin tarafı kapat	Close active side
+sidebar.unsplit	Tek bölmeye dön	Back to one pane
+sidebar.tabs_to_top	Sekmeleri üste taşı	Move tabs to the top
+sidebar.tabs_to_side	Sekmeleri kenar çubuğuna taşı	Move tabs to the sidebar
+sidebar.network	Ağ	Network
+sidebar.network_hint	Açtığınız paylaşılan klasörler burada görünür	Shared folders you open show up here
+sidebar.share_label	%{share} (%{server})	%{share} (%{server})
+sidebar.map_drive	Ağ sürücüsüne bağlan…	Map network drive…
+sidebar.disconnect_drive	Ağ sürücüsünün bağlantısını kes	Disconnect network drive
+sidebar.require_secure	Güvenli bağlantı gerektir	Require a secure connection
+sidebar.forget_share	Bu listeden kaldır	Remove from this list
+palette.workspace	Çalışma alanı	Workspace
+sidebar.pin_tab	Sekmeyi sabitle	Pin tab
+sidebar.unpin_tab	Sekmenin sabitlemesini kaldır	Unpin tab
+sidebar.tab_pinned	Sabitlendi	Pinned
+sidebar.add_favorite	Sık kullanılanlara ekle	Add to favorites
+sidebar.follow_folder	Açık klasöre kadar genişlet	Expand to open folder
+sidebar.add_back_defaults	Varsayılan klasörleri geri ekle	Add back default folders
+sidebar.remove_favorite	Sık kullanılanlardan kaldır	Remove from favorites
+sidebar.drop_to_pin_tab	Sabitlemek için buraya bırakın	Drop here to pin
+sidebar.close_all_tabs	Tüm sekmeleri kapat	Close all tabs
+workspaces.title	Çalışma alanları	Workspaces
+workspaces.intro	Daha sonra geri dönmek için bu sekmeleri kaydedin. Bir çalışma alanını açmak açık sekmelerin yerini alır; sabitlenmiş sekmeler kalır.	Save these tabs to come back to them later. Opening a workspace replaces the open tabs; pinned tabs stay.
+workspaces.name_hint	Ad	Name
+workspaces.default_name	Çalışma alanı	Workspace
+workspaces.save	Kaydet	Save
+workspaces.replace	Değiştir	Replace
+workspaces.saved	Kaydedildi	Saved
+workspaces.none	Henüz kaydedilmiş çalışma alanı yok	No saved workspaces yet
+workspaces.rename	Yeniden adlandır	Rename
+workspaces.delete	Sil	Delete
+workspaces.deleted	“%{name}” çalışma alanı silindi	Deleted workspace “%{name}”
+workspaces.name_empty	Bir ad yazın	Type a name
+workspaces.name_taken	Bu ada sahip başka bir çalışma alanı var	Another workspace has this name
+workspaces.tabs_one	%{count} sekme	1 tab
+workspaces.tabs_other	%{count} sekme	%{count} tabs
+workspaces.tabs_split_one	%{count} sekme, %{panes} bölme	1 tab, %{panes} panes
+workspaces.tabs_split_other	%{count} sekme, %{panes} bölme	%{count} tabs, %{panes} panes
+workspaces.save_tabs	Sekmeleri çalışma alanı olarak kaydet…	Save tabs as workspace…
+workspaces.more	Diğer çalışma alanları…	More workspaces…
+workspaces.update	Geçerli sekmelerle güncelle	Update with current tabs
+workspaces.updated	“%{name}” çalışma alanı geçerli sekmelerle güncellendi	Updated workspace “%{name}” with the current tabs
+workspaces.name_more	%{name} + %{count}	%{name} + %{count}
+a11y.sidebar	Gezinti bölmesi	Navigation pane
+a11y.address	Adres	Address
+a11y.toolbar	Komut çubuğu	Command bar
+a11y.context_menu	Bağlam menüsü	Context menu
+a11y.results	Sonuçlar	Results
+a11y.subfolders_of	%{name} alt klasörleri	Subfolders of %{name}
+a11y.subfolders	Alt klasörler	Subfolders
+a11y.roots	Sürücüler ve konumlar	Drives and places
+a11y.more_folders	Gizli düzeyler	Hidden levels
+a11y.position	%{position} / %{count}	%{position} of %{count}
+a11y.clear_filter	Temizle	Clear
+a11y.select_item	Seç	Select
+palette.hint_run	Çalıştır	Run
+cmd.command_palette	Tüm komutları göster	Show all commands
+cmd.go_to_folder	Klasöre git	Go to folder
+cmd.new_tab	Yeni sekme	New tab
+cmd.duplicate_tab	Sekmeyi çoğalt	Duplicate tab
+cmd.open_terminal	Terminalde aç	Open in Terminal
+cmd.new_window	Yeni pencere	New window
+cmd.close_tab	Sekmeyi kapat	Close tab
+cmd.reopen_closed_tab	Kapatılan sekmeyi yeniden aç	Reopen closed tab
+cmd.next_tab	Sonraki sekme	Next tab
+cmd.prev_tab	Önceki sekme	Previous tab
+cmd.toggle_sync_browsing	Eşzamanlı gezinme	Synchronized browsing
+cmd.compare_folders	Klasörleri karşılaştır	Compare folders
+cmd.toggle_sidebar	Kenar çubuğunu daralt veya genişlet	Collapse or expand the sidebar
+cmd.focus_next_region	Pencerenin sonraki bölümüne geç	Move to the next part of the window
+cmd.focus_prev_region	Pencerenin önceki bölümüne geç	Move to the previous part of the window
+cmd.open_workspaces	Çalışma alanları	Workspaces
+cmd.open_settings	Ayarlar	Settings
+cmd.open_setup_guide	Karşılama sayfası	Welcome page
+cmd.edit_layout	Düzeni düzenle	Edit layout
+cmd.go_up	Bir düzey yukarı	Up one level
+cmd.go_home	Giriş'e git	Go to Home
+cmd.go_back	Geri	Back
+cmd.go_forward	İleri	Forward
+cmd.focus_path_bar	Yolu düzenle	Edit the path
+cmd.focus_filter	Bu klasörü filtrele	Filter this folder
+cmd.focus_search	Alt klasörlerde ara	Search subfolders
+cmd.focus_computer_search	Bu bilgisayarda ara	Search this PC
+cmd.global_search	Arke'yi öne getir ve bu bilgisayarda ara	Bring Arke forward and search this PC
+cmd.refresh	Yenile	Refresh
+cmd.toggle_search_mode	Arama modunu değiştir	Switch search mode
+cmd.toggle_hidden	Gizli dosyaları göster veya gizle	Show or hide hidden files
+cmd.toggle_extensions	Dosya adı uzantılarını göster veya gizle	Show or hide file name extensions
+cmd.collapse_all_groups	Tüm grupları daralt	Collapse all groups
+cmd.expand_all_groups	Tüm grupları genişlet	Expand all groups
+cmd.toggle_preview_details	Önizlemenin ayrıntılarını göster veya gizle	Show or hide the preview's details
+cmd.copy_as_path	Yol olarak kopyala	Copy as path
+cmd.add_to_shelf	Rafa ekle	Add to shelf
+cmd.copy	Kopyala	Copy
+cmd.cut	Kes	Cut
+cmd.paste	Yapıştır	Paste
+cmd.delete	Sil	Delete
+cmd.delete_permanently	Kalıcı olarak sil	Delete permanently
+cmd.rename	Yeniden adlandır	Rename
+cmd.new_folder	Yeni klasör	New folder
+cmd.undo	Geri al	Undo
+cmd.redo	Yinele	Redo
+cmd.view_details	Ayrıntılar görünümü	Details view
+cmd.view_icons_extra_large	Çok büyük simgeler görünümü	Extra large icons view
+cmd.view_icons	Büyük simgeler görünümü	Large icons view
+cmd.view_icons_medium	Orta boy simgeler görünümü	Medium icons view
+cmd.view_icons_small	Küçük simgeler görünümü	Small icons view
+cmd.view_list	Liste görünümü	List view
+cmd.view_columns	Sütunlar görünümü	Columns view
+cmd.view_photos	Fotoğraflar görünümü	Photos view
+cmd.toggle_tree	Listede klasörleri genişlet	Expand folders in the list
+cmd.quick_look	Hızlı Bakış	Quick Look
+cmd.select_all	Tümünü seç	Select all
+cmd.fit_columns	Tüm sütunları sığacak şekilde boyutlandır	Size all columns to fit
+cmd.invert_selection	Seçimi ters çevir	Invert selection
+cmd.open_in_split	Klasörü bölünmüş bölmede aç	Open folder in split pane
+cmd.open_in_new_tab	Yeni sekmede aç	Open in new tab
+cmd.open_location	Dosya konumunu aç	Open file location
+cmd.focus_next_stop	Sonraki denetime geç	Move to the next control
+cmd.focus_prev_stop	Önceki denetime geç	Move to the previous control
+cmd.focus_other_pane	Diğer bölmeye geç	Switch to the other pane
+cmd.copy_to_peer	Diğer bölmeye kopyala	Copy to the other pane
+cmd.move_to_peer	Diğer bölmeye taşı	Move to the other pane
+layout.back	Geri	Back
+layout.forward	İleri	Forward
+layout.refresh	Yenile	Refresh
+layout.edit	Düzeni düzenle	Edit layout
+layout.sidebar_toggle	Kenar çubuğu düğmesi	Sidebar button
+layout.edit_menu	Düzeni düzenle…	Edit layout…
+layout.done	Bitti	Done
+layout.tip	Taşımak için düğmeleri sürükleyin; Esc iptal eder.	Drag the buttons to move them; Esc cancels.
+layout.keys	Shift+Alt ile bir ok tuşu öğeyi taşır, Delete gizler, Enter yeniden gösterir; Esc iptal eder.	Shift+Alt with an arrow key moves the item, Delete hides it, Enter shows it again; Esc cancels.
+layout.unshown	Şu anda burada gösterilmiyor	Not shown here now
+layout.tag_selection	Seçim varken	With a selection
+layout.tag_split	Bölünmüş görünümde	In split view
+layout.tag_paste	Yapıştırılacak bir şey varken	With something to paste
+layout.tag_more	Şu anda “⋯” içinde	In “⋯” now
+layout.tray	Gizli öğeler	Hidden items
+layout.tray_empty	Gizlemek için bir öğeyi buraya sürükleyin	Drag an item here to hide it
+layout.scene	Bölme çubuğunu önizle	Preview the pane bar
+layout.scene_all	Tüm düğmeler	All buttons
+layout.scene_plain	Hiçbir şey seçili değil	Nothing selected
+layout.scene_selected	Dosyalar seçili	Files selected
+layout.scene_split	Bölünmüş görünümde seçili	Selected in split view
+layout.hidden_tag	Gizli, göstermek için tıklayın	Hidden, click to show
+layout.path_box	Yol	Path
+layout.drop_here	Buraya bırakın	Drop here
+layout.cant_hide	%{name} gizlenemez	%{name} can't be hidden
+layout.reset_all	Tümünü sıfırla	Reset all
+layout.reset_all_done	Düzen sıfırlandı	Layout reset
+layout.strip_place	Sekmeler	Tabs
+layout.bin	Gizlemek için buraya bırakın	Drop here to hide
+layout.nav_group	Gezinti düğmeleri	Navigation buttons
+layout.region_sidebar	Kenar çubuğu bölümleri	Sidebar sections
+layout.region_actions	Bölme çubuğu düğmeleri	Pane bar buttons
+layout.region_tools	Görünüm araçları	View tools
+layout.place_sidebar_top	Kenar çubuğunun üst satırı	Sidebar's top row
+layout.place_pane_bar	Bölme çubuğu	Pane bar
+layout.place_title_bar	Başlık çubuğu	Title bar
+layout.place_own_row	Kendi satırları	Row of their own
+layout.peer	Diğer tarafa kopyala ve taşı	Copy to and Move to the other side
+layout.view	Görünüm değiştirici	View switcher
+layout.preview	Önizleme bölmesi	Preview pane
+layout.split	Bölünmüş görünüm	Split view
+layout.move_up	Yukarı taşı	Move up
+layout.move_down	Aşağı taşı	Move down
+layout.move_left	Sola taşı	Move left
+layout.move_right	Sağa taşı	Move right
+layout.hide_item	“%{name}” öğesini gizle	Hide “%{name}”
+layout.show_hidden	Gizli öğeleri göster	Show hidden items
+layout.reset_nav	Gezinti düğmelerini sıfırla	Reset navigation buttons
+layout.reset_pane_bar	Bölme çubuğunu sıfırla	Reset pane bar
+layout.reset_sidebar	Kenar çubuğu bölümlerini sıfırla	Reset sidebar sections
+layout.nav_reset	Gezinti düğmeleri sıfırlandı	Navigation buttons reset
+layout.pane_bar_reset	Bölme çubuğu sıfırlandı	Pane bar reset
+layout.sidebar_reset	Kenar çubuğu bölümleri sıfırlandı	Sidebar sections reset
+layout.to_pane_bar	Bölme çubuğuna taşı	Move to pane bar
+layout.to_sidebar	Kenar çubuğuna taşı	Move to sidebar
+layout.moved	%{name}, %{position}	%{name}, %{position}
+layout.hidden_done	%{name} gizlendi	%{name} hidden
+layout.shown_done	%{name} gösteriliyor	%{name} shown
+# ─── crates/core/locales/core.yml
+type.folder	Dosya klasörü	Folder
+type.folder_link	Klasör kısayolu	Folder shortcut
+type.file	Dosya	File
+type.ext_file	%{ext} Dosyası	%{ext} File
+type.text	Metin Belgesi	Text Document
+type.markdown	Markdown Belgesi	Markdown Document
+type.exe	Uygulama	Application
+type.msi	Windows Installer	Windows Installer
+type.dll	Uygulama Uzantısı	Application Extension
+type.lnk	Kısayol	Shortcut
+type.url	İnternet Kısayolu	Internet Shortcut
+type.batch	Toplu İş Dosyası	Batch File
+type.ps1	PowerShell Betiği	PowerShell Script
+type.zip	ZIP Arşivi	ZIP Archive
+type.7z	7-Zip Arşivi	7-Zip Archive
+type.rar	RAR Arşivi	RAR Archive
+type.jpeg	JPEG Resmi	JPEG Image
+type.png	PNG Resmi	PNG Image
+type.gif	GIF Resmi	GIF Image
+type.webp	WebP Resmi	WebP Image
+type.svg	SVG Resmi	SVG Image
+type.ico	Simge	Icon
+type.mp3	MP3 Ses Dosyası	MP3 Audio
+type.wav	WAV Ses Dosyası	WAV Audio
+type.flac	FLAC Ses Dosyası	FLAC Audio
+type.mp4	MP4 Video	MP4 Video
+type.mkv	MKV Video	MKV Video
+type.mov	QuickTime Video	QuickTime Video
+type.pdf	PDF Belgesi	PDF Document
+type.word	Word Belgesi	Word Document
+type.excel	Excel Çalışma Sayfası	Excel Spreadsheet
+type.powerpoint	PowerPoint Sunusu	PowerPoint Presentation
+type.csv	CSV Dosyası	CSV File
+type.json	JSON Dosyası	JSON File
+type.xml	XML Dosyası	XML File
+type.html	HTML Belgesi	HTML Document
+type.rust	Rust Kaynak Dosyası	Rust Source
+type.python	Python Kaynak Dosyası	Python Source
+type.javascript	JavaScript Dosyası	JavaScript File
+type.typescript	TypeScript Dosyası	TypeScript File
+type.toml	TOML Dosyası	TOML File
+type.yaml	YAML Dosyası	YAML File
+type.iso	Disk Görüntüsü	Disc Image
+name.empty	Ad boş olamaz	The name can't be empty
+name.bad_chars	Ad şu karakterlerden hiçbirini içeremez: \ / : * ? " < > |	A name can't contain any of these characters: \ / : * ? " < > |
+name.trailing	Ad nokta veya boşlukla bitemez	A name can't end with a period or a space
+name.too_long	Ad çok uzun	The name is too long
+name.reserved	Bu ad Windows tarafından ayrılmış	This name is reserved by Windows
+io.internal	İç hata (günlüğe kaydedildi); lütfen bildirin	Internal error (logged); please report it
+io.not_found	Bu konum bulunamıyor	This location can't be found
+io.denied	Erişim engellendi	Access denied
+io.not_dir	Bu bir klasör değil	This isn't a folder
+io.too_large	Dosya çok büyük	The file is too large
+io.not_in_archive	Arşivin içinde kullanılamaz	Not available inside an archive
+archive.folder_fallback	Ayıklanan	Extracted
+archive.exists	%{path} zaten var	%{path} already exists
+archive.zip_failed	Zip dosyası oluşturulamadı: %{error}	Couldn't create the zip file: %{error}
+archive.create_failed	%{path} oluşturulamadı: %{error}	Couldn't create %{path}: %{error}
+archive.open_failed	Arşiv açılamadı: %{error}	Couldn't open the archive: %{error}
+archive.write_failed	%{path} yazılamadı: %{error}	Couldn't write %{path}: %{error}
+archive.read_failed	Arşiv okunamadı (%{name}): %{error}	Couldn't read the archive (%{name}): %{error}
+archive.not_zip	Geçerli bir zip dosyası değil: %{error}	Not a valid zip file: %{error}
+archive.not_tar	Geçerli bir tar dosyası değil: %{error}	Not a valid tar file: %{error}
+archive.corrupt	Arşiv hasarlı: %{error}	The archive is damaged: %{error}
+archive.not_format	Geçerli bir %{format} dosyası değil: %{error}	Not a valid %{format} file: %{error}
+archive.encrypted	Bu arşiv parolayla korunuyor	This archive is password-protected
+archive.wrong_password	Parola yanlış	The password is incorrect
+archive.unsupported_method	Arke'nin okuyamadığı %{method} yöntemiyle sıkıştırılmış	Compressed with %{method}, which Arke can't read
+archive.system_missing	%{format} dosyalarını açmak için Windows 11 sürüm 23H2 veya üstü gerekir	Opening %{format} files needs Windows 11 version 23H2 or later
+archive.system_unsupported	Windows'un bu sürümü bu %{format} dosyasını okuyamıyor (%{error}). Dosya hasarlı olabilir ya da Windows 11 sürüm 23H2 veya üstü gerekebilir.	This version of Windows can't read this %{format} file (%{error}). The file may be damaged, or it may need Windows 11 version 23H2 or later.
+archive.system_names	Windows'un bu sürümü bu arşivdeki bazı dosya adlarını işleyemiyor (sistem dilinin dışındaki karakterler). Onlardan önceki dosyalar korundu; Windows 11 sürüm 23H2 veya üstü tamamını ayıklayabilir.	This version of Windows can't handle some file names in this archive (characters outside the system language). Files before them were kept; Windows 11 version 23H2 or later can extract it all.
+archive.tar_failed	Windows'un tar.exe programı başarısız oldu: %{error}	Windows' tar.exe failed: %{error}
+archive.run_failed	%{path} çalıştırılamadı: %{error}	Couldn't run %{path}: %{error}
+archive.needs_file	%{format} arşivleri yalnızca diskteki bir dosyadan okunabilir	%{format} archives can only be read from a file on disk
+archive.missing_part	Bu bölünmüş arşivin bir parçası eksik: %{name}	A part of this split archive is missing: %{name}
+archive.changed	%{name} açıldıktan sonra değiştirildi. Yenileyip yeniden deneyin.	%{name} was changed after it was opened. Refresh and try again.
+archive.not_there	%{name} arşivde yok	%{name} isn't in the archive
+archive.declined	Arşivin parolası gerekiyor	The archive's password is needed
+archive.into_itself	%{name} kendi içine taşınamaz	%{name} can't be moved into itself
+archive.replace_failed	Zip dosyası değiştirilemedi ve olduğu gibi kaldı: %{error}	The zip file couldn't be replaced and is unchanged: %{error}
+archive.check_failed	Değiştirilen zip dosyası doğru okunamadı, bu yüzden özgün dosya değiştirilmeden korundu	The changed zip file didn't read back correctly, so the original was kept unchanged
+archive.fixed_format	Yalnızca zip dosyaları değiştirilebilir. Öğeler yine de bu dosyadan dışarı kopyalanabilir.	Only zip files can be changed. Items can still be copied out of this one.
+archive.fixed_split	Bu zip dosyası birkaç dosyaya bölünmüş, bu yüzden değiştirilemez	This zip file is split into several files, so it can't be changed
+archive.fixed_program	Bu zip dosyasının önünde onu açan bir program gibi başka bir şey var, bu yüzden değiştirilemez	This zip file has something else in front of it, such as a program that unpacks it, so it can't be changed
+archive.fixed_signed	Bu zip dosyası imzalı; değiştirilirse imza bozulur	This zip file is signed, and changing it would break the signature
+archive.fixed_unknown	Bu zip dosyasında Arke'nin tanımadığı ve kaybedebileceği bir şey var, bu yüzden değiştirilemez	This zip file has something in it that Arke doesn't know and could lose, so it can't be changed
+archive.fixed_nested	Bu arşiv başka bir arşivin içinde, bu yüzden değiştirilemez. Öğeler yine de dışarı kopyalanabilir.	This archive is inside another one, so it can't be changed. Items can still be copied out of it.
+archive.fixed_passwords	Bu zip dosyasındaki dosyalar farklı yöntemlerle korunuyor, bu yüzden içine bir şey eklenemez	The files in this zip file are protected in different ways, so nothing can be added to it
+query.dm.today	bugün,bugun	today
+query.dm.yesterday	dün,dun	yesterday
+query.dm.thisweek	buhafta	thisweek
+query.dm.thismonth	buay	thismonth
+query.dm.thisyear	buyıl,buyil	thisyear
+io.net_not_found	Ağ yolu bulunamıyor; sunucu adını ve sunucunun açık olduğunu denetleyin	Can't find the network path; check the server name and that the server is on
+io.net_offline	Sunucu yanıt vermiyor; ağ veya VPN bağlantınızı denetleyin	The server isn't responding; check your network or VPN connection
+io.net_no_share	Sunucuda bu ada sahip bir paylaşılan klasör yok	The server has no shared folder with this name
+io.net_other_account	Bu sunucuya zaten farklı bir hesapla bağlısınız; önce bağlantıyı kesin	You're already connected to this server with a different account; disconnect it first
+io.net_login	Bu sunucuda oturum açmanız gerekiyor	You need to sign in to this server
+io.net_account	Sunucu hesabınızı kabul etmedi (parolanın süresi dolmuş, hesap kilitli veya kısıtlı)	The server didn't accept your account (password expired, account locked, or restricted)
+io.net_denied	Erişim engellendi; başka bir hesapla oturum açmanız gerekebilir	Access denied; you may need to sign in with another account
+io.net_no_host	%{server} adlı bir sunucu bulunamıyor	Can't find a server named %{server}
+io.net_down	%{server} adresine ulaşılamıyor (kapalı olabilir ya da ağ veya VPN çalışmıyor olabilir)	Can't reach %{server} (it may be off, or the network or VPN is down)
+# ─── crates/remote/locales/remote.yml
+remote.no_host	%{host} sunucusu bulunamıyor	Can't find the server %{host}
+remote.unreachable	%{host} ile bağlantı kurulamıyor; adresi ve bağlantı noktasını denetleyin	Can't connect to %{host}; check the address and port
+remote.elsewhere	Sunucu bunu başka bir sunucuya yönlendiriyor: %{host}	The server sends this on to another server, %{host}
+remote.timeout	Sunucu yanıt vermiyor	The server isn't responding
+remote.lost	Sunucuyla bağlantı kesildi	The connection to the server was lost
+remote.needs_login	Bu sunucuda oturum açmanız gerekiyor	You need to sign in to this server
+remote.no_agent_key	Kullanılabilir SSH aracısı anahtarı yok. SSH aracınızı başlatıp bir anahtar ekleyin, bir parola girin veya bir anahtar dosyası seçin	No SSH agent key is available. Start your SSH agent and add a key, enter a password, or choose a key file
+remote.agent_refused	Sunucu SSH aracınızın anahtarlarından hiçbirini kabul etmedi. Bir parola girin veya bir anahtar dosyası seçin	The server accepted none of your SSH agent's keys. Enter a password or choose a key file
+remote.login_failed	Kullanıcı adı veya parola yanlış	The user name or password is incorrect
+remote.host_unknown	Bu sunucuya ilk bağlantı. Anahtar parmak izinin %{fingerprint} olduğunu denetleyin	First connection to this server. Check that its key fingerprint is %{fingerprint}
+remote.host_changed	%{host} anahtarı değişti. Biri bağlantıyı dinliyor olabilir; Arke bağlanmadı	The key of %{host} has changed. Someone may be intercepting the connection; Arke did not connect
+remote.insecure	Bu bağlantı şifrelenmeyecek; izin vermek için oturum açın	This connection would not be encrypted; sign in to allow it
+remote.bad_key	Anahtar dosyası kullanılamıyor: %{reason}	Can't use the key file: %{reason}
+remote.not_found	Öğe sunucuda bulunamadı	The item was not found on the server
+remote.denied	Sunucu erişimi reddetti	The server denied access
+remote.exists	Bu ada sahip bir öğe zaten var	An item with that name already exists
+remote.too_large	Sunucudan önizlenemeyecek kadar büyük	Too large to preview from the server
+remote.cancelled	İptal edildi	Cancelled
+remote.server	Sunucu bir hata bildirdi: %{reason}	The server reported an error: %{reason}
+remote.cert	Sunucunun sertifikasına güvenilmiyor	The server's certificate isn't trusted
+remote.read_only	Cihaz bu değişikliğe izin vermiyor	The device doesn't allow this change
+remote.unsupported	Cihaz bunu kendisi yapamıyor	The device can't do this itself
+remote.no_space	Cihazda yeterli boş alan yok	There isn't enough free space on the device
+remote.incomplete	Kopya eksik çıktı ve kaldırıldı. Özgün dosya değişmedi	The copy came out incomplete and was removed. The original is unchanged
+remote.left_behind	“%{name}” cihazda eksik kalmış olabilir ve kaldırılamadı. Orada silin	“%{name}” may be incomplete on the device and couldn't be removed. Delete it there
+remote.locked	Telefon erişimi reddetti. Kilidini açın ve telefonda Dosya aktarımı'nı seçin	The phone denied access. Unlock it and choose File transfer on it
+remote.device_gone	Cihazın bağlantısı kesildi	The device was disconnected
+remote.device_silent	Cihaz yanıt vermiyor. Kilidini açın, ardından çıkarıp yeniden takın	The device isn't answering. Unlock it, then unplug it and plug it in again

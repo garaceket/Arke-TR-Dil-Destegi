@@ -1,0 +1,147 @@
+# Türkçe, resmî olmayan Arke derlemesi / Unofficial Turkish build of Arke
+#
+# Herkesin görebildiği adımlar: Arke 0.14.1'in kaynak kodu (Koimsurai/Arke, sabit bir commit)
+# indirilir, bu depodaki yamalar uygulanır, GitHub'ın Windows sunucusunda derlenir ve kurulum
+# programı yapılır (kurulum/derle.ps1). Bu dosyada ve derle.ps1'de olmayan hiçbir adım yoktur.
+#
+# - "v0.14.1-tr.1" gibi bir etiket gönderilince: derlenir, her exe için `gh attestation verify`
+#   ile denetlenebilen bir derleme kanıtı (build provenance) eklenir ve sürüm (Release) yayımlanır.
+# - Elle çalıştırılınca (Actions › derleme › Run workflow): yalnızca derlenir; dosyalar
+#   çalıştırmanın "Artifacts" bölümüne konur, hiçbir şey yayımlanmaz.
+#
+# Derleme işi yalnızca okuma izniyle çalışır; yazma izni yalnızca yayımlama işindedir ve o iş
+# yalnızca derleme işinin yaptığı dosyaları yükler. Kullanılan eylemler (actions), Arke'nin kendi
+# yayın iş akışındaki sürümlere commit ile sabitlenmiştir.
+
+name: derleme
+
+on:
+  push:
+    tags: ["v*-tr.*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  ARKE_DEPO: Koimsurai/Arke
+  ARKE_ETIKET: v0.14.1
+  # v0.14.1 etiketinin gösterdiği commit: etiket sonradan değişse bile tam olarak bu kod derlenir.
+  ARKE_KAYNAK_COMMIT: 0b1fadc8b8a0b0a384ff869d59c36f956847e65c
+
+jobs:
+  derle:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    steps:
+      - name: Bu depo / this repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: paket
+          persist-credentials: false
+
+      - name: Arke kaynak kodu / Arke source code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: ${{ env.ARKE_DEPO }}
+          ref: ${{ env.ARKE_KAYNAK_COMMIT }}
+          path: arke
+          persist-credentials: false
+
+      - name: Commit ve etiket denetimi / check commit and tags
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $c = (git -C arke rev-parse HEAD).Trim()
+          if ($c -ne $env:ARKE_KAYNAK_COMMIT) { throw "Arke commit'i beklenen değil: $c" }
+          # Arke'nin kendi deposunda v0.14.1 etiketi bu commit'i gösteriyor mu?
+          $etiket = git ls-remote "https://github.com/$env:ARKE_DEPO" "refs/tags/$env:ARKE_ETIKET^{}"
+          if (-not "$etiket".StartsWith($env:ARKE_KAYNAK_COMMIT)) { throw "$env:ARKE_ETIKET etiketi bu commit'i göstermiyor: $etiket" }
+          # Bu deponun etiketi Arke sürümüyle uyuşmalı: v0.14.1-tr.N
+          if ($env:GITHUB_REF_TYPE -eq 'tag' -and -not $env:GITHUB_REF_NAME.StartsWith("$env:ARKE_ETIKET-tr.")) {
+            throw "Etiket $env:ARKE_ETIKET-tr.N biçiminde olmalı: $env:GITHUB_REF_NAME"
+          }
+          Write-Host "Arke $env:ARKE_ETIKET = $c"
+
+      # Arke'nin kendi yayın iş akışındaki yöntem: resmî sürüm indirilir, SHA-256 özeti denetlenir.
+      - name: Inno Setup 6.7.4
+        shell: pwsh
+        env:
+          INNO_URL: https://github.com/jrsoftware/issrc/releases/download/is-6_7_4/innosetup-6.7.4.exe
+          INNO_SHA256: a549929319f9120716677c685535ca4671e4b937b5fdc87e2585f32d8eb30e8c
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $setup = Join-Path $env:RUNNER_TEMP 'innosetup.exe'
+          Invoke-WebRequest -Uri $env:INNO_URL -OutFile $setup -UseBasicParsing
+          $hash = (Get-FileHash -Path $setup -Algorithm SHA256).Hash.ToLowerInvariant()
+          if ($hash -ne $env:INNO_SHA256) { throw "Inno Setup SHA-256 uyuşmuyor: $hash" }
+          $dir = Join-Path $env:RUNNER_TEMP 'inno-setup'
+          $switches = '/VERYSILENT', '/SUPPRESSMSGBOXES', '/NORESTART', '/SP-', '/ALLUSERS', '/NOICONS', "/DIR=$dir"
+          $installed = Start-Process -FilePath $setup -ArgumentList $switches -Wait -PassThru
+          if ($installed.ExitCode -ne 0) { throw "Inno Setup kurulamadı ($($installed.ExitCode))" }
+          $iscc = Join-Path $dir 'ISCC.exe'
+          if (-not (Test-Path $iscc)) { throw "$iscc bulunamadı" }
+          "ISCC=$iscc" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      # Arke'nin rust-toolchain.toml dosyasındaki sürüm (1.100.0).
+      - name: Rust
+        shell: pwsh
+        working-directory: arke
+        run: |
+          rustup toolchain install --no-self-update
+          if ($LASTEXITCODE -ne 0) { rustup show; if ($LASTEXITCODE -ne 0) { exit 1 } }
+          rustc --version
+          cargo --version
+
+      - name: Derle ve kurulum programını yap / build and make the installer
+        shell: pwsh
+        run: ./paket/kurulum/derle.ps1 -ArkeYolu arke -Cikti dist
+
+      - name: Dosyalar / files
+        shell: pwsh
+        run: Get-ChildItem dist -File | Format-Table Name, Length -AutoSize
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: dist
+          path: |
+            dist/*.exe
+            dist/SHA256SUMS.txt
+            dist/KAYNAK.txt
+            dist/SURUM-NOTLARI.md
+          if-no-files-found: error
+          retention-days: 30
+
+  yayimla:
+    needs: derle
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      # Derleme kanıtı (build provenance): herkes `gh attestation verify` ile exe'nin bu iş
+      # akışından ve bu commit'ten çıktığını denetleyebilir.
+      id-token: write
+      attestations: write
+      artifact-metadata: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: dist
+          path: dist
+
+      # Kurulum programı ve içindeki arke.exe (kurulduktan sonra Arke klasöründeki program).
+      - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        with:
+          subject-path: dist/*.exe
+
+      - name: Sürümü yayımla / publish the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          ls -l dist
+          gh release create "$GITHUB_REF_NAME" \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Arke ${GITHUB_REF_NAME#v} — Türkçe, resmî olmayan derleme" \
+            --notes-file dist/SURUM-NOTLARI.md \
+            dist/arke-*-tr-setup.exe dist/SHA256SUMS.txt dist/KAYNAK.txt

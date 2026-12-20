@@ -1,0 +1,140 @@
+settings.search_network_readd|Geri ekle
+settings.search_network_excluded|Hariç tutuldu
+settings.search_network_empty|Henüz ağ konumu yok
+menupref.cloud_note|Yalnızca OneDrive ve diğer bulut klasörlerinde
+density.compact|Sıkışık
+density.standard|Standart
+density.comfortable|Rahat
+settings.group_file_ops|Kopyalama ve taşıma
+settings.queue_same_drive|Sürücü başına bir seferde bir iş
+settings.queue_same_drive_desc|Aynı sürücüdeki büyük kopyalama ve taşıma işleri aynı anda çalışmak yerine sıralarını bekler
+settings.verify_copies|Kopyaladıktan sonra doğrula
+settings.verify_copies_desc|Her kopyayı yeniden okur ve özgün dosyayla karşılaştırır. Daha uzun sürer.
+settings.external_copy|Harici kopyalama programı
+settings.expand_more_options|Diğer seçenekler'i menünün kendisinde göster
+settings.expand_more_options_desc|Windows'tan ve diğer programlardan gelen öğeler ana menüde bir çizginin altına, okundukça eklenir
+settings.copy_path_style|Yolu şu şekilde kopyala
+settings.copy_path_style_desc|Yolu kopyala komutunun bir yolu panoya nasıl yazdığı
+settings.copy_path_quoted|Tırnak içinde (C:\a\b)
+settings.copy_path_plain|Düz (C:\a\b)
+settings.copy_path_slash|/ ile (C:/a/b)
+settings.start_menu|Arke'yi Başlat menüsünde göster
+uninstall.title|Arke'yi bu bilgisayardan kaldır
+uninstall.desc|Programı, kısayollarını ve kaydettiği her şeyi kaldırır
+uninstall.button|Kaldır…
+uninstall.confirm_title|Arke bu bilgisayardan kaldırılsın mı?
+uninstall.intro|Şunlar kaldırılır:
+uninstall.keep|Ayarlarımı koru
+uninstall.keep_desc|Ayarlar, sık kullanılanlar, çalışma alanları ve güvenilen sunucular daha sonra yeniden yükleme için kalır
+uninstall.uac_note|Windows, arama hizmetini kaldırmak için yönetici onayı isteyecek.
+uninstall.closes_note|Arke şimdi kapanır, arka planda işi bitirir ve ardından nelerin kaldırıldığını gösterir.
+uninstall.ok|Arke'yi kaldır
+uninstall.start_failed|Kaldırma başlatılamadı: %{error}
+uninstall.step_quit|Arke'yi kapat
+uninstall.step_service|Arama hizmeti
+uninstall.step_takeover|“Klasörleri Arke'de aç” (klasörler yeniden Dosya Gezgini'nde açılır)
+uninstall.step_start_menu|Başlat menüsü kısayolu
+uninstall.step_startup|Oturum açtığınızda Arke'yi başlatan kısayol
+uninstall.step_passwords|Kaydedilmiş SFTP, WebDAV ve FTP parolaları
+uninstall.step_jump_list|Görev çubuğu atlama listesi
+uninstall.step_data|Arama dizini, günlük ve indirilen güncellemeler (%{path})
+uninstall.step_settings|Ayarlar, sık kullanılanlar, çalışma alanları ve güvenilen sunucular (%{path})
+uninstall.step_keep_settings|Ayarlarınız %{path} konumunda kalır
+uninstall.step_keep_for_retry|%{path} korunur: klasörlerin geri verileceği bilgiyi tutar
+uninstall.kept_for_retry|klasörler henüz geri verilmedi; bitirmek için kaldırmayı yeniden çalıştırın
+uninstall.step_exe|Program (%{path})
+uninstall.step_keep_exe|Programı %{manager} yüklediği için program kalır: %{command} ile kaldırın
+uninstall.step_leave_to_setup|Program dosyaları, Başlat menüsü kısayolu ve Ayarlar › Uygulamalar'daki kayıt, Arke'nin kaldırma programıyla gider
+uninstall.step_keep_shared|%{path} konumunda başka bir Arke kalıyor; bu yüzden arama hizmeti, ayarlar, kaydedilmiş parolalar ve dizin onun için korunur
+uninstall.other_running|şu anda çalışan Arke başka bir kopya (%{path}), açık bırakıldı
+uninstall.none|kaldırılacak bir şey yok
+uninstall.passwords_removed_one|%{count} tane kaldırıldı
+uninstall.passwords_removed_other|%{count} tane kaldırıldı
+uninstall.exe_later|Arke kapanır kapanmaz silinir
+uninstall.still_running|Arke hâlâ çalışıyor; kapatıp yeniden deneyin
+uninstall.exit_code|kaldırılmadı (çıkış kodu %{code})
+uninstall.settings_unreadable|ayarlar dosyası okunamadı, bu yüzden ayar olduğu gibi bırakıldı
+uninstall.refused|silinmedi, %{path} Arke'nin kendi klasörü değil
+uninstall.summary_ok|Arke bu bilgisayardan kaldırıldı.
+uninstall.summary_failed|Arke kaldırıldı, ancak bazı adımlar tamamlanamadı:
+report.mask_names|Dosya ve klasör adlarını gizle
+report.include_log|Son günlüğü ekle
+report.preview_loading|Rapor hazırlanıyor…
+report.refresh|Yenile
+report.email|Sorunlar %{address} adresine de gönderilebilir
+report.email_copied|Adres kopyalandı
+settings.shortcuts|Klavye kısayolları
+shortcuts.search|Komut veya tuş arayın
+shortcuts.press|Bir tuşa basın (iptal için Esc)
+shortcuts.clear|%{name} kısayolunu kaldır
+shortcuts.none|Ayarlanmadı
+shortcuts.no_match|Eşleşen komut veya tuş yok
+shortcuts.taken|%{key} zaten %{command} tarafından kullanılıyor
+shortcuts.global|Her programda çalışır
+shortcuts.global_taken|%{key} zaten başka bir program tarafından kullanılıyor
+shortcuts.global_failed|%{key} her programda kullanılamaz
+shortcuts.swap|Takas et
+shortcuts.cancel|İptal
+shortcuts.reset_all|Tümünü sıfırla
+settings.page_general|Genel
+settings.page_browsing|Gezinme
+settings.page_tabs_windows|Sekmeler ve pencereler
+settings.page_sidebar_home|Kenar çubuğu ve Giriş
+settings.page_file_ops|Dosya işlemleri
+settings.page_integration|Tümleştirme
+settings.group_startup|Başlangıç ve arka plan
+settings.group_advanced|Ağ ve dosya konumları
+settings.group_data|Ayar verileri
+settings.group_type|Yazı tipi ve boyut
+settings.group_shown|Gösterilen öğeler
+settings.group_clicking|Tıklama ve gezinme
+settings.group_view_sort|Görünüm ve sıralama
+settings.group_view_sort_note|Hatırlanan görünümü olmayan klasörler için
+settings.group_tabs|Sekmeler
+settings.group_windows|Pencereler
+settings.group_sidebar|Kenar çubuğu
+settings.group_delete|Silme ve yeniden adlandırma
+settings.group_windows_shell|Windows
+settings.group_desktop_linux|Masaüstü
+settings.group_programs|Diğer programlar
+settings.recycle_pinned|Kenar çubuğunda Geri Dönüşüm Kutusu
+settings.value_none|Yok
+settings.reset_row|%{name} ayarını varsayılana sıfırla
+settings.reset_to|Varsayılana sıfırla: %{value}
+settings.reset_all|Tümünü varsayılanlara sıfırla
+settings.reset_all_none|Her ayar varsayılan değerinde
+settings.reset_all_changed_one|%{count} ayar varsayılandan farklı
+settings.reset_all_changed_other|%{count} ayar varsayılandan farklı
+settings.reset_all_button|Sıfırla…
+settings.reset_all_title_one|%{count} ayar varsayılanına sıfırlansın mı?
+settings.reset_all_title_other|%{count} ayar varsayılanlarına sıfırlansın mı?
+settings.reset_all_message|Görünüm, gezinme, sekmeler ve diğer ayarlar varsayılanlarına döner. Sık kullanılanlarınız, bağlam menüsü, klavye kısayolları, aramanın dışında bırakılan klasörler ve Arke'nin Windows ile nasıl çalıştığı (klasörleri açma, Win+E, Başlat menüsü, oturum açılırken başlama, arka planda çalışma) olduğu gibi kalır.
+settings.reset_page_one|Bu sayfayı sıfırla (%{count} değişiklik)
+settings.reset_page_other|Bu sayfayı sıfırla (%{count} değişiklik)
+settings.reset_page_title_one|%{page} sayfasındaki %{count} ayar sıfırlansın mı?
+settings.reset_page_title_other|%{page} sayfasındaki %{count} ayar sıfırlansın mı?
+settings.reset_page_message|Şunlar varsayılanlarına döner: %{names}.
+settings.reset_names_separator|«, »
+settings.reset_more_one|« ve %{count} tane daha»
+settings.reset_more_other|« ve %{count} tane daha»
+settings.reset_confirm|Sıfırla
+settings.reset_export_first|Önce bir yedeği dışa aktar
+settings.reset_done_one|%{count} ayar sıfırlandı
+settings.reset_done_other|%{count} ayar sıfırlandı
+settings.reset_undo|Geri al
+settings.search_defaults|Sistem varsayılanı hariç tutmalar (%{count})
+settings.search_defaults_desc|Geçici dosyalar, önbellekler ve Windows'un kendi klasörleri sürekli değişir ve dışarıda bırakılır; klasörlerin kendisi yine bulunabilir.
+settings.search_defaults_show|Göster
+settings.search_defaults_hide|Gizle
+settings.search_default_temp|Geçici dosyalar
+settings.search_default_cache|Uygulama önbellekleri
+settings.search_default_browser|Tarayıcı profilleri
+settings.search_default_prefetch|Windows Prefetch
+settings.search_default_updates|Windows Update indirmeleri
+settings.search_default_appcompat|Uyumluluk verileri
+settings.search_default_winsxs|Windows bileşen deposu
+settings.search_default_containers|Windows kapsayıcıları
+settings.index_hot_newer|Bu liste gösterildiğinden beri sayılar değişti
+settings.index_hot_refresh|En son durumu göster
+settings.index_hot_exclude_checked|Seçilenleri hariç tut (%{count})
+settings.search_default_arke|Arke'nin kendi dosyaları

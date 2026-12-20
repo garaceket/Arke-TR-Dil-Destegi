@@ -1,0 +1,128 @@
+update.title|Güncellemeler
+update.desc_short|Sürüm kanalı, otomatik denetimler ve yeni sürümleri yükleme
+update.desc|Geçerli sürüm: Arke %{version}
+update.channel|Kanal
+update.channel_desc|Kararlı en güvenli olanıdır; RC bir sonraki sürümdür; Nightly her gün güncellenir
+update.auto|Otomatik olarak güncelle
+update.auto_desc|Yaklaşık saatte bir denetler ve arka planda indirir; Arke bir sonraki yeniden başladığında yükler
+update.check|Şimdi denetle
+update.checking|Denetleniyor…
+update.never_checked|Henüz denetlenmedi
+update.up_to_date|Güncelsiniz
+update.available|Arke %{version} kullanılabilir
+update.notes|Yenilikler
+update.install|İndir ve güncelle
+update.downloading|%{version} indiriliyor: %{got} / %{total} MB
+update.downloading_short|İndiriliyor…
+update.ready|%{version} indirildi; güncellemek için Arke'yi yeniden başlatın
+update.ready_short|Güncellemek için yeniden başlatın
+update.restart|Şimdi yeniden başlat
+update.restart_after_ops|Dosya görevleri bitince yeniden başlar
+update.found_downloading|%{version} bulundu, arka planda indiriliyor (yüzde %{percent})
+update.found_downloading_start|%{version} bulundu, arka planda indiriliyor
+update.last_checked|Son denetim: %{when}
+update.ahead_of_stable|Bu test sürümü kararlı sürümden daha yeni; %{version} yayımlandığında Arke kararlı kanala geçer
+update.failed|Güncellenemedi: %{error}
+update.rolled_back|yeni sürüm başlatılamadı (virüsten koruma yazılımı engellemiş olabilir), bu yüzden Arke bu sürümde kalıyor. Virüsten koruma yazılımınızda arke.exe'ye izin verip yeniden güncelleyin. (%{error})
+update.setup_canceled|yükleyici yüklemeden önce durdu (örneğin Windows onay istemi reddedildi), bu yüzden Arke bu sürümde kalıyor. Yeniden denemek için tekrar güncelleyin.
+update.canceled_short|Güncellenmedi
+update.canceled|%{version} yüklenmedi: yükleyici yüklemeden önce durdu (örneğin Windows onay istemi reddedildi). Arke bu sürümde kalıyor.
+update.retry|Yeniden dene
+update.failed_short|Denetlenemedi
+update.managed|Güncellemeler %{manager} üzerinden gelir. Güncellemek için `%{command}` komutunu çalıştırın.
+update.repository|Arke'nin paket deposu eklendiğinde %{manager} Arke'nin yeni sürümlerini görür.
+update.repository_how|Nasıl eklenir
+update.no_source|Bu derlemenin bir güncelleme kaynağı yok
+update.bad_hash|indirilen dosya sağlama toplamıyla eşleşmiyor
+update.bad_signature|indirilen dosya Arke tarafından imzalanmamış, bu yüzden yüklenmedi
+update.route|İndirme yolu
+update.route_desc|Yalnızca güncellemeler için. Boş bırakılırsa doğrudan GitHub kullanılır
+update.route_placeholder|https://yansı/ veya sunucu:bağlantı-noktası
+update.route_not_https|Bir https:// adresi ya da sunucu:bağlantı-noktası biçiminde bir proxy kullanın
+update.route_socks|SOCKS desteklenmiyor. Proxy'nin HTTP veya karma bağlantı noktasını kullanın
+update.route_bad|Bir https:// adresi veya sunucu:bağlantı-noktası değil
+update.route_used|Son güncelleme isteği %{host} üzerinden gitti
+update.route_fell_back|%{host} çalışmadı (%{error}), bu yüzden doğrudan GitHub kullanıldı
+update.cannot_replace|arke.exe değiştirilemedi (%{error}); bunun yerine sürüm sayfasından indirin
+update.badge|Güncelle
+update.notice_body|Siz güncellemeyi seçene kadar hiçbir şey değişmez; yeni sürüm Arke yeniden başladığında başlar
+whats_new.title|Yenilikler
+whats_new.link|Bu sürümdeki yenilikler
+whats_new.auto|Güncellemeden sonra yenilikleri göster
+whats_new.auto_desc|Bir güncellemeden sonra, yeni sürümde öne çıkanlar varsa bir kez sekme açar; diğer güncellemeler yalnızca bildirim gösterir
+whats_new.updated|Arke artık %{version}
+whats_new.since|%{version} sürümünden bu yana değişenler
+whats_new.not_installed|Henüz yüklenmedi. Notlar sürüm sayfasından, İngilizce olarak gelir
+whats_new.not_installed_tag|Kullanılabilir
+whats_new.testing|Test aşamasında
+whats_new.no_notes|Bu sürüm için not yok
+whats_new.reopen|Bu sayfayı Ayarlar › Hakkında ve güncellemeler bölümünden yeniden açabilirsiniz
+whats_new.changelog|Tüm değişiklik günlüğü
+whats_new.star|Arke işinize yarıyorsa, GitHub'da bir ⭐ başkalarının da onu bulmasına yardımcı olur.
+whats_new.others|Diğer yeni özellikler ve düzeltmeler
+whats_new.group_count|%{heading} %{count}
+whats_new.notice_title|%{version} sürümüne güncellendi
+whats_new.notice_open|Nelerin değiştiğini görün
+welcome.later_hint|Bunları daha sonra Ayarlar › Genel ve Ayarlar › Tümleştirme bölümlerinden değiştirebilirsiniz
+onboarding.welcome|Arke'ye hoş geldiniz
+onboarding.source_title|Hangi programdan geliyorsunuz?
+onboarding.source_desc|Arke alıştığınız şekilde çalışabilir. Her şey daha sonra Ayarlar'dan değiştirilebilir.
+onboarding.from_explorer|Windows Dosya Gezgini
+onboarding.changes|Başla şunları değiştirir:
+onboarding.no_changes|Arke zaten bu şekilde çalışıyor.
+onboarding.column|%{name} sütunu
+onboarding.on|Açık
+onboarding.off|Kapalı
+onboarding.look_title|Bir görünüm seçin
+onboarding.look_desc|Değişiklikler hemen görünür.
+onboarding.connect_title|Klasörler Arke'de açılsın mı?
+onboarding.connect_desc|Arke'nin Dosya Gezgini'nin işlerinden ne kadarını üstleneceğini seçin.
+onboarding.takeover_off|Dosya Gezgini'ni koru
+onboarding.takeover_off_linux|Geçerli dosya yöneticisini koru
+onboarding.takeover_off_desc|Arke yalnızca siz başlattığınızda açılır
+onboarding.takeover_folders_desc|Diğer uygulamalardaki klasörler Arke'de açılır
+onboarding.takeover_all|Win+E de
+onboarding.takeover_all_desc|Win+E ve Dosya Gezgini simgesi de Arke'yi açar
+onboarding.registry_note|Arke kendini yalnızca sizin hesabınız için, HKEY_CURRENT_USER\Software\Classes altında kaydeder. Kapatıldığında orada ne varsa aynen geri konur.
+onboarding.registry_none|Windows'ta hiçbir şey değişmez.
+onboarding.background_needed|Klasörleri Arke'de açmak için gerekli
+onboarding.pins_title|Hızlı erişim klasörlerinizi getirin
+onboarding.pins_desc|Dosya Gezgini'nde sabitlenmiş klasörler sık kullanılanlarınıza eklenir. Dosya Gezgini olduğu gibi kalır.
+onboarding.pins_reading|Hızlı erişim okunuyor…
+onboarding.pins_failed|Dosya Gezgini'nin Hızlı erişim listesi okunamadı.
+onboarding.pins_title_linux|Yer imli klasörlerinizi getirin
+onboarding.pins_desc_linux|Dosya yöneticinizde yer imi eklenmiş klasörler sık kullanılanlarınıza eklenir. Dosya yöneticisi olduğu gibi kalır.
+onboarding.pins_reading_linux|Yer imleri okunuyor…
+onboarding.pins_failed_linux|Dosya yöneticisinin yer imleri okunamadı.
+onboarding.pins_none|Orada sabitlenmiş her şey zaten sık kullanılanlarınızda.
+onboarding.whats_new_title|Yeni: karşılama sayfası
+onboarding.whats_new_body|Arke'ye daha önce hangi dosya yöneticisini kullandığınızı söyleyin, bir görünüm ve sekmelerin yerini seçin, Arke'nin klasörlerinizi açıp açmayacağına karar verin.
+onboarding.whats_new_open|Karşılama sayfasını aç
+onboarding.settings_title|Karşılama sayfası
+onboarding.settings_desc|Nereden geldiğiniz, görünüm ve Arke'nin klasörleri nasıl açtığı
+onboarding.settings_open|Yeniden aç
+welcome.lead|Çoğu kişinin sevdiği şekilde ayarlandı: Başla'ya basın. Hepsini daha sonra Ayarlar'dan değiştirebilirsiniz.
+welcome.start|Başla
+welcome.customize|Özelleştir
+welcome.sum_source|Önceki program
+welcome.sum_look|Görünüm
+welcome.sum_connect|Klasörleri açma
+welcome.sum_pins|Hızlı erişim
+welcome.source_arke|Arke olduğu gibi
+welcome.source_keep|Arke'nin ayarları olduğu gibi kalır.
+welcome.source_sub_one|%{count} ayar orada çalıştığı gibi ayarlandı
+welcome.source_sub_other|%{count} ayar orada çalıştığı gibi ayarlandı
+welcome.pins_nothing|Getirilecek klasör yok
+welcome.pins_value_one|Sabitlenmiş %{count} klasörü sık kullanılanlarınıza getir
+welcome.pins_value_other|Sabitlenmiş %{count} klasörü sık kullanılanlarınıza getir
+welcome.pins_sub|%{names}. Dosya Gezgini olduğu gibi kalır.
+welcome.pins_sub_linux|%{names}. Dosya yöneticisi olduğu gibi kalır.
+welcome.sum_pins_linux|Yer imleri
+welcome.will_title|Başla şunları yapacak:
+welcome.will_nothing|Başla hiçbir şeyi değiştirmez: her ayar olduğu gibi kalır.
+welcome.will_preset_one|%{count} ayarı %{program} gibi çalışacak şekilde ayarla
+welcome.will_preset_other|%{count} ayarı %{program} gibi çalışacak şekilde ayarla
+welcome.will_setting|%{name}: %{value}
+welcome.will_pins_one|Sık kullanılanlarınıza %{count} klasör ekle
+welcome.will_pins_other|Sık kullanılanlarınıza %{count} klasör ekle
+welcome.tip|Karşılama sayfasını Ayarlar › Hakkında ve güncellemeler bölümünden yeniden açabilirsiniz.

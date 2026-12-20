@@ -1,0 +1,36 @@
+﻿ARKE - TÜRKÇE, RESMÎ OLMAYAN DERLEME
+
+Bu kurulum programı, Arke dosya yöneticisinin resmî olmayan Türkçe derlemesini kurar.
+
+• Arke'nin geliştiricisi (Koimsurai) ile bir bağı yoktur ve onun tarafından onaylanmamıştır. Arke'yi çok sevdiğimiz için, Türkçe kullanmak isteyenler yararlansın diye hazırlandı. Kâr amacı yoktur. Arke'ye resmî Türkçe geldiğinde bu derlemenin geliştirilmesi durdurulacaktır.
+
+• Çeviri yapay zekâ (Claude) ile yapıldı ve otomatik olarak denetlendi. Garip veya yanlış bir ifade görürseniz bilgi@gerekendijital.com adresine yazabilirsiniz.
+
+• Arke 0.14.1 kaynak kodundan, herkesin görebildiği adımlarla GitHub'da derlendi. Hangi koddan derlendiği, kurulduğu klasördeki KAYNAK.txt dosyasında yazar.
+
+• Bilgisayarınızda resmî Arke kuruluysa bu sürüm onun yerine kurulur; ayarlarınız korunur. Resmî Arke'ye dönmek için resmî kurulum programını çalıştırmanız yeterlidir.
+
+• Bu derleme kendini güncellemez. Yeni sürümler: https://github.com/garaceket/Arke-TR-Dil-Destegi/releases
+
+• Lisans: GNU AGPL-3.0. LICENSE ve NOTICE dosyaları Arke'nin klasörüne kurulur.
+
+Kurulum bitince Arke'yi varsayılan dosya yöneticisi yapma rehberini açabilirsiniz.
+
+
+ARKE - UNOFFICIAL TURKISH BUILD
+
+This installer installs an unofficial Turkish build of the Arke file manager.
+
+• It has no connection to Arke's developer (Koimsurai) and is not endorsed by them. It was made because we love Arke, so that people who want to use it in Turkish can. It is non-profit. Work on it stops when Arke gets official Turkish.
+
+• The translation was made with AI (Claude) and checked automatically. If you see an odd or wrong phrase, write to bilgi@gerekendijital.com.
+
+• It was built on GitHub from the Arke 0.14.1 source code, in steps anyone can see. KAYNAK.txt in the install folder says exactly what it was built from.
+
+• If official Arke is installed on this computer, this build takes its place; your settings are kept. To go back to official Arke, run the official installer.
+
+• This build does not update itself. New versions: https://github.com/garaceket/Arke-TR-Dil-Destegi/releases
+
+• License: GNU AGPL-3.0. LICENSE and NOTICE are installed in Arke's folder.
+
+When setup finishes you can open the guide to making Arke the default file manager.

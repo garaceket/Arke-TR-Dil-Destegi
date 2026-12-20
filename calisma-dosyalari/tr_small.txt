@@ -1,0 +1,224 @@
+confirm.recycle_title_trash|Çöp Kutusuna taşınsın mı?
+confirm.recycle_one_trash|“%{name}” Çöp Kutusuna taşınacak.
+confirm.recycle_many_trash|%{count} öğe Çöp Kutusuna taşınacak.
+confirm.recycle_ok_trash|Çöp Kutusuna taşı
+fail.no_recycle_bin_trash|“%{name}” Çöp Kutusuna taşınamıyor
+fail.too_big_for_bin_trash|“%{name}” Çöp Kutusu için çok büyük
+fail.partly_deleted_trash|“%{name}” yalnızca kısmen silindi; kalan kısmı hâlâ Çöp Kutusunda
+fail.why_no_bin_trash|Çöp Kutusuna taşınamıyor
+confirm.no_bin_one_trash|“%{name}” Çöp Kutusu olmayan bir sürücüde, bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz.
+confirm.no_bin_many_trash|%{count} öğe Çöp Kutusu olmayan bir sürücüde, bu yüzden kalıcı olarak silinecek. Bu işlem geri alınamaz.
+confirm.too_big_one_trash|“%{name}” Çöp Kutusu için çok büyük, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.
+confirm.too_big_many_trash|%{count} öğe Çöp Kutusu için çok büyük, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.
+confirm.no_bin_others_one_trash|Diğer öğe Çöp Kutusuna taşınacak.
+confirm.no_bin_others_other_trash|Diğer %{count} öğe Çöp Kutusuna taşınacak.
+confirm.bin_some_title_trash|Bazı öğeler Çöp Kutusuna sığmıyor
+confirm.bin_none_trash|%{count} öğenin hiçbiri Çöp Kutusuna sığmıyor, bu yüzden yalnızca kalıcı olarak silinebilir. Bu işlem geri alınamaz.
+notice.recycled_one_trash|Çöp Kutusuna taşındı
+notice.recycled_other_trash|%{count} öğe Çöp Kutusuna taşındı
+op.recycle_trash|Çöp Kutusuna taşı
+recycle.title_trash|Çöp Kutusu
+recycle.search_placeholder_trash|Çöp Kutusunda ara
+recycle.empty_trash|Çöp Kutusu boş
+recycle.empty_bin_trash|Çöp Kutusunu boşalt
+recycle.confirm_empty_title_trash|Çöp Kutusu boşaltılsın mı?
+ops.recycle_one_trash|“%{name}” öğesini Çöp Kutusuna taşı
+ops.recycle_many_trash|“%{name}” ve diğerlerini Çöp Kutusuna taşı (%{count} öğe)
+settings.fast_recycle_trash|Hızlı Çöp Kutusu
+settings.confirm_recycle_trash|Çöp Kutusuna taşımadan önce sor
+settings.recycle_pinned_trash|Sık kullanılanlarda Çöp Kutusu
+sidebar.recycle_on_home_trash|Çöp Kutusu artık Giriş sayfasında, sürücülerin yanında.
+remote.no_host|%{host} sunucusu bulunamıyor
+remote.unreachable|%{host} ile bağlantı kurulamıyor; adresi ve bağlantı noktasını denetleyin
+remote.elsewhere|Sunucu bunu başka bir sunucuya yönlendiriyor: %{host}
+remote.timeout|Sunucu yanıt vermiyor
+remote.lost|Sunucuyla bağlantı kesildi
+remote.needs_login|Bu sunucuda oturum açmanız gerekiyor
+remote.no_agent_key|Kullanılabilir SSH aracısı anahtarı yok. SSH aracınızı başlatıp bir anahtar ekleyin, bir parola girin veya bir anahtar dosyası seçin
+remote.agent_refused|Sunucu SSH aracınızın anahtarlarından hiçbirini kabul etmedi. Bir parola girin veya bir anahtar dosyası seçin
+remote.login_failed|Kullanıcı adı veya parola yanlış
+remote.host_unknown|Bu sunucuya ilk bağlantı. Anahtar parmak izinin %{fingerprint} olduğunu denetleyin
+remote.host_changed|%{host} anahtarı değişti. Biri bağlantıyı dinliyor olabilir; Arke bağlanmadı
+remote.insecure|Bu bağlantı şifrelenmeyecek; izin vermek için oturum açın
+remote.bad_key|Anahtar dosyası kullanılamıyor: %{reason}
+remote.not_found|Öğe sunucuda bulunamadı
+remote.denied|Sunucu erişimi reddetti
+remote.exists|Bu ada sahip bir öğe zaten var
+remote.too_large|Sunucudan önizlenemeyecek kadar büyük
+remote.cancelled|İptal edildi
+remote.server|Sunucu bir hata bildirdi: %{reason}
+remote.cert|Sunucunun sertifikasına güvenilmiyor
+remote.read_only|Cihaz bu değişikliğe izin vermiyor
+remote.unsupported|Cihaz bunu kendisi yapamıyor
+remote.no_space|Cihazda yeterli boş alan yok
+remote.incomplete|Kopya eksik çıktı ve kaldırıldı. Özgün dosya değişmedi
+remote.left_behind|“%{name}” cihazda eksik kalmış olabilir ve kaldırılamadı. Orada silin
+remote.locked|Telefon erişimi reddetti. Kilidini açın ve telefonda Dosya aktarımı'nı seçin
+remote.device_gone|Cihazın bağlantısı kesildi
+remote.device_silent|Cihaz yanıt vermiyor. Kilidini açın, ardından çıkarıp yeniden takın
+net.login_title|Paylaşılan klasörde oturum açın
+net.login_intro|%{name} için kullanıcı adını ve parolayı girin
+net.login_ok|Oturum aç
+net.map_title|Ağ sürücüsüne bağlan
+net.map_intro|Kendi sürücü harfiyle ya da harfsiz bir paylaşılan klasör ekleyin
+net.no_letter|Yok
+net.location_name|%{server} üzerindeki %{share}
+net.map_ok|Bağlan
+net.folder|Klasör
+net.protocol|Bağlantı türü
+net.letter|Sürücü harfi
+net.user|Kullanıcı adı
+net.user_optional|Kullanıcı adı (Windows hesabınızı kullanmak için boş bırakın)
+net.user_hint|ad veya ETKİALANI\ad
+net.password|Parola
+net.remember|Kimlik bilgilerimi hatırla (Windows tarafından saklanır)
+net.need_folder|\\sunucu\paylaşım gibi bir paylaşılan klasör girin
+net.need_user|Bir kullanıcı adı girin
+net.failed|Bağlanılamadı
+net.connecting|Bağlanıyor…
+net.use_system|Windows iletişim kutusunu kullan…
+net.bad_login|Kullanıcı adı veya parola yanlış
+net.conflict|Bu sunucuya zaten başka bir hesapla bağlanılmış. Önce o bağlantıyı kesin.
+net.not_found|Bu paylaşılan klasör bulunamıyor
+net.letter_used|Bu sürücü harfi zaten kullanılıyor
+net.disconnect_failed|%{name} bağlantısı kesilemedi: %{error}
+net.add_title|Ağ konumu ekle
+net.proto_smb|Paylaşılan klasör
+net.proto_sftp|SFTP
+net.proto_dav|WebDAV
+net.proto_ftp|FTP
+net.ftp_intro|Bir sunucuya FTP üzerinden göz atın
+net.sftp_intro|Bir sunucuya SSH üzerinden göz atın
+net.dav_intro|Bir WebDAV sunucusuna https üzerinden göz atın (Nextcloud, NAS, ...)
+net.remote_login_title|Sunucuda oturum açın
+net.host|Sunucu
+net.host_hint|nas.local veya tam bir URL
+net.port|Bağlantı noktası
+net.remote_path|Sunucudaki klasör (isteğe bağlı)
+net.user_dav|Kullanıcı adı (isteğe bağlı)
+net.sign_in_with|Oturum açma yöntemi
+net.key_file|Anahtar dosyası
+net.passphrase|Anahtar parolası (varsa)
+net.password_or_agent|Parola (SSH aracınızı kullanmak için boş bırakın)
+net.need_host|Bir sunucu adı veya adresi girin
+net.bad_address|Sunucu adını ve bağlantı noktasını denetleyin
+net.need_key|Özel anahtar dosyanızın yolunu girin
+net.not_remembered|Bağlanıldı, ancak Windows kimlik bilgilerini kaydetmedi (hata %{code})
+net.key_pick_title|Özel anahtar dosyanızı seçin
+net.key_pick_filter|Tüm dosyalar
+net.key_new_title|Bu sunucuya ilk bağlantı
+net.key_new_body|Aşağıdaki parmak izinin sunucununkiyle eşleştiğinden emin olun (emin değilseniz yöneticisine sorun).
+net.key_trust|Güven ve bağlan
+net.key_changed_title|Uyarı: sunucunun anahtarı değişti
+net.key_changed_body|%{host} artık Arke'nin daha önce gördüğü anahtara sahip değil. Biri bağlantıyı dinliyor olabilir. Yalnızca sunucunun yeniden kurulduğunu veya anahtarının değiştirildiğini biliyorsanız devam edin.
+net.key_replace|Anahtarı değiştir ve bağlan
+net.insecure_title|Bu bağlantı şifreli değil
+net.insecure_body|Parola düz metin olarak gönderilir. Ağdaki herkes okuyabilir. Buna yalnızca güvendiğiniz bir ağdaki sunucu için izin verin.
+net.insecure_ftp_body|Parola ve dosyalar düz metin olarak gönderilir. Ağdaki herkes okuyabilir. Buna yalnızca güvendiğiniz bir ağdaki sunucu için izin verin.
+redirect.title|Başka bir sunucudan alınsın mı?
+redirect.body|Sunucu “%{name}” öğesini %{host} adresine yönlendiriyor. Arke oraya kullanıcı adınız ve parolanız olmadan gider ve bu konum için bir daha sormaz.
+redirect.sign_in_body|Bu konum Arke'yi %{host} adresine yönlendiriyor. Arke oraya kullanıcı adınız ve parolanız olmadan gider ve bu konum için bir daha sormaz.
+redirect.go|Oraya git
+net.insecure_allow|Bu konum için izin ver
+type.folder|Dosya klasörü
+type.folder_link|Klasör kısayolu
+type.file|Dosya
+type.ext_file|%{ext} Dosyası
+type.text|Metin Belgesi
+type.markdown|Markdown Belgesi
+type.exe|Uygulama
+type.msi|Windows Installer
+type.dll|Uygulama Uzantısı
+type.lnk|Kısayol
+type.url|İnternet Kısayolu
+type.batch|Toplu İş Dosyası
+type.ps1|PowerShell Betiği
+type.zip|ZIP Arşivi
+type.7z|7-Zip Arşivi
+type.rar|RAR Arşivi
+type.jpeg|JPEG Resmi
+type.png|PNG Resmi
+type.gif|GIF Resmi
+type.webp|WebP Resmi
+type.svg|SVG Resmi
+type.ico|Simge
+type.mp3|MP3 Ses Dosyası
+type.wav|WAV Ses Dosyası
+type.flac|FLAC Ses Dosyası
+type.mp4|MP4 Video
+type.mkv|MKV Video
+type.mov|QuickTime Video
+type.pdf|PDF Belgesi
+type.word|Word Belgesi
+type.excel|Excel Çalışma Sayfası
+type.powerpoint|PowerPoint Sunusu
+type.csv|CSV Dosyası
+type.json|JSON Dosyası
+type.xml|XML Dosyası
+type.html|HTML Belgesi
+type.rust|Rust Kaynak Dosyası
+type.python|Python Kaynak Dosyası
+type.javascript|JavaScript Dosyası
+type.typescript|TypeScript Dosyası
+type.toml|TOML Dosyası
+type.yaml|YAML Dosyası
+type.iso|Disk Görüntüsü
+name.empty|Ad boş olamaz
+name.bad_chars|Ad şu karakterlerden hiçbirini içeremez: \ / : * ? " < > |
+name.trailing|Ad nokta veya boşlukla bitemez
+name.too_long|Ad çok uzun
+name.reserved|Bu ad Windows tarafından ayrılmış
+io.internal|İç hata (günlüğe kaydedildi); lütfen bildirin
+io.not_found|Bu konum bulunamıyor
+io.denied|Erişim engellendi
+io.not_dir|Bu bir klasör değil
+io.too_large|Dosya çok büyük
+io.not_in_archive|Arşivin içinde kullanılamaz
+archive.folder_fallback|Ayıklanan
+archive.exists|%{path} zaten var
+archive.zip_failed|Zip dosyası oluşturulamadı: %{error}
+archive.create_failed|%{path} oluşturulamadı: %{error}
+archive.open_failed|Arşiv açılamadı: %{error}
+archive.write_failed|%{path} yazılamadı: %{error}
+archive.read_failed|Arşiv okunamadı (%{name}): %{error}
+archive.not_zip|Geçerli bir zip dosyası değil: %{error}
+archive.not_tar|Geçerli bir tar dosyası değil: %{error}
+archive.corrupt|Arşiv hasarlı: %{error}
+archive.not_format|Geçerli bir %{format} dosyası değil: %{error}
+archive.encrypted|Bu arşiv parolayla korunuyor
+archive.wrong_password|Parola yanlış
+archive.unsupported_method|Arke'nin okuyamadığı %{method} yöntemiyle sıkıştırılmış
+archive.system_missing|%{format} dosyalarını açmak için Windows 11 sürüm 23H2 veya üstü gerekir
+archive.system_unsupported|Windows'un bu sürümü bu %{format} dosyasını okuyamıyor (%{error}). Dosya hasarlı olabilir ya da Windows 11 sürüm 23H2 veya üstü gerekebilir.
+archive.system_names|Windows'un bu sürümü bu arşivdeki bazı dosya adlarını işleyemiyor (sistem dilinin dışındaki karakterler). Onlardan önceki dosyalar korundu; Windows 11 sürüm 23H2 veya üstü tamamını ayıklayabilir.
+archive.tar_failed|Windows'un tar.exe programı başarısız oldu: %{error}
+archive.run_failed|%{path} çalıştırılamadı: %{error}
+archive.needs_file|%{format} arşivleri yalnızca diskteki bir dosyadan okunabilir
+archive.missing_part|Bu bölünmüş arşivin bir parçası eksik: %{name}
+archive.changed|%{name} açıldıktan sonra değiştirildi. Yenileyip yeniden deneyin.
+archive.not_there|%{name} arşivde yok
+archive.declined|Arşivin parolası gerekiyor
+archive.into_itself|%{name} kendi içine taşınamaz
+archive.replace_failed|Zip dosyası değiştirilemedi ve olduğu gibi kaldı: %{error}
+archive.check_failed|Değiştirilen zip dosyası doğru okunamadı, bu yüzden özgün dosya değiştirilmeden korundu
+archive.fixed_format|Yalnızca zip dosyaları değiştirilebilir. Öğeler yine de bu dosyadan dışarı kopyalanabilir.
+archive.fixed_split|Bu zip dosyası birkaç dosyaya bölünmüş, bu yüzden değiştirilemez
+archive.fixed_program|Bu zip dosyasının önünde onu açan bir program gibi başka bir şey var, bu yüzden değiştirilemez
+archive.fixed_signed|Bu zip dosyası imzalı; değiştirilirse imza bozulur
+archive.fixed_unknown|Bu zip dosyasında Arke'nin tanımadığı ve kaybedebileceği bir şey var, bu yüzden değiştirilemez
+archive.fixed_nested|Bu arşiv başka bir arşivin içinde, bu yüzden değiştirilemez. Öğeler yine de dışarı kopyalanabilir.
+archive.fixed_passwords|Bu zip dosyasındaki dosyalar farklı yöntemlerle korunuyor, bu yüzden içine bir şey eklenemez
+query.dm.today|bugün,bugun
+query.dm.yesterday|dün,dun
+query.dm.thisweek|buhafta
+query.dm.thismonth|buay
+query.dm.thisyear|buyıl,buyil
+io.net_not_found|Ağ yolu bulunamıyor; sunucu adını ve sunucunun açık olduğunu denetleyin
+io.net_offline|Sunucu yanıt vermiyor; ağ veya VPN bağlantınızı denetleyin
+io.net_no_share|Sunucuda bu ada sahip bir paylaşılan klasör yok
+io.net_other_account|Bu sunucuya zaten farklı bir hesapla bağlısınız; önce bağlantıyı kesin
+io.net_login|Bu sunucuda oturum açmanız gerekiyor
+io.net_account|Sunucu hesabınızı kabul etmedi (parolanın süresi dolmuş, hesap kilitli veya kısıtlı)
+io.net_denied|Erişim engellendi; başka bir hesapla oturum açmanız gerekebilir
+io.net_no_host|%{server} adlı bir sunucu bulunamıyor
+io.net_down|%{server} adresine ulaşılamıyor (kapalı olabilir ya da ağ veya VPN çalışmıyor olabilir)

@@ -1,0 +1,243 @@
+sidebar.this_pc|Bu bilgisayar
+sidebar.collapse|Kenar çubuğunu daralt
+sidebar.peek_on|İşaretçi pencerenin sol kenarında durduğunda kenar çubuğunu aç
+sidebar.peek_off|İşaretçi pencerenin sol kenarında durduğunda kenar çubuğunu açma
+sidebar.expand|Kenar çubuğunu genişlet
+sidebar.tabs|Sekmeler
+sidebar.new_tab|Yeni sekme
+sidebar.tile_tooltip|%{path} (orta tıklama yeni sekme açar)
+sidebar.search_network|Bilgisayar aramasına dahil et
+sidebar.unsearch_network|Bilgisayar aramasından çıkar
+sidebar.add_location|Ağ konumu ekle…
+palette.placeholder|Bir klasör veya yol yazın; komutlar için > yazın
+palette.current|Burada yeni sekme
+palette.typed|Bu yola git
+palette.tab|Sekmeye geç
+palette.recent|Son kullanılanlar
+palette.place|Konum
+palette.no_match|Eşleşen konum yok; oraya gitmek için tam bir yol yazın
+palette.hint_open|Yeni sekmede aç
+palette.hint_split|Yan yana aç
+palette.find_files_hint|Dosya bulun: sağ üstteki arama kutusu
+palette.hint_close|Kapat
+sidebar.favorites|Sık kullanılanlar
+sidebar.hide_section|Gizle
+sidebar.hide_place|Kenar çubuğundan gizle
+sidebar.pinned_hint|Bir klasöre sağ tıklayın › Sık kullanılanlara ekle
+sidebar.open_in_new_tab|Yeni sekmede aç
+sidebar.move_to_list|Aşağıdaki listeye taşı
+sidebar.move_to_tiles|Kutucuklara taşı
+sidebar.show_all_as_list|Tümünü liste olarak göster
+sidebar.pinned_to_list|Kutucuklar dolu; aşağıdaki listeye eklendi
+sidebar.favorite_removed|Sık kullanılanlardan kaldırıldı
+sidebar.recycle_on_home|Geri Dönüşüm Kutusu artık Giriş sayfasında, sürücülerin yanında.
+sidebar.duplicate_tab|Sekmeyi çoğalt
+sidebar.close_other_tabs|Diğer sekmeleri kapat
+sidebar.close_tabs_right|Sağdaki sekmeleri kapat
+sidebar.close_tabs_below|Alttaki sekmeleri kapat
+sidebar.close_duplicate_tabs|Yinelenen sekmeleri kapat
+sidebar.reopen_closed_tab|Kapatılan sekmeyi yeniden aç
+sidebar.drop_to_list|Listeye eklemek için buraya bırakın
+sidebar.eject|Çıkar
+home.title|Giriş
+home.move_to_sidebar_list|Kenar çubuğundaki listeye taşı
+home.recent|Son dosyalar
+home.drives|Sürücüler
+home.network|Ağ konumları
+home.just_now|Az önce
+home.minutes_ago_one|%{count} dakika önce
+home.minutes_ago_other|%{count} dakika önce
+home.hours_ago_one|%{count} saat önce
+home.hours_ago_other|%{count} saat önce
+home.yesterday|Dün
+home.days_ago_one|%{count} gün önce
+home.days_ago_other|%{count} gün önce
+home.loading|Yükleniyor…
+home.no_recent|Henüz son kullanılan dosya yok
+home.nothing_shown|Giriş'te hiçbir şey gösterilmiyor
+home.reveal|Klasörde göster
+home.space|%{free} boş, toplam %{total}
+sidebar.close_tab|Sekmeyi kapat
+sidebar.scroll_tabs_left|Sekmeleri sola kaydır
+sidebar.scroll_tabs_right|Sekmeleri sağa kaydır
+sidebar.close_side|Etkin tarafı kapat
+sidebar.unsplit|Tek bölmeye dön
+sidebar.tabs_to_top|Sekmeleri üste taşı
+sidebar.tabs_to_side|Sekmeleri kenar çubuğuna taşı
+sidebar.network|Ağ
+sidebar.network_hint|Açtığınız paylaşılan klasörler burada görünür
+sidebar.share_label|%{share} (%{server})
+sidebar.map_drive|Ağ sürücüsüne bağlan…
+sidebar.disconnect_drive|Ağ sürücüsünün bağlantısını kes
+sidebar.require_secure|Güvenli bağlantı gerektir
+sidebar.forget_share|Bu listeden kaldır
+palette.workspace|Çalışma alanı
+sidebar.pin_tab|Sekmeyi sabitle
+sidebar.unpin_tab|Sekmenin sabitlemesini kaldır
+sidebar.tab_pinned|Sabitlendi
+sidebar.add_favorite|Sık kullanılanlara ekle
+sidebar.follow_folder|Açık klasöre kadar genişlet
+sidebar.add_back_defaults|Varsayılan klasörleri geri ekle
+sidebar.remove_favorite|Sık kullanılanlardan kaldır
+sidebar.drop_to_pin_tab|Sabitlemek için buraya bırakın
+sidebar.close_all_tabs|Tüm sekmeleri kapat
+workspaces.title|Çalışma alanları
+workspaces.intro|Daha sonra geri dönmek için bu sekmeleri kaydedin. Bir çalışma alanını açmak açık sekmelerin yerini alır; sabitlenmiş sekmeler kalır.
+workspaces.name_hint|Ad
+workspaces.default_name|Çalışma alanı
+workspaces.save|Kaydet
+workspaces.replace|Değiştir
+workspaces.saved|Kaydedildi
+workspaces.none|Henüz kaydedilmiş çalışma alanı yok
+workspaces.rename|Yeniden adlandır
+workspaces.delete|Sil
+workspaces.deleted|“%{name}” çalışma alanı silindi
+workspaces.name_empty|Bir ad yazın
+workspaces.name_taken|Bu ada sahip başka bir çalışma alanı var
+workspaces.tabs_one|%{count} sekme
+workspaces.tabs_other|%{count} sekme
+workspaces.tabs_split_one|%{count} sekme, %{panes} bölme
+workspaces.tabs_split_other|%{count} sekme, %{panes} bölme
+workspaces.save_tabs|Sekmeleri çalışma alanı olarak kaydet…
+workspaces.more|Diğer çalışma alanları…
+workspaces.update|Geçerli sekmelerle güncelle
+workspaces.updated|“%{name}” çalışma alanı geçerli sekmelerle güncellendi
+workspaces.name_more|%{name} + %{count}
+a11y.sidebar|Gezinti bölmesi
+a11y.address|Adres
+a11y.toolbar|Komut çubuğu
+a11y.context_menu|Bağlam menüsü
+a11y.results|Sonuçlar
+a11y.subfolders_of|%{name} alt klasörleri
+a11y.subfolders|Alt klasörler
+a11y.roots|Sürücüler ve konumlar
+a11y.more_folders|Gizli düzeyler
+a11y.position|%{position} / %{count}
+a11y.clear_filter|Temizle
+a11y.select_item|Seç
+palette.hint_run|Çalıştır
+cmd.command_palette|Tüm komutları göster
+cmd.go_to_folder|Klasöre git
+cmd.new_tab|Yeni sekme
+cmd.duplicate_tab|Sekmeyi çoğalt
+cmd.open_terminal|Terminalde aç
+cmd.new_window|Yeni pencere
+cmd.close_tab|Sekmeyi kapat
+cmd.reopen_closed_tab|Kapatılan sekmeyi yeniden aç
+cmd.next_tab|Sonraki sekme
+cmd.prev_tab|Önceki sekme
+cmd.toggle_sync_browsing|Eşzamanlı gezinme
+cmd.compare_folders|Klasörleri karşılaştır
+cmd.toggle_sidebar|Kenar çubuğunu daralt veya genişlet
+cmd.focus_next_region|Pencerenin sonraki bölümüne geç
+cmd.focus_prev_region|Pencerenin önceki bölümüne geç
+cmd.open_workspaces|Çalışma alanları
+cmd.open_settings|Ayarlar
+cmd.open_setup_guide|Karşılama sayfası
+cmd.edit_layout|Düzeni düzenle
+cmd.go_up|Bir düzey yukarı
+cmd.go_home|Giriş'e git
+cmd.go_back|Geri
+cmd.go_forward|İleri
+cmd.focus_path_bar|Yolu düzenle
+cmd.focus_filter|Bu klasörü filtrele
+cmd.focus_search|Alt klasörlerde ara
+cmd.focus_computer_search|Bu bilgisayarda ara
+cmd.global_search|Arke'yi öne getir ve bu bilgisayarda ara
+cmd.refresh|Yenile
+cmd.toggle_search_mode|Arama modunu değiştir
+cmd.toggle_hidden|Gizli dosyaları göster veya gizle
+cmd.toggle_extensions|Dosya adı uzantılarını göster veya gizle
+cmd.collapse_all_groups|Tüm grupları daralt
+cmd.expand_all_groups|Tüm grupları genişlet
+cmd.toggle_preview_details|Önizlemenin ayrıntılarını göster veya gizle
+cmd.copy_as_path|Yol olarak kopyala
+cmd.add_to_shelf|Rafa ekle
+cmd.copy|Kopyala
+cmd.cut|Kes
+cmd.paste|Yapıştır
+cmd.delete|Sil
+cmd.delete_permanently|Kalıcı olarak sil
+cmd.rename|Yeniden adlandır
+cmd.new_folder|Yeni klasör
+cmd.undo|Geri al
+cmd.redo|Yinele
+cmd.view_details|Ayrıntılar görünümü
+cmd.view_icons_extra_large|Çok büyük simgeler görünümü
+cmd.view_icons|Büyük simgeler görünümü
+cmd.view_icons_medium|Orta boy simgeler görünümü
+cmd.view_icons_small|Küçük simgeler görünümü
+cmd.view_list|Liste görünümü
+cmd.view_columns|Sütunlar görünümü
+cmd.view_photos|Fotoğraflar görünümü
+cmd.toggle_tree|Listede klasörleri genişlet
+cmd.quick_look|Hızlı Bakış
+cmd.select_all|Tümünü seç
+cmd.fit_columns|Tüm sütunları sığacak şekilde boyutlandır
+cmd.invert_selection|Seçimi ters çevir
+cmd.open_in_split|Klasörü bölünmüş bölmede aç
+cmd.open_in_new_tab|Yeni sekmede aç
+cmd.open_location|Dosya konumunu aç
+cmd.focus_next_stop|Sonraki denetime geç
+cmd.focus_prev_stop|Önceki denetime geç
+cmd.focus_other_pane|Diğer bölmeye geç
+cmd.copy_to_peer|Diğer bölmeye kopyala
+cmd.move_to_peer|Diğer bölmeye taşı
+layout.back|Geri
+layout.forward|İleri
+layout.refresh|Yenile
+layout.edit|Düzeni düzenle
+layout.sidebar_toggle|Kenar çubuğu düğmesi
+layout.edit_menu|Düzeni düzenle…
+layout.done|Bitti
+layout.tip|Taşımak için düğmeleri sürükleyin; Esc iptal eder.
+layout.keys|Shift+Alt ile bir ok tuşu öğeyi taşır, Delete gizler, Enter yeniden gösterir; Esc iptal eder.
+layout.unshown|Şu anda burada gösterilmiyor
+layout.tag_selection|Seçim varken
+layout.tag_split|Bölünmüş görünümde
+layout.tag_paste|Yapıştırılacak bir şey varken
+layout.tag_more|Şu anda “⋯” içinde
+layout.tray|Gizli öğeler
+layout.tray_empty|Gizlemek için bir öğeyi buraya sürükleyin
+layout.scene|Bölme çubuğunu önizle
+layout.scene_all|Tüm düğmeler
+layout.scene_plain|Hiçbir şey seçili değil
+layout.scene_selected|Dosyalar seçili
+layout.scene_split|Bölünmüş görünümde seçili
+layout.hidden_tag|Gizli, göstermek için tıklayın
+layout.path_box|Yol
+layout.drop_here|Buraya bırakın
+layout.cant_hide|%{name} gizlenemez
+layout.reset_all|Tümünü sıfırla
+layout.reset_all_done|Düzen sıfırlandı
+layout.strip_place|Sekmeler
+layout.bin|Gizlemek için buraya bırakın
+layout.nav_group|Gezinti düğmeleri
+layout.region_sidebar|Kenar çubuğu bölümleri
+layout.region_actions|Bölme çubuğu düğmeleri
+layout.region_tools|Görünüm araçları
+layout.place_sidebar_top|Kenar çubuğunun üst satırı
+layout.place_pane_bar|Bölme çubuğu
+layout.place_title_bar|Başlık çubuğu
+layout.place_own_row|Kendi satırları
+layout.peer|Diğer tarafa kopyala ve taşı
+layout.view|Görünüm değiştirici
+layout.preview|Önizleme bölmesi
+layout.split|Bölünmüş görünüm
+layout.move_up|Yukarı taşı
+layout.move_down|Aşağı taşı
+layout.move_left|Sola taşı
+layout.move_right|Sağa taşı
+layout.hide_item|“%{name}” öğesini gizle
+layout.show_hidden|Gizli öğeleri göster
+layout.reset_nav|Gezinti düğmelerini sıfırla
+layout.reset_pane_bar|Bölme çubuğunu sıfırla
+layout.reset_sidebar|Kenar çubuğu bölümlerini sıfırla
+layout.nav_reset|Gezinti düğmeleri sıfırlandı
+layout.pane_bar_reset|Bölme çubuğu sıfırlandı
+layout.sidebar_reset|Kenar çubuğu bölümleri sıfırlandı
+layout.to_pane_bar|Bölme çubuğuna taşı
+layout.to_sidebar|Kenar çubuğuna taşı
+layout.moved|%{name}, %{position}
+layout.hidden_done|%{name} gizlendi
+layout.shown_done|%{name} gösteriliyor

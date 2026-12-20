@@ -1,0 +1,160 @@
+settings.title|Ayarlar
+settings.find_setting|Bir ayar bulun
+settings.menu|Ayarlar
+settings.appearance|Görünüm
+settings.theme|Tema
+settings.theme_desc|Açık, koyu veya Windows'u izle
+settings.theme_system|Sistem
+settings.theme_light|Açık
+settings.theme_dark|Koyu
+settings.group_colors|Tema ve renk
+settings.group_details|Ayrıntılar görünümü
+settings.accent|Vurgu rengi
+settings.accent_desc|Seçim, odak ve düğmeler
+settings.accent_windows|Windows
+settings.custom|Özel
+settings.tint|Arka plan tonu
+settings.tint_desc|Kenar çubuğunun ve üst çubuğun rengi
+tint.none|Varsayılan
+tint.accent|Vurguyla eşleştir
+tint.paper|Dosya alanı gibi kenar çubuğu
+tint.white|Beyaz dosya alanı
+settings.theme_gray|Koyu gri
+settings.dark_style|Koyu stil
+settings.dark_style_note|Koyu ve Sistem ile kullanılır
+settings.backdrop|Pencere arka planı
+settings.backdrop_desc|Kenar çubuğu ve üst çubuk
+settings.material|Arka plan malzemesi
+settings.material_desc|Kenar çubuğunun ve üst çubuğun saydamlığı
+material.mica|Mica
+material.mica_alt|Mica Alt
+material.acrylic|Akrilik
+material.solid|Düz
+accent.arke|Arke turuncusu
+accent.blue|Mavi
+accent.indigo|Çivit
+accent.purple|Mor
+accent.pink|Pembe
+accent.red|Kırmızı
+accent.amber|Kehribar
+accent.green|Yeşil
+accent.teal|Deniz mavisi
+accent.graphite|Grafit
+settings.font|Yazı tipi
+settings.font_sample|Arke Dosya Gezgini Aa 123 ğüşıöç
+settings.font_default|Varsayılan
+settings.background|Arka plan resmi
+settings.background_desc|Dosya listesinin arkasında gösterilir
+settings.background_none|Yok
+settings.background_path|Bir resim yolu yapıştırıp Enter tuşuna basın
+settings.background_clear|Temizle
+settings.background_opacity|Opaklık
+settings.browse|Gözat…
+settings.background_pick_title|Bir arka plan resmi seçin
+settings.filter_images|Resimler
+settings.background_unreadable|Bu resim okunamıyor
+settings.background_preview|Soldaki önizleme: bu opaklıkta resmin üzerindeki dosya listesi
+settings.background_hint|Bir resme sağ tıklayıp › Arke arka planı olarak ayarla da diyebilirsiniz
+settings.checkboxes|Öğe onay kutuları
+settings.checkboxes_desc|Ctrl tuşunu basılı tutmadan birden çok öğe seçin
+settings.status_chip|Listenin altında durum çubuğu
+checks.select_all|Tümünü seç
+settings.group_rows|Öğeleri gruplandır
+settings.details_tree|Listede klasörleri genişlet
+settings.details_tree_desc|Ayrıntılar görünümünde, bir klasörün yanındaki ok içeriğini hemen altında listeler. → ve ← genişletir ve daraltır
+settings.context_menu|Bağlam menüsü
+menupref.pinned_title|Sabitlenmiş Windows komutları
+menupref.pinned_desc|Diğer seçenekler'de, ana menüde göstermek için bir komutun veya alt menünün yanındaki iğneye tıklayın
+menupref.pinned_empty|Henüz sabitlenmiş bir şey yok
+menupref.intro|Yeniden sıralamak için sürükleyin ve kullanmadıklarınızı kapatın. Aç, kes, kopyala, yapıştır, yeniden adlandır, sil ve yeni her zaman gösterilir.
+menupref.preview|Bir klasöre sağ tıklandığında
+menupref.reset|Sıfırla
+menuorder.title|Menü sırasını özelleştir
+menuorder.edit|Düzenle…
+menuorder.kind|Menü
+menuorder.keys|Alt+Yukarı veya Alt+Aşağı öğeyi taşır; Boşluk öğeyi gizler veya yeniden gösterir
+menuorder.hidden|Gizli öğeler
+menuorder.always_shown|Bu her zaman gösterilir
+menuorder.shown|Menüde yeniden gösteriliyor
+menuorder.add_line|Ayırıcı ekle
+menuorder.line|Ayırıcı
+menuorder.kind_file|Bir dosyaya sağ tıklandığında
+menuorder.kind_folder|Bir klasöre sağ tıklandığında
+menuorder.kind_background|Boş alana sağ tıklandığında
+menuorder.kind_several|Birden çok öğe seçildiğinde
+menuorder.kind_archive|Bir arşivin içinde sağ tıklandığında
+menuorder.kind_remote|Bir sunucuda veya telefonda sağ tıklandığında
+menuorder.kind_search|Bir arama sonucuna sağ tıklandığında
+menuorder.kind_side|Kenar çubuğunda veya Giriş'te sağ tıklandığında
+menupref.folders|Klasörlerde
+menupref.tree|Ayrıntılar görünümü, “Listede klasörleri genişlet” açıkken
+menupref.images|Resimlerde
+menupref.json|.json dosyalarında
+menupref.blank|Klasördeki boş alanda
+menupref.more_note|Özgün Windows menüsü
+report.title|Sorun bildirin veya fikir önerin
+report.desc|Sorun raporu sürümü ve son günlüğü içerir
+report.what|Tam olarak bu kopyalanır veya kaydedilir. Hesap adınız, profil klasörünüz ve sunucu adları değiştirilir; göndermeden önce düzenlemek için dosya olarak kaydedin.
+report.what_cut|Tam olarak bu kaydedilir. Bir GitHub sorun kaydının alabileceğinden daha uzun olduğu için kopyalama en eski günlük satırlarını dışarıda bırakır. Hesap adınız, profil klasörünüz ve sunucu adları değiştirilir; göndermeden önce düzenlemek için dosya olarak kaydedin.
+report.paste_hint|GitHub formuna yalnızca en yararlı günlük satırları gider. Tam rapor panoda: bunların yerine koymak için formun Log kutusunda Ctrl+V tuşlarına basın. Çok uzunsa kaydedilen dosyayı içine sürükleyin.
+report.github|GitHub'da sorun bildir
+report.github_idea|GitHub'da fikir öner
+report.copy|Raporu kopyala
+report.save|Metin dosyası olarak kaydet
+report.open_log|Günlük dosyasını göster
+report.copied|Kopyalandı. GitHub sorun kaydına yapıştırın.
+report.saved|Kaydedildi: %{path}
+report.file_stem|Arke sorun raporu
+report.environment|Ortam
+report.settings|Ayarlar
+report.shell|Klasörleri Arke'de aç ve Win+E
+report.security|Güvenlik yazılımı
+report.disks|Diskler
+report.log|Son günlük
+report.no_log|(günlük dosyası yok; geliştirici derlemeleri konsola yazar)
+channel.stable|Kararlı
+channel.rc|RC
+channel.nightly|Nightly
+channel.dev|Geliştirici derlemesi
+backup.title|Ayarları yedekle
+backup.desc|Ayarlarınızı başka bir bilgisayara taşıyın veya geri yükleyin
+backup.summary|Dışa aktar · İçe aktar
+backup.export_title|Dışa aktar
+backup.export_desc|Tüm ayarlar ve sık kullanılanlar; açık sekmeler hariç
+backup.export|İndirilenler'e dışa aktar
+backup.import_title|İçe aktar
+backup.import_desc|Bir .json dosyasına gözatın veya yolunu yapıştırıp Enter tuşuna basın. Dosyaya sağ tıklayıp › Arke ayarları olarak içe aktar da diyebilirsiniz
+backup.pick_title|Bir Arke ayarları dosyası seçin
+backup.filter|Arke ayarları (JSON)
+backup.import_placeholder|.json dosyasının yolu
+backup.file_stem|Arke ayarları
+backup.file_stem_dated|Arke ayarları %{date}
+backup.exported|Dışa aktarıldı: %{path}
+backup.reveal|Arke'de göster
+backup.imported|Ayarlar “%{name}” dosyasından içe aktarıldı
+backup.undo|Geri al
+backup.undone|İçe aktarmadan önceki ayarlar geri yüklendi
+backup.no_folder|İndirilenler klasörü bulunamadı
+backup.export_failed|Dışa aktarılamadı: %{error}
+backup.import_failed|“%{name}” içe aktarılamadı: %{error}
+backup.missing|dosya yok
+backup.not_json|bu bir JSON dosyası değil
+backup.not_arke|bu bir Arke ayarları yedeği değil
+backup.broken|yedek hasarlı (%{error})
+settings.ui_scale|Arayüz ölçeği
+settings.list_density|Liste yoğunluğu
+settings.layout|Düzen
+settings.layout_reset|Düzeni sıfırla
+settings.layout_reset_done|Düzen sıfırlandı
+settings.layout_show|Göster
+settings.tabs|Sekme konumu
+settings.tabs_side|Kenar çubuğu
+settings.tabs_top|Üst
+settings.one_tab_per_folder|Klasör başına bir sekme
+settings.double_click_closes_tab|Kapatmak için sekmeye çift tıklayın
+settings.new_tab|Yeni sekme açtığınızda
+settings.new_tab_box|Klasöre git
+settings.new_tab_home|Giriş ile yeni sekme
+settings.new_tab_here|Burada yeni sekme
+settings.last_tab|Son sekme kapatıldığında
+settings.last_tab_close|Pencereyi kapat

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arke'yi varsayılan dosya yöneticisi yapma</title>
+<style>
+  :root { color-scheme: light dark; --vurgu: #e8772e; --ince: #8884; }
+  body { font: 16px/1.6 "Segoe UI", system-ui, sans-serif; max-width: 46rem; margin: 2.5rem auto; padding: 0 1.25rem; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.2rem; border-bottom: 1px solid var(--ince); padding-bottom: .3rem; }
+  .alt { opacity: .75; margin-top: 0; }
+  ol li { margin: .5rem 0; }
+  b { color: var(--vurgu); }
+  code { font: .92em Consolas, monospace; background: #8882; padding: .1em .35em; border-radius: 4px; }
+  .not { border-left: 4px solid var(--vurgu); padding: .5rem 1rem; background: #e8772e14; border-radius: 0 6px 6px 0; }
+  nav a { margin-right: 1rem; }
+</style>
+</head>
+<body>
+<nav><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+
+<section id="tr">
+<h1>Arke'yi varsayılan dosya yöneticisi yapma</h1>
+<p class="alt">Arke 0.14.1 · Türkçe, resmî olmayan derleme</p>
+
+<p>Arke'de bunun için hazır bir ayar var; Windows'ta ayrıca bir şey değiştirmeniz gerekmez ve
+istediğiniz zaman geri alabilirsiniz.</p>
+
+<h2>Açmak</h2>
+<ol>
+  <li>Arke'yi açın ve sol alttaki <b>Ayarlar</b>'a tıklayın.</li>
+  <li>Soldaki listeden <b>Tümleştirme</b> sayfasını seçin.</li>
+  <li><b>Windows</b> bölümündeki <b>Klasörleri Arke'de aç</b> anahtarını açın.<br>
+      Artık diğer programların açtığı klasörler, “Klasörde göster” dahil, Arke'de açılır.</li>
+  <li>İsterseniz hemen altındaki <b>Win+E ve Dosya Gezgini simgesi de Arke'yi açar</b>
+      seçeneğini de açın. Bunun çalışması için <b>Ayarlar › Genel</b>'deki
+      <b>Pencereler kapatıldıktan sonra çalışmaya devam et</b> açık olmalıdır (varsayılan olarak açıktır).</li>
+  <li>Görev çubuğu: Dosya Gezgini simgesine sağ tıklayıp <b>Görev çubuğundan kaldır</b>'ı seçin,
+      Arke açıkken görev çubuğundaki simgesine sağ tıklayıp <b>Görev çubuğuna sabitle</b>'yi seçin.
+      Gerekirse Arke de bu konuda bir uyarı gösterir.</li>
+</ol>
+
+<div class="not">
+  <p><b>Yönetici olarak çalışan programlar</b> (örneğin Görev Yöneticisi) yine Dosya Gezgini'ni açar.
+  Arke bunun için aynı yerde bir <b>Düzelt</b> düğmesi gösterir; bir kez yönetici izni ister.</p>
+</div>
+
+<h2>Geri almak</h2>
+<ul>
+  <li>Aynı yerden <b>Klasörleri Arke'de aç</b> anahtarını kapatın. Arke, Windows'un önceki
+      ayarlarını olduğu gibi geri yükler ve klasörler yine Dosya Gezgini'nde açılır.</li>
+  <li>Arke'yi <b>Windows Ayarlar › Uygulamalar</b>'dan kaldırırsanız kaldırıcı bu ayarı da
+      kendiliğinden geri alır.</li>
+  <li>Arke açılmıyor ve klasörler açılmıyorsa, PowerShell'de şu komut klasörleri Dosya
+      Gezgini'ne geri verir:<br>
+      <code>&amp; "$env:LOCALAPPDATA\Programs\Arke\arke.exe" --restore-explorer</code><br>
+      (Arke'yi “tüm kullanıcılar” için kurduysanız yol <code>C:\Program Files\Arke\arke.exe</code> olur.)</li>
+</ul>
+
+<h2>Dikkat edilecekler</h2>
+<ul>
+  <li><b>Arke'nin klasörünü taşımayın veya silmeyin.</b> Bu ayar açıkken Windows, Arke'nin tam
+      adresini kaydeder. Kurulum Arke'yi kalıcı bir yere koyar:
+      <code>C:\Users\&lt;adınız&gt;\AppData\Local\Programs\Arke</code> (ya da “tüm kullanıcılar”
+      seçildiyse <code>C:\Program Files\Arke</code>). Arke'yi kaldırmak istediğinizde elle silmek
+      yerine Windows Ayarlar › Uygulamalar'ı kullanın.</li>
+  <li><b>Resmî Arke ile birlikte:</b> Bu derleme resmî Arke ile aynı yere kurulur ve onun yerine
+      geçer; ikisi aynı anda kurulu olmaz. Resmî Arke'nin kurulum gerektirmeyen tek exe'sini ayrıca
+      çalıştırıp onda da bu ayarı açarsanız, klasörler ayarı en son açan kopyada açılır.</li>
+</ul>
+</section>
+
+<hr style="margin-top:3rem; border:0; border-top:1px solid var(--ince)">
+
+<section id="en" lang="en">
+<h1>Making Arke the default file manager</h1>
+<p class="alt">Arke 0.14.1 · unofficial Turkish build (the setting names below are shown in Turkish in this build; the English names are in brackets)</p>
+
+<h2>Turning it on</h2>
+<ol>
+  <li>Open Arke and click <b>Ayarlar</b> (Settings) at the bottom left.</li>
+  <li>Choose the <b>Tümleştirme</b> (Integration) page.</li>
+  <li>In the <b>Windows</b> group, turn on <b>Klasörleri Arke'de aç</b> (Open folders in Arke).
+      Folders other programs open, “Show in folder” included, now open in Arke.</li>
+  <li>Optionally also turn on <b>Win+E ve Dosya Gezgini simgesi de Arke'yi açar</b> (Win+E and the
+      File Explorer icon open Arke too). It needs <b>Pencereler kapatıldıktan sonra çalışmaya devam et</b>
+      (Keep running after closing windows) under <b>Genel</b> (General), which is on by default.</li>
+  <li>Taskbar: unpin File Explorer and pin Arke instead.</li>
+</ol>
+<p>Programs running as administrator (such as Task Manager) still open File Explorer; Arke shows a
+<b>Düzelt</b> (Fix) button for that, which asks for administrator approval once.</p>
+
+<h2>Undoing it</h2>
+<ul>
+  <li>Turn <b>Klasörleri Arke'de aç</b> off again: Arke puts Windows' previous settings back exactly.</li>
+  <li>Uninstalling Arke from Windows Settings › Apps undoes it too.</li>
+  <li>If Arke doesn't start and folders don't open, this hands folders back to File Explorer:<br>
+      <code>&amp; "$env:LOCALAPPDATA\Programs\Arke\arke.exe" --restore-explorer</code></li>
+</ul>
+
+<h2>Keep in mind</h2>
+<ul>
+  <li><b>Don't move or delete Arke's folder</b> while the setting is on: Windows stores Arke's full
+      path. Uninstall from Windows Settings › Apps instead of deleting it by hand.</li>
+  <li><b>With official Arke:</b> this build installs in the same place as official Arke and takes
+      its place; the two are never installed at once. If you also run official Arke's portable exe
+      and turn the setting on there, folders open in whichever copy turned it on last.</li>
+</ul>
+</section>
+</body>
+</html>

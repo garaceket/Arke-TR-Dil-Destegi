@@ -1,0 +1,200 @@
+place.profile|Kullanıcı klasörü
+place.desktop|Masaüstü
+place.downloads|İndirilenler
+place.documents|Belgeler
+place.pictures|Resimler
+place.music|Müzik
+place.videos|Videolar
+nav.back|Geri
+nav.forward|İleri
+nav.back_to|%{folder} klasörüne geri dön
+nav.forward_to|%{folder} klasörüne ilerle
+nav.up|Yukarı
+nav.refresh|Yenile
+path.placeholder|Bir yol yazın, ör. C:\Windows veya %USERPROFILE%
+filter.placeholder|Ara
+filter.placeholder_in|%{folder} içinde ara
+filter.chip_tip|Bu filtreyi arama kutusunda göster
+filter.search_placeholder|Alt klasörlerde ara
+filter.search_in_placeholder|%{name} alt klasörlerinde ara
+filter.computer_placeholder|Bu bilgisayarda ara
+search.results_in|%{place} içindeki arama sonuçları
+scope.here|Bu klasör
+scope.subfolders|Alt klasörler
+scope.computer|Bu bilgisayar
+scope.here_hint|Siz yazdıkça filtreler
+scope.subfolders_hint|Bu klasör ve altındaki her şey
+scope.search_in_hint|%{name} ve altındaki her şey
+scope.chip_tip|Arama seçenekleri (Alt+↓)
+scope.open_hint|Seçenekler için Alt+↓
+scope.keys_hint|Hareket için oklar · Seçmek için Enter · Kapatmak için Esc
+scope.section|Arama yeri
+search.panel|Arama seçenekleri
+search.in_place|%{place} içinde ara
+search.close_to_path|Aramayı temizle ve yolu göster
+scope.computer_off|Bu bilgisayarda arama kapalı
+scope.enable|Aç
+scope.computer_prompt|Bu bilgisayarda aramak için bir ad yazın
+scope.results_incomplete|dizin oluşturulurken sonuçlar eksik olabilir
+scope.building_hint|Dizin hazır olunca sonuçlar görünür
+scope.widen_subfolders|Alt klasörlerde ara
+scope.top_hits|En iyi %{count} eşleşme
+scope.widen_computer|Bu bilgisayarda ara
+scope.search_here|Bu klasörde ara
+scope.contents_unavailable|Bu bilgisayar dosyaların içinde arama yapamaz
+scope.contents_unavailable_hint|Dizin yalnızca adları bilir. Dosyaların içine bakmak için bu klasörde veya alt klasörlerinde arayın.
+filter.type|Tür
+filter.size|Boyut
+filter.date|Değiştirme tarihi
+filter.contents|İçerik
+filter.contents_tip|Dosya içeriklerinde ara
+filter.contents_unavailable|Bu bilgisayar için kullanılamaz: dizin yalnızca adları bilir
+filter.contents_remote|Sunucularda kullanılamaz: her dosyanın indirilmesi gerekir
+filter.remove|Filtreyi kaldır
+filter.type_folder|Klasörler
+filter.type_document|Belgeler
+filter.type_image|Resimler
+filter.type_audio|Ses
+filter.type_video|Video
+filter.type_archive|Arşivler
+filter.type_code|Kod
+filter.type_app|Uygulamalar
+filter.size_over|%{size} üzeri
+filter.size_empty|Boş
+filter.date_today|Bugün
+filter.date_week|Bu hafta
+filter.date_month|Bu ay
+filter.date_year|Bu yıl
+filter.section|Filtreler
+filter.clear_all|Filtreleri temizle
+filter.any_type|Herhangi bir tür
+filter.any_size|Herhangi bir boyut
+filter.any_date|Herhangi bir zaman
+filter.custom|Özel: %{term}
+filter.contents_desc|content: sonrasına yazılan metni, PDF'ler ve Office belgeleri dahil dosyaların içinde bulur
+search.content_match|İçerik eşleşmesi: %{line}
+filter.remove_named|%{name} filtresini kaldır
+filter.conditions_one|%{count} filtre
+filter.conditions_other|%{count} filtre
+view.options|Görünüm seçenekleri
+view.sort|Sırala
+view.layout|Düzen
+view.icons|Simgeler
+view.icon_size|Simge boyutu
+view.icon_px|%{px} piksel
+view.photos|Fotoğraflar
+view.photo_size|Resim boyutu
+view.list|Liste
+photos.month_year|%{month} %{year}
+photos.day_month_year|%{day} %{month} %{year}
+photos.months|Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık
+photos.months_of|Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık
+photos.months_short|Oca,Şub,Mar,Nis,May,Haz,Tem,Ağu,Eyl,Eki,Kas,Ara
+photos.undated|Tarih yok
+photos.jump|Bir aya git
+photos.timeline|Zaman çizelgesi
+photos.sort_by_date|Zaman çizelgesi için tarihe göre sırala
+view.density|Yoğunluk
+view.tree_desc|İçeriğini burada görmek için bir klasörün yanındaki oka tıklayın
+sel.count|%{count} seçili
+sel.left_out_one|« (%{count} klasör sayılmadan)»
+sel.left_out_other|« (%{count} klasör sayılmadan)»
+sel.calculate_size|Boyutu hesapla
+sel.calculate|Hesapla
+sel.modified|Değiştirilme: %{date}
+sel.created|Oluşturulma: %{date}
+sel.copy_to|%{name} konumuna kopyala
+sel.move_to|%{name} konumuna taşı
+sel.open|Aç
+sel.cut|Kes
+sel.copy|Kopyala
+sel.rename|Yeniden adlandır
+sel.more|Diğer eylemler
+sel.delete|Sil
+info.matched_one|%{count} eşleşme
+info.matched_other|%{count} eşleşme
+info.showing_first|« (ilk %{count} gösteriliyor)»
+info.scanned|%{count} öğe tarandı
+info.content_read_one|%{count} dosya okundu
+info.content_read_other|%{count} dosya okundu
+info.content_reading|İçerikler aranıyor… %{total} dosyadan %{read} tanesi
+info.searching|Aranıyor… %{scanned}
+info.truncated|Çok fazla sonuç var; aramayı daraltın
+info.unreadable_one|%{count} klasör okunamadı
+info.unreadable_other|%{count} klasör okunamadı
+info.filtered|%{total} öğeden %{shown} tanesi eşleşiyor
+info.items_one|%{count} öğe
+info.items_other|%{count} öğe
+time.today|Bugün %{time}
+time.yesterday|Dün %{time}
+time.this_year|%{day}.%{month}
+time.date|%{day}.%{month}.%{year}
+path.edit_tip|Bir yol yazmak için tıklayın
+path.no_folders|Klasör yok
+path.history|Son konumlar
+path.no_history|Son konum yok
+path.suggest_hint|↑↓ seç · Tab tamamla · Enter git
+group.today|Bugün
+group.yesterday|Dün
+group.this_week|Bu haftanın başlarında
+group.last_week|Geçen hafta
+group.this_month|Bu ayın başlarında
+group.last_month|Geçen ay
+group.this_year|Bu yılın başlarında
+group.year|%{year}
+group.future|Gelecekte
+group.unknown|Bilinmiyor
+group.other|Diğer
+group.no_extension|Uzantı yok
+group.no_attributes|Öznitelik yok
+group.size_empty|Boş (0 KB)
+group.size_tiny|Çok küçük (0 – 16 KB)
+group.size_small|Küçük (16 KB – 1 MB)
+group.size_medium|Orta (1 – 128 MB)
+group.size_large|Büyük (128 MB – 1 GB)
+group.size_huge|Çok büyük (1 – 4 GB)
+group.size_gigantic|Devasa (> 4 GB)
+key.with|%{label} (%{shortcut})
+info.hidden|%{count} gizli (göstermek için %{shortcut})
+info.hidden_short|%{count} gizli
+info.size_files|Dosyalarda %{size}
+info.size_total|Alt klasörlerle %{size}
+info.size_show|Klasörün boyutunu göster
+info.size_hide|Klasörün boyutunu gizle
+info.loading|Yükleniyor…
+info.device_rereading|Windows cihazı yeniden okuyor; bu birkaç dakika sürebilir
+col.name|Ad
+col.location|Konum
+col.created|Oluşturma tarihi
+col.modified|Değiştirme tarihi
+col.type|Tür
+col.size|Boyut
+col.extension|Uzantı
+col.attributes|Öznitelikler
+col.permissions|İzinler
+col.link_target|Bağlantı hedefi
+col.dimensions|Boyutlar
+col.packed|Sıkıştırılmış boyut
+col.ratio|Oran
+ctx.extract|Ayıkla
+props.method|Sıkıştırma yöntemi
+archive.locked|Parola gerekiyor
+col.sort_hint|Buna göre de sıralamak için Shift+tıklama
+list.here|(bu klasör)
+list.search_prompt|Bu klasörde ve alt klasörlerinde aramak için bir ad yazın
+list.search_in_prompt|%{name} ve alt klasörlerinde aramak için bir ad yazın
+list.no_match|Eşleşen öğe yok
+list.similar|Benzer sonuçlar
+list.similar_only|Tam eşleşme yok; benzer sonuçlar gösteriliyor
+list.searching|Aranıyor…
+list.searching_contents|Dosya içerikleri aranıyor…
+list.no_filter_match|Filtreyle eşleşen öğe yok
+list.no_filter_hint|Filtreyi temizlemek için Esc tuşuna basın
+list.empty|Bu klasör boş
+list.blank_disc|Bu disk boş
+list.blank_disc_hint|Arke henüz disk yazamıyor.
+list.burn_in_explorer|Dosya Gezgini ile yaz
+list.no_shares|Paylaşılan klasör yok
+list.empty_archive|Bu arşiv boş
+list.archive_left_out|Yalnızca bağlantılar veya adları ayıklanması güvenli olmayan öğeler içeriyor
+list.empty_hint|Dosyaları buraya sürükleyin ya da yeni klasör için %{shortcut} tuşlarına basın
